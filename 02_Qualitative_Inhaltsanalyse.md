@@ -11,28 +11,26 @@ import: https://raw.githubusercontent.com/LiaTemplates/citations/refs/heads/main
 link: https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 
 -->
-[![LiaScript](https://raw.githubusercontent.com/LiaScript/LiaScript/master/badges/course.svg)](https://liascript.github.io/course/?https://raw.githubusercontent.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/refs/heads/main/02_Qualitative_Inhaltsanalyse.md)
 
 # Qualitative Inhaltsanalyse
 
-## Datenerhebung & Transkription
-<style>
-.lia-effect__circle {
-  display: none !important;
-}
-</style>
+[![LiaScript](https://raw.githubusercontent.com/LiaScript/LiaScript/master/badges/course.svg)](https://liascript.github.io/course/?https://raw.githubusercontent.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/refs/heads/main/02_Qualitative_Inhaltsanalyse.md)
 
-<!-- class="animate__animated animate__fadeIn" -->
-<div style="border-left: 6px solid #4e66bd; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-**Die Brücke ins Feld:** Nach der Durchführung von leitfadengestützten Interviews oder teilnehmenden Beobachtungen im Sportverein, Fitnessstudio oder Schul-Sportunterricht liegen umfangreiche Rohdaten vor (Audioaufnahmen, Feldprotokolle).
-</div>
+| Parameter              | Kursinformationen                                                                                              |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------- |
+| **Veranstaltung:**     | @config.lecture                                                                                                |
+| **Semester:**          | @config.semester                                                                                               |
+| **Hochschule:**        | `Europa-Universität Flensburg`                                                                                 |
+| **Inhalte:**           | `Qualitative Inhaltsanalyse`                                                                             |
+| **Link auf GitHub:**   | https://github.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/blob/main/02_Qualitative_Inhaltsanalyse.md     |
+| **Autoren:**           | @author                                                                                                        |
+
+> **Überblick:** Dieses Skript führt in das kategorienbildende Verfahren der Qualitativen Inhaltsanalyse ein und gibt einen ersten Überblick über die Arbeitsschritte innerhalb eines solchen Forschungszyklus.
 
 ---
+## Qualitativer Forschunsgprozess
 
-### Vom gesprochenen Wort zum analysierbaren Text
-
-<!-- class="animate__animated animate__slideInLeft" -->
-> **Der Weg im qualitativen Forschungsprozess:**  
+<!-- class="animate__animated animate__slideInLeft" --> 
 > <section>
 
 <div style="position: relative; margin: 30px 0 60px 0;">
@@ -73,11 +71,59 @@ link: https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 </div>
 </section>
 
-#### Warum ist die Transkription so entscheidend?
+<style>
+.lia-effect__circle {
+  display: none !important;
+}
+</style>
+
+<!-- class="animate__animated animate__fadeIn" -->
+<div style="border-left: 6px solid #4e66bd; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
+Im Rahmen dieses Kurses werden die Schritte 2 und 3 des qualitativen Forschungsprozesses näher beleuchtet. Dies geschieht beispielhaft mit einem immer wiederkehrenden Bezug zu dem hypothetischen, qualitativen Forschungsprojetk aus dem Liascript-Kurs "01_Grundlagen_qualitatives_Forschen". In diesem Forschungsprojekt wurden leitfadengestützte Interviews mit Kindern aus einem Volleyballverein geführt um die folgende Forscungsfrage zu beantworten:
+*Welche Bedingungen und Handlungen erleben Kinder im Training als motivationsfördernd?*
+</div>
+
+## Transkription
+<style>
+.lia-effect__circle {
+  display: none !important;
+}
+</style>
+
+<!-- class="animate__animated animate__fadeIn" -->
+<div style="border-left: 6px solid #4e66bd; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
+Nach der Durchführung von leitfadengestützten Interviews (oder anderen qualitativen Erhebungsmethoden) liegen umfangreiche Rohdaten vor (wie beispielsweise Audioaufnahmen, Feldprotokolle). Diese gilt es zunächst aufzubereiten, um diese für die Analyse vorzubereiten.
+</div>
+
+**Warum ist die Transkription so entscheidend?**
 
 * **Sicherung der Daten:** Macht flüchtige Gespräche dauerhaft zugänglich und überprüfbar.
 * **Transparenz:** Ermöglicht es Außenstehenden, den Nachvollziehbarkeitsprozess der Interpretation Schritt für Schritt zu überprüfen.
 * **Präzise Vorbereitung:** Nur verschriftlichtes Material lässt sich effizient codieren, strukturieren und in Software wie MAXQDA importieren.
+
+
+### Transkriptionsregeln
+
+Da beim Verschriftlichen immer Informationsverluste entstehen (z. B. Tonfall, Pausen, Betonung), braucht es **verbindliche Regeln**, die zu deiner Forschungsfrage passen (Dresing & Pehl, 2024; Kuckartz & Rädiker, 2022). Für eine inhaltlich-semantische Auswertung (wie bei Kuckartz) haben sich einfache, gut lesbare Regeln bewährt:
+
+- **Wörtlich statt lautsprachlich:** Es wird wörtlich transkribiert, Sprache und Zeichensetzung werden behutsam an das Schriftdeutsch geglättet, ohne den Sinn zu verfälschen (Kuckartz & Rädiker, 2022).
+- **Sprecherkennzeichnung & Absätze:** Jeder Sprechbeitrag erhält einen eigenen Absatz mit klaren Kürzeln (z. B. **I:** für Interviewende, **B:** für Befragte) und ggf. Anonymisierung.
+- **Pausen, Betonungen & Auffälligkeiten:** Deutliche Pausen werden markiert (z. B. `(.)` oder `(…)` / Zeitangabe in Sekunden), besondere Betonungen hervorgehoben und relevante nonverbale Ereignisse oder unverständliche Stellen (`(unv.)`) vermerkt (Dresing & Pehl, 2018; Kuckartz & Rädiker, 2022).
+- **Quellenbezug im Methodenteil:** Lege vorab fest, nach welchem Regelwerk du transkribierst und weise im Methodenteil explizit darauf hin.
+
+---
+
+### KI-gestützte Transkription
+
+<!-- class="animate__animated animate__fadeInUp" -->
+<div style="border: 2px solid #1a9f8d; border-radius: 12px; padding: 1rem 1.4rem; margin: 1rem 0; background: #f0fdf4;">
+<h4 style="color: #1a9f8d; margin-top: 0;">🤖 Automatisierte Unterstützung mit noScribe</h4>
+
+Manuelles Abtippen kostet enorm viel Zeit. Mit <a href="https://noscribe.de/de/" target="_blank" rel="noopener noreferrer" style="color: #1a9f8d; font-weight: bold;">noScribe</a> steht eine kostenlose, Open-Source-Software zur KI-gestützten Transkription (u. a. auf Basis von Whisper) zur Verfügung, die speziell auf Bedarfe der qualitativen Forschung zugeschnitten ist.
+
+- <strong>Datenschutzkonformität durch lokale Verarbeitung:</strong> Im Gegensatz zu vielen Cloud-Diensten läuft <strong>noScribe komplett lokal auf deinem eigenen Rechner</strong> – Audiodaten werden nicht an externe Server hochgeladen oder zum KI-Training externer Anbieter genutzt. Das ist gerade bei sensiblen Interviewdaten (z. B. mit Kindern, Jugendlichen oder Athlet:innen) ein großer Datenschutz-Vorteil.
+- <strong>Wichtig:</strong> Auch bei datenschutzkonformer lokaler Verarbeitung bleiben Einwilligungen/Datenschutzhinweise der Teilnehmenden Pflicht, und das Roh-Transkript muss zwingend anhand der Audioaufnahme <strong>gegengehört und korrigiert</strong> werden (inkl. Anwendung deiner Transkriptionsregeln).
+</div>
 
 ---
 
@@ -87,8 +133,8 @@ link: https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 Die **Qualitative Inhaltsanalyse** gehört zu den am häufigsten eingesetzten Auswertungsverfahren in der Sportwissenschaft. Ihr Hauptziel ist die **Komplexitätsreduktion** bei gleichzeitiger Erhaltung des inhaltlichen Sinns.
 
 <!-- class="animate__animated animate__slideInLeft" -->
-<div style="border: 2px solid #1a9f8d; border-radius: 12px; padding: 1rem 1.4rem; margin: 1rem 0; background: #f0fdf4;">
-<h3 style="color: #1a9f8d; margin-top: 0;">Definition nach Kuckartz & Rädiker (2022)</h3>
+<div style="border: 2px solid rgb(26, 126, 159); border-radius: 12px; padding: 1rem 1.4rem; margin: 1rem 0; background: #f0fdf4;">
+<h3 style="color:rgb(56, 103, 159); margin-top: 0;">Definition nach Kuckartz & Rädiker (2022)</h3>
 
 > „Unter **Qualitativer Inhaltsanalyse** wird die systematische und methodisch kontrollierte wissenschaftliche Analyse von Texten, Bildern, Filmen und anderen Inhalten von Kommunikation verstanden. Es werden nicht nur manifeste, sondern auch latente Inhalte analysiert. Im Zentrum steht die **Kategorie**, mit der das gesamte für die Forschungsfrage bedeutsame Material codiert wird.“
 </div>
@@ -116,11 +162,34 @@ Die **Qualitative Inhaltsanalyse** gehört zu den am häufigsten eingesetzten Au
 
 </div>
 
----
+### Deduktive vs. induktive Kategorienbildung
 
-## Grundbegriffe & Verfahren im Überblick
+<!-- class="animate__animated animate__fadeIn" -->
+Kategorien entstehen nicht einfach „aus dem Nichts“. In der qualitativen Inhaltsanalyse unterscheiden wir grundsätzlich, woher die Kategorien stammen – oft werden beide Wege im Verlauf einer Analyse kombiniert (deduktiv-induktiv):
 
-### Das methodische Handwerkszeug
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 15px; margin: 20px 0;">
+
+  <div class="animate__animated animate__slideInLeft" style="background: #f2f6fb; border: 2px solid #4e66bd; padding: 16px; border-radius: 10px;">
+    <strong style="display: block; margin-bottom: 8px; color: #4e66bd; font-size: 1.05em;">🎯 Deduktive Kategorienbildung</strong>
+    <p style="margin: 0 0 8px 0; font-size: 0.92em; color: #2d3748;">Deduktive Kategorien werden <strong>vorab aus der Theorie</strong> (a-priori), dem Forschungsstand, der Forschungsfrage oder dem Interviewleitfaden abgeleitet – unabhängig vom konkreten Textmaterial.</p>
+    <span style="font-size: 0.85em; color: #4a5568;"><i>Beispiel:</i> Hauptkategorien wie „Autonomieerleben“ oder „Soziale Eingebundenheit“ werden vor der Textcodierung entlang einer theoretischen Folie (in unseren Falle der Selbstbestimmungstheorie nach Deci und Ryan (1996)) festgelegt.</span>
+  </div>
+
+  <div class="animate__animated animate__slideInRight" style="background: #f0fdf4; border: 2px solid #1a9f8d; padding: 16px; border-radius: 10px;">
+    <strong style="display: block; margin-bottom: 8px; color: #1a9f8d; font-size: 1.05em;">🌱 Induktive Kategorienbildung</strong>
+    <p style="margin: 0 0 8px 0; font-size: 0.92em; color: #2d3748;">Induktive Kategorien werden in einem aktiven Konstruktionsprozess <strong>direkt am empirischen Material</strong> (z. B. aus Interviewtranskripten) gebildet.</p>
+    <span style="font-size: 0.85em; color: #4a5568;"><i>Beispiel:</i> Beim Lesen der Interviews taucht immer wieder „Lob nach Fehlversuchen“ oder „Vergleich mit Teamkolleg:innen“ auf und wird als induktive Subkategorie oder sogar induktive Hauptkategorie formuliert.</span>
+  </div>
+
+</div>
+
+<!-- class="animate__animated animate__fadeInUp" -->
+> **Kurz gesagt:** 
+> **Deduktiv** = theorie-/fragestellungsgeleitet *an das Material herantragen*. 
+> **Induktiv** = materialgeleitet *aus den Daten heraus entwickeln*. 
+> In der Praxis greifen beide Strategien oft ineinander, sodass eine ***deduktiv-induktive Kategorienbildung*** stattfindet.
+
+### methodische Begriffe
 
 | Begriff | Definition & Bedeutung im Forschungsprozess |
 | :--- | :--- |
@@ -132,80 +201,112 @@ Die **Qualitative Inhaltsanalyse** gehört zu den am häufigsten eingesetzten Au
 
 ---
 
-### dominierende qualitative Inhaltsanalysen
-
-* **Mayring:** Sehr regelgeleiteter, klassischer Ansatz. Unterscheidet z. B. zwischen *zusammenfassender*, *explizierender* und *strukturierender* Inhaltsanalyse.
-* **Kuckartz:** Fokussiert auf die *thematisch strukturierende qualitative Inhaltsanalyse*. Sehr praxistauglich und optimal abgestimmt auf CAQDAS-Software (z. B. MAXQDA).
-* **Braun & Clarke (Thematic Analysis):** Sehr flexibler, reflexiver Ansatz zur Erfassung und Musterbildung von Themen im Datenmaterial (vor allem im angloamerikanischen Raum verbreitet).
-
----
-
 ## Der Forschungszyklus nach Kuckartz (2016)
 
-<section>
+<div lang="de" style="margin: 1.5em 0; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; color: #253446;">
+  <svg viewBox="0 0 820 620" width="100%" style="max-width: 820px; height: auto; display: block; margin: 0 auto;" role="img" aria-label="7-stufiger Forschungszyklus nach Kuckartz im Kreis mit gestricheltem Pfeil von Schritt 7 zu Schritt 1">
+    <defs>
+      <marker id="arrow-solid" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto">
+        <path d="M 0 1.5 L 9.5 5 L 0 8.5 z" fill="#2b6cb0" />
+      </marker>
+      <marker id="arrow-dashed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto">
+        <path d="M 0 1.5 L 9.5 5 L 0 8.5 z" fill="#4a77a8" />
+      </marker>
+    </defs>
 
-### Der 7-stufige Ablauf der inhaltlich strukturierenden Inhaltsanalyse:
+    <!-- Hintergrund-Kreisbahn als Orientierung -->
+    <circle cx="410" cy="310" r="205" fill="none" stroke="#dbeafe" stroke-width="2" />
 
-<div lang="de" style="margin:1.5em 0; font-family:system-ui,-apple-system,'Segoe UI',sans-serif; color:#253446;">
-<div style="padding:0 0 34px 0;">
+    <!-- Zentrum -->
+    <circle cx="410" cy="310" r="78" fill="#f0f7ff" stroke="#90cdf4" stroke-width="2" />
+    <text x="410" y="303" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a5f">Forschungszyklus</text>
+    <text x="410" y="323" text-anchor="middle" font-size="12" fill="#3b6998">Kuckartz (2016)</text>
 
-<div style="display:flex; align-items:stretch;">
+    <!-- Schritt 01 (oben) -->
+    <g transform="translate(320, 42)">
+      <rect x="0" y="0" width="180" height="76" rx="12" fill="#ebf4ff" stroke="#3182ce" stroke-width="2" />
+      <circle cx="24" cy="24" r="13" fill="#3182ce" />
+      <text x="24" y="29" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">01</text>
+      <text x="108" y="33" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">Initiierende</text>
+      <text x="108" y="49" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">Textarbeit</text>
+    </g>
 
-<div style="flex:1 1 0; min-width:0; border:2px solid #24558a; border-radius:12px; padding:12px 9px 14px; background:#eff3f7; min-height:220px; hyphens:auto; overflow-wrap:break-word;">
-<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#24558a; color:#fff; font-size:14px; font-weight:700;">01</div>
-<div style="font-size:15px; line-height:1.25; font-weight:700; color:#24558a; margin:10px 0; min-height:38px;">Initiierende Textarbeit</div>
+    <!-- Schritt 02 (oben rechts) -->
+    <g transform="translate(525, 135)">
+      <rect x="0" y="0" width="185" height="76" rx="12" fill="#ebf4ff" stroke="#3182ce" stroke-width="2" />
+      <circle cx="24" cy="24" r="13" fill="#3182ce" />
+      <text x="24" y="29" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">02</text>
+      <text x="110" y="33" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">Entwicklung der</text>
+      <text x="110" y="49" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">Hauptkategorien</text>
+    </g>
+
+    <!-- Schritt 03 (unten rechts) -->
+    <g transform="translate(575, 344)">
+      <rect x="0" y="0" width="185" height="76" rx="12" fill="#ebf4ff" stroke="#3182ce" stroke-width="2" />
+      <circle cx="24" cy="24" r="13" fill="#3182ce" />
+      <text x="24" y="29" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">03</text>
+      <text x="110" y="33" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">Codieren entlang</text>
+      <text x="110" y="49" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">der Hauptkategorien</text>
+    </g>
+
+    <!-- Schritt 04 (unten rechts-mitte) -->
+    <g transform="translate(435, 515)">
+      <rect x="0" y="0" width="185" height="76" rx="12" fill="#ebf4ff" stroke="#3182ce" stroke-width="2" />
+      <circle cx="24" cy="24" r="13" fill="#3182ce" />
+      <text x="24" y="29" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">04</text>
+      <text x="110" y="33" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">Bündelung der</text>
+      <text x="110" y="49" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">codierten Textstellen</text>
+    </g>
+
+    <!-- Schritt 05 (unten links-mitte) -->
+    <g transform="translate(200, 515)">
+      <rect x="0" y="0" width="185" height="76" rx="12" fill="#ebf4ff" stroke="#3182ce" stroke-width="2" />
+      <circle cx="24" cy="24" r="13" fill="#3182ce" />
+      <text x="24" y="29" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">05</text>
+      <text x="110" y="33" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">Induktives Bestimmen</text>
+      <text x="110" y="49" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">von Subkategorien</text>
+    </g>
+
+    <!-- Schritt 06 (unten links) -->
+    <g transform="translate(60, 344)">
+      <rect x="0" y="0" width="185" height="76" rx="12" fill="#ebf4ff" stroke="#3182ce" stroke-width="2" />
+      <circle cx="24" cy="24" r="13" fill="#3182ce" />
+      <text x="24" y="29" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">06</text>
+      <text x="110" y="41" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">Zweiter Codierdurchlauf</text>
+    </g>
+
+    <!-- Schritt 07 (oben links) -->
+    <g transform="translate(110, 135)">
+      <rect x="0" y="0" width="185" height="76" rx="12" fill="#ebf4ff" stroke="#3182ce" stroke-width="2" />
+      <circle cx="24" cy="24" r="13" fill="#3182ce" />
+      <text x="24" y="29" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">07</text>
+      <text x="110" y="33" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">Auswertung &amp;</text>
+      <text x="110" y="49" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">Interpretation</text>
+    </g>
+
+    <!-- Pfeile 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 (im Vordergrund) -->
+    <!-- 01 -> 02 -->
+    <path d="M 508 98 A 195 195 0 0 1 564 130" fill="none" stroke="#2b6cb0" stroke-width="2.5" marker-end="url(#arrow-solid)" />
+
+    <!-- 02 -> 03 -->
+    <path d="M 653 222 A 205 205 0 0 1 664 334" fill="none" stroke="#2b6cb0" stroke-width="2.5" marker-end="url(#arrow-solid)" />
+
+    <!-- 03 -> 04 -->
+    <path d="M 624 430 A 205 205 0 0 1 571 505" fill="none" stroke="#2b6cb0" stroke-width="2.5" marker-end="url(#arrow-solid)" />
+
+    <!-- 04 -> 05 -->
+    <path d="M 432 572 A 205 205 0 0 1 395 572" fill="none" stroke="#2b6cb0" stroke-width="2.5" marker-end="url(#arrow-solid)" />
+
+    <!-- 05 -> 06 -->
+    <path d="M 248 505 A 205 205 0 0 1 196 430" fill="none" stroke="#2b6cb0" stroke-width="2.5" marker-end="url(#arrow-solid)" />
+
+    <!-- 06 -> 07 -->
+    <path d="M 156 334 A 205 205 0 0 1 167 222" fill="none" stroke="#2b6cb0" stroke-width="2.5" marker-end="url(#arrow-solid)" />
+
+    <!-- Gestrichelter Pfeil 07 -> 01 -->
+    <path d="M 256 130 A 195 195 0 0 1 312 98" fill="none" stroke="#4a77a8" stroke-width="2.5" stroke-dasharray="6,5" marker-end="url(#arrow-dashed)" />
+  </svg>
 </div>
-
-<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
-
-<div style="flex:1 1 0; min-width:0; border:2px solid #009ead; border-radius:12px; padding:12px 9px 14px; background:#edf8f9; min-height:220px; hyphens:auto; overflow-wrap:break-word;">
-<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#009ead; color:#fff; font-size:14px; font-weight:700;">02</div>
-<div style="font-size:15px; line-height:1.25; font-weight:700; color:#009ead; margin:10px 0; min-height:38px;">Entwicklung der Hauptkategorien</div>
-</div>
-
-<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
-
-<div style="flex:1 1 0; min-width:0; border:2px solid #8056a5; border-radius:12px; padding:12px 9px 14px; background:#f6f3f9; min-height:220px; hyphens:auto; overflow-wrap:break-word;">
-<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#8056a5; color:#fff; font-size:14px; font-weight:700;">03</div>
-<div style="font-size:15px; line-height:1.25; font-weight:700; color:#8056a5; margin:10px 0; min-height:38px;">Codieren anlang der Hauptkategorien</div>
-
-</div>
-
-<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
-
-<div style="flex:1 1 0; min-width:0; border:2px solid #c43d65; border-radius:12px; padding:12px 9px 14px; background:#fff3f7; min-height:220px; hyphens:auto; overflow-wrap:break-word;">
-<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#c43d65; color:#fff; font-size:14px; font-weight:700;">04</div>
-<div style="font-size:15px; line-height:1.25; font-weight:700; color:#c43d65; margin:10px 0; min-height:38px;">Bündelung der codierten Textstellen</div>
-</div>
-
-<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
-
-<div style="flex:1 1 0; min-width:0; border:2px solid #c43db2; border-radius:12px; padding:12px 9px 14px; background:#fff7fe; min-height:220px; hyphens:auto; overflow-wrap:break-word;">
-<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#c43db2; color:#fff; font-size:14px; font-weight:700;">05</div>
-<div style="font-size:15px; line-height:1.25; font-weight:700; color:#c43db2; margin:10px 0; min-height:38px;">Induktives Bestimmen von Subkategorien</div>
-</div>
-
-<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
-
-<div style="flex:1 1 0; min-width:0; border:2px solid #1a5120; border-radius:12px; padding:12px 9px 14px; background:rgb(247, 255, 248); min-height:220px; hyphens:auto; overflow-wrap:break-word;">
-<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#1a5120; color:#fff; font-size:14px; font-weight:700;">06</div>
-<div style="font-size:15px; line-height:1.25; font-weight:700; color:#1a5120; margin:10px 0; min-height:38px;">Zweiter Codierdurchlauf</div>
-</div>
-
-<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
-
-<div style="flex:1 1 0; min-width:0; border:2px solid #c4683d; border-radius:12px; padding:12px 9px 14px; background:#fff9f6; min-height:220px; hyphens:auto; overflow-wrap:break-word;">
-<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#c4683d; color:#fff; font-size:14px; font-weight:700;">07</div>
-<div style="font-size:15px; line-height:1.25; font-weight:700; color:#c4683d; margin:10px 0; min-height:38px;">Auswertung & Interpretation</div>
-</div>
-
-
-
-</div>
-</div>
-</div>
-
-</section>
 
 ---
 
@@ -219,7 +320,7 @@ Die **Qualitative Inhaltsanalyse** gehört zu den am häufigsten eingesetzten Au
 
 #### Das Beispielinterview
 
-> Dieses Interview begleitet dich durch den gesamten Kurs. Schau dich zuerst in Ruhe um, bevor wir anfangen zu codieren.
+> Dieses Interview begleitet dich nun durch den gesamten Forschungszyklus nach Kuckartz (2016). Führe nun die initiierende Textarbeit hypothetisch aus und gehe mittels sequenziellen lesens durch das Transkript.
 
 <div style="border: 2px solid #1c615c49; border-radius: 12px; padding: 0.8rem 1.3rem;">
 <p style="font-size: 1.0em;">So kannst du das Transkript erkunden:</p>
@@ -578,15 +679,21 @@ init(40);
 
 ### Schritt 2: Entwickeln von thematischen Hauptkategorien
 
-- **Herkunft der Hauptkategorien:** Werden in der Regel **deduktiv** (theoriegeleitet) direkt aus den Forschungsfragen abgeleitet.
-- **Probelauf (Pilotierung):** Testen des vorläufigen Kategoriensystems an ca. 10–25 % des Datenmaterials.
-
-> **Güte- und Qualitätskriterien für Hauptkategorien:**
+- **Herkunft der Hauptkategorien:** Der Großteil der Hauptkategorien wird in der Regel **deduktiv** (theoriegeleitet) direkt aus dem theoretischen Hintegrund abgeleitet.
+- **Probelauf (Pilotierung):** Dieses **deduktive** Kategoriensystems wird zunächst an ca. 10–25 % des Datenmaterials getestet. Hierbei wird auf folgende **Güte und Qualitätkriterien für Hauptkategorien** geachtet:
 > * **Forschungsfragenbezug:** Enge Anbindung an das wissenschaftliche Erkenntnisinteresse.
 > * **Erschöpfung:** Für jeden bedeutsamen Aspekt im Text existiert eine Kategorie.
 > * **Trennschärfe:** Eindeutige Abgrenzbarkeit zwischen den einzelnen Kategorien.
 > * **Innere Kohärenz (Gestalt):** Kategorien bilden ein schlüssiges Gesamtbild.
 > * **Verständlichkeit:** Klare Benennungen für Forschende und Leser:innen.
+
+Erfüllt das Codieren im Probelauf die Gütekriterien, so können die Hauptkategorien als gesetzt gewertet werden.
+Erfüllt das Codieren im Probelauf die Gütekriterien *nicht*, so kann dies beispielsweise bei unzureichender Erschöpfung ein Zeichen für eine induktive Hauptkategorie sein, die in den Daten steckt. 
+
+<!-- class="animate__animated animate__fadeInUp" -->
+> **Kurz gesagt:** 
+> In Schritt 1 werden die **deduktiven Hauptkategorien** an einem **Teil der Daten** geprüft. In diesem Schritt kann sich bereits zeigen, dass *deduktive* Hauptkategorien vielleicht *nicht* in den Daten stecken oder *weitere* *induktive* Hauptkategorien in den Daten stecken.
+ 
 
 **Hier müsste dann noch die Entwicklung der deduktiven Hauptkategorien als Beispielhandlung dargestellt werden (***keine interaktive Übung an dieser Stelle***)**.
 
@@ -1496,6 +1603,14 @@ wird noch entwickelt
 
 ---
 
+### methodische Autor:innen
+
+* **Mayring:** Sehr regelgeleiteter, klassischer Ansatz. Unterscheidet z. B. zwischen *zusammenfassender*, *explizierender* und *strukturierender* Inhaltsanalyse.
+* **Kuckartz:** Fokussiert auf die *thematisch strukturierende qualitative Inhaltsanalyse*. Sehr praxistauglich und optimal abgestimmt auf CAQDAS-Software (z. B. MAXQDA).
+* **Braun & Clarke (Thematic Analysis):** Sehr flexibler, reflexiver Ansatz zur Erfassung und Musterbildung von Themen im Datenmaterial (vor allem im angloamerikanischen Raum verbreitet).
+
+---
+
 ## Check-Up: Wissenstest zur Qualitativen Inhaltsanalyse
 
 {{1}} <section>
@@ -1541,3 +1656,9 @@ In welchem Schritt des Forschungszyklus nach Kuckartz werden die **Subkategorien
 [[ ]] Erst ganz am Ende nach der Verfassung des Forschungsberichts.
 [[?]] **Erklärung:** Subkategorien werden in Schritt 5 induktiv aus den gesammelten Materialien der jeweiligen Hauptkategorie herausdifferenziert.
 </section>
+
+## Literatur
+
+Dresing, T., & Pehl, T. (2024) Praxisbuch Interview, Transkription & Analyse. Anleitungen und Regelsysteme für qualitativ Forschende. 9. Auflage. Marburg: Eigenverlag.
+
+Kuckartz, U., & Rädiker, S. (2022). Qualitative Inhaltsanalyse: Methoden, Praxis, Computerunterstützung (5. Aufl.). Beltz Juventa.
