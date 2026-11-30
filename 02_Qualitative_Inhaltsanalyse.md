@@ -79,7 +79,7 @@ link: https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 
 <!-- class="animate__animated animate__fadeIn" -->
 <div style="border-left: 6px solid #4e66bd; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-Im Rahmen dieses Kurses werden die Schritte 2 und 3 des qualitativen Forschungsprozesses näher beleuchtet. Dies geschieht beispielhaft mit einem immer wiederkehrenden Bezug zu dem hypothetischen, qualitativen Forschungsprojetk aus dem Liascript-Kurs "01_Grundlagen_qualitatives_Forschen". In diesem Forschungsprojekt wurden leitfadengestützte Interviews mit Kindern aus einem Volleyballverein geführt um die folgende Forscungsfrage zu beantworten:
+Im Rahmen dieses Kurses werden die Schritte 2 und 3 des qualitativen Forschungsprozesses näher beleuchtet. Dies geschieht beispielhaft mit einem immer wiederkehrenden Bezug zu dem hypothetischen, qualitativen Forschungsprojetk aus dem Liascript-Kurs "01_Grundlagen_qualitatives_Forschen". In diesem Forschungsprojekt wurden leitfadengestützte Interviews mit Kindern aus einem Volleyballverein geführt um die folgende Forschungsfrage zu beantworten:
 *Welche Bedingungen und Handlungen erleben Kinder im Training als motivationsfördernd?*
 </div>
 
@@ -104,7 +104,10 @@ Nach der Durchführung von leitfadengestützten Interviews (oder anderen qualita
 
 ### Transkriptionsregeln
 
+<!-- class="animate__animated animate__fadeIn" -->
+<div style="border-left: 6px solid #4e66bd; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
 Da beim Verschriftlichen immer Informationsverluste entstehen (z. B. Tonfall, Pausen, Betonung), braucht es **verbindliche Regeln**, die zu deiner Forschungsfrage passen (Dresing & Pehl, 2024; Kuckartz & Rädiker, 2022). Für eine inhaltlich-semantische Auswertung (wie bei Kuckartz) haben sich einfache, gut lesbare Regeln bewährt:
+</div>
 
 - **Wörtlich statt lautsprachlich:** Es wird wörtlich transkribiert, Sprache und Zeichensetzung werden behutsam an das Schriftdeutsch geglättet, ohne den Sinn zu verfälschen (Kuckartz & Rädiker, 2022).
 - **Sprecherkennzeichnung & Absätze:** Jeder Sprechbeitrag erhält einen eigenen Absatz mit klaren Kürzeln (z. B. **I:** für Interviewende, **B:** für Befragte) und ggf. Anonymisierung.
@@ -189,7 +192,7 @@ Kategorien entstehen nicht einfach „aus dem Nichts“. In der qualitativen Inh
 > **Induktiv** = materialgeleitet *aus den Daten heraus entwickeln*. 
 > In der Praxis greifen beide Strategien oft ineinander, sodass eine ***deduktiv-induktive Kategorienbildung*** stattfindet.
 
-### methodische Begriffe
+### Methodische Begriffe
 
 | Begriff | Definition & Bedeutung im Forschungsprozess |
 | :--- | :--- |
@@ -1382,7 +1385,7 @@ init(40);
 #### Das Beispielinterview 
 <section>
 
-#### Autonomie (K1)
+#### <span style="background: linear-gradient(transparent 55%, rgba(44, 17, 177, 0.62) 150%);">Autonomie (K1)</span>.
 <div style="border-left: 6px solid rgba(44, 17, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
 <span style="font-size: 1.0em;">Für unsere erste Hauptkategorie **Autonomie (K1)** haben wir den Prozess der induktiven Kategorienfindung beispielhaft schon einmal gemacht. Aus dem Material wurden **zwei Subkategorien** gefunden.
 </span>
@@ -1393,7 +1396,7 @@ init(40);
 
 **Das Kind erlebt, dass es auswählen, abstimmen oder selbst entscheiden darf.**
 
-- **Ankerzitat:** Wenn wir da so die Wahl haben, so zwischen Pritschen und Baggern zum Beispiel auch, ähm (.) dann ist das alles ein bisschen entspannter. Ich kann dann halt das machen, was mir am meisten Spaß macht, also Pritsche ich dann oft. (Z. 24)
+- **Ankerzitat:** "Wenn wir da so die Wahl haben, so zwischen Pritschen und Baggern zum Beispiel auch, ähm (.) dann ist das alles ein bisschen entspannter. Ich kann dann halt das machen, was mir am meisten Spaß macht, also Pritsche ich dann oft." (Z. 24)
 
 <details>
 <summary>👉 Weitere Beiträge zu K1.1</summary>
@@ -1407,7 +1410,7 @@ init(40);
 
 **Das Kind erlebt Vorgaben ohne Spielraum oder wünscht sich mehr Mitsprache.**
 
-- **Ankerzitat:** Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen, schon doof. (Z. 18)
+- **Ankerzitat:** "Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen, schon doof." (Z. 18)
 
 <details>
 <summary>👉 Weitere Beiträge zu K1.2</summary>
@@ -1438,7 +1441,7 @@ Das Thema „Sinn und Begründung" kommt nur in dieser einen Stelle vor. Für ei
 
 <section>
 
-#### Kompetenzerleben (K2)
+#### <span style="background: linear-gradient(transparent 55%, rgba(44, 17, 177, 0.62) 150%);">Kompetenzerleben (K2)</span>.
 
 <div style="border-left: 6px solid rgba(44, 17, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
 <span style="font-size: 1.0em;">Auch für unserer zweite Hauptkategorie konnten mehrere Subkategorien festgestellt werden.
@@ -1548,13 +1551,13 @@ Das Thema „Sinn und Begründung" kommt nur in dieser einen Stelle vor. Für ei
 | K3.2 | | | |
 | K3.3 | | | |
 
-<details>
-<summary>Musterlösung anzeigen</summary>
-| Hauptkategorie | Subkategorie | Definition | Ankerbeispiel |
-| Soziale Eingebundenheit |---|---|---|
-|---| K3.1 Zugehörigkeit und Gruppenklima | Dazugehören, Stimmung und Wohlbefinden in der Gruppe | „Wir sind halt eine coole Gruppe. Also ich mag die meisten richtig gerne und wir machen auch manchmal sogar so auch was zusammen in der Freizeit. Das Training macht mit denen gleich zehn mal mehr Spaß!." (Z. 79) |
-|---| K3.2 Unterstützung | Hilfe, Tipps und Zuspruch von Mitspielenden | „Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch und man fühlt sich viel besser danach." (Z. 99) |
-|---| K3.3 Wertschätzung und Beziehung | Anerkennung durch das Team, persönliche Zuwendung des Trainers | „MEGA gut, also da fühlt man sich schon irgendwie wichtig so für’s Team auch. Ich wolte direkt noch viel besser spielen!" (Z. 91) |
+<details><summary>Musterlösung anzeigen</summary>
+<table>
+<tr><th>Hauptkategorie</th><th>Subkategorie</th><th>Definition</th><th>Ankerbeispiel</th></tr>
+<tr><td>K3 Soziale Eingebundenheit</td><td>K3.1 Zugehörigkeit und Gruppenklima</td><td>Dazugehören, Stimmung und Wohlbefinden in der Gruppe</td><td>„Wir sind halt eine coole Gruppe. Also ich mag die meisten richtig gerne und wir machen auch manchmal sogar so auch was zusammen in der Freizeit. Das Training macht mit denen gleich zehn mal mehr Spaß!" (Z. 79)</td></tr>
+<tr><td></td><td>K3.2 Unterstützung</td><td>Hilfe, Tipps und Zuspruch von Mitspielenden</td><td>„Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch und man fühlt sich viel besser danach." (Z. 99)</td></tr>
+<tr><td></td><td>K3.3 Wertschätzung und Beziehung</td><td>Anerkennung durch das Team, persönliche Zuwendung des Trainers</td><td>„MEGA gut, also da fühlt man sich schon irgendwie wichtig so für’s Team auch. Ich wollte direkt noch viel besser spielen!" (Z. 91)</td></tr>
+</table>
 </details>
 
 <details>
