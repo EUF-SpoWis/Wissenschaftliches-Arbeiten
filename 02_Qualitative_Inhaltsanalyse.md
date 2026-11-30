@@ -342,7 +342,7 @@ var META = [
   ['Dauer', '23:05 Minuten'],
   ['Form', 'Nicht-standardisiertes Leitfadeninterview']
 ];
-var FRAGE = 'Hier neue Forschungsfrage noch einfügen';
+var FRAGE = 'Welche Bedingungen und Handlungen erleben Kinder im Training als motivationsfördernd?';
 
 // HIER das komplette Transkript einfügen (ersetzt den Beispieltext).
 // Format: Abschnittsüberschriften in eckigen Klammern, die mit
@@ -370,9 +370,9 @@ K: Mh (--) also wir machen immer erst Aufwärmen mit so Laufen und Dehnen und so
 I: Ah okay. Also der Trainer zeigt euch Sachen? Ich kann mir das nicht ganz so gut vorstellen, wie das genau abläuft. Kannst du mir das vielleicht nochmal genauer erklären?
 K: Also meistens stehen wir nach dem Aufwärmen alle so in einem Kreis halt. Und ähm (.) der Trainer macht dann eine Ansage, welche Übung wir machen. Wenn wir die noch gar nicht kennen, dann macht er das einmal vor, wie das geht. Und dann machen wir das so nach, wie er das gemacht hat.
 I: Und wer entscheidet eigentlich, was ihr im Training macht? Dürft ihr euch auch mal was aussuchen?
-K: Meistens sagt der Trainer, was wir machen. Aber am Ende dürfen wir uns manchmal ein Spiel wünschen, und dann stimmen wir ab. Ich wünsch’ mir immer Zwei gegen Zwei, aber meistens gewinnt was anderes ((lacht)).
+K: Meistens sagt der Trainer, was wir machen. Aber am Ende dürfen wir uns manchmal ein Spiel wünschen, und dann stimmen wir ab. Ich wünsch’ mir immer Zwei gegen Zwei, aber meistens gewinnt was anderes ((lacht)). Das ist schon deprimierend.
 I: ((lacht)) Ach wie schade. Und wie findest du das, dass der Trainer meistens bestimmt, was gemacht wird?
-K: Eigentlich okay. Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen.
+K: Eigentlich okay. Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen, schon doof.
 I: Gab es denn schon mal Situationen, wo du dir etwas aussuchen durftest?
 K: Ja, bei manchen Übungen sagt der Trainer schon, dass wir uns da eine Variante aussuchen können. 
 I: Fällt dir da ein Beispiel zu ein? 
@@ -411,7 +411,7 @@ K: Der guckt uns immer genau zu und geht in der Halle rum. Wenn wir was falsch m
 I: Kommt er dann manchmal auch zu dir und hilft dir?
 K: Ja, genau. Letzte Woche ähm (--) hat er mir sogar extra gezeigt, wie (.) also wie ich besser aufschlagen kann. Und er äh (.) hat sich dann so richtig Zeit dafür genommen, obwohl die anderen alle schon fertig waren.
 I: Habe ich das richtig verstanden, dass es dir wichtig war, dass der Trainer dir extra Zeit gegeben hat?
-K: Ja, schon, weil er mir dann genau gezeigt hat, was ich falsch mache. Danach habe ich die Übung halt auch echt besser gemacht so. Also mein Aufschlag hat sich so richtig dadurch verbessert, glaube ich.
+K: Ja, schon, weil er mir dann genau gezeigt hat, was ich falsch mache. Danach habe ich die Übung halt auch echt besser gemacht so. Also mein Aufschlag hat sich so richtig dadurch verbessert, glaube ich. Das war so ein richtig cooles AHA-Erlebnis!
 I: Hat er dich dabei auch mal gelobt?
 K: Ja, er hat dann so ‚Genau so!‘ gesagt und den Daumen hochgehalten.
 I: Das freut mich! Und gibt der Trainer auch mal Rückmeldungen? Also, dass er sagt, wie’s gelaufen ist?
@@ -425,7 +425,7 @@ K: Mh (--), weil ich das dann direkt besser machen kann, glaube ich.
 I: Mhm. Und wie ist das eigentlich, wenn mal was nicht so klappt im Training?
 K: Ähm, ja das ist manchmal blöd, (--) aber passiert halt.
 I: Sagt der Trainer dann was dazu, wenn ein Fehler passiert?
-K: Also meistens sagt er einfach, wie man’s besser machen kann. Nicht so, dass er schimpft oder so.
+K: Also meistens sagt er einfach, wie man’s besser machen kann. Nicht so, dass er schimpft oder so. Wenn es dann besser klappt, ist das ja auch voll gut.
 I: Ach so ist das, mhm, okay. Erzähl mir doch mal von einem Moment im Training, auf den du richtig stolz warst.
 K: Also letzte Woche ähm (.) da, also da hatten wir ein Turnier (.) und bei dem habe ich ein Ball gerettet so, der eigentlich schon viel zu weit weg war so. Da war ich richtig stolz auf mich, weil ich echt nicht gedacht hätte, dass ich den noch kriege.
 I: Das klingt toll! Woran liegt es denn, dass du so etwas jetzt hinkriegst?
@@ -440,7 +440,7 @@ K: Nein, nein, mit meiner Gruppe ((lacht)).
 I: Ich würde sehr gerne noch etwas mehr über eure Gruppe erfahren. Stell dir mal vor, ein neues Kind würde zu euch ins Team kommen. Was würdest du ihm oder ihr über eure Gruppe erzählen?
 K: Dass es einfach das Beste ist, mit allen zusammen zu spielen!
 I: Aha, wieso ist das das Beste?
-K: Mhm (--) naja. Wir sind halt eine coole Gruppe. Also ich mag die meisten richtig gerne und wir machen auch manchmal sogar auch was zusammen. Äh, also so in der Freizeit meine ich, wenn wir nicht beim Training sind.
+K: Mhm (--) naja. Wir sind halt eine coole Gruppe. Also ich mag die meisten richtig gerne und wir machen auch manchmal sogar so auch was zusammen in der Freizeit. Das Training macht mit denen gleich zehn Mal mehr Spaß!
 I: Das ist ja schön. Seid ihr beim Training denn immer eine feste Gruppe, also immer die gleichen Leute?
 K: Ja, genau. Manchmal aber (--) ähm teilen wir uns die Halle ja, aber auch mit so anderen Gruppen aus unserem Verein. Die sind dann meistens älter als wir. Und am Ende spielen wir dann auch mal mit denen zusammen.
 I: Ah, okay. Und wie findest du das so?
@@ -452,7 +452,7 @@ K: Halt nicht die aus dem Training. Wir haben da Teams gemischt mit den Älteren
 I: Mhm. Du hast vorhin schon von dem Turnier erzählt, bei dem du den Ball gerettet hast. Wie haben die anderen aus deiner Mannschaft da reagiert?
 K: Die ganze Mannschaft hat danach total gejubelt, das war richtig cool!
 I: Wie war das für dich, als die anderen so gejubelt haben?
-K: MEGA gut, also da fühlt man sich schon irgendwie wichtig (.) so für’s Team auch.
+K: MEGA gut, also da fühlt man sich schon irgendwie wichtig (.) so für’s Team auch. Ich wollte direkt noch viel besser spielen!
 I: Ja, sehr cool. Und wie ist es sonst so mit den anderen im Team, also aus deiner Mannschaft; helft ihr euch da gegenseitig?
 K: Ja klar. Also wenn zum Beispiel, ähm (--) jemand was nicht so gut kann, zeigen die anderen das manchmal auch. Ich habe letztens da ’ner anderen meinen kleinen Trick für’s Baggern gezeigt. Hat danach auch besser geklappt!
 I: Oh wow. Wird dir auch manchmal geholfen von anderen?
@@ -460,11 +460,11 @@ K: Ja, auch. Die eine kann das besser, der andere halt das. Wenn mir jemand ’n
 I: Und wenn du im Training mal etwas nicht verstehst, kannst du dann einfach fragen?
 K: Mh (--) ja schon, aber ich frag’ meistens erst die neben mir. Die erklärt mir das dann nochmal in Ruhe.
 I: Und wenn dir im Spiel mal ein Fehler passiert, wie reagieren die anderen dann?
-K: Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch.
+K: Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch und man fühlt sich viel besser danach. 
 I: Mhm, okay. Und wie läuft das, wenn ihr zu zweit oder in Teams übt? Wer ist da mit wem?
 K: Meistens suche ich mir <Name> aus, weil wir uns schon lange kennen und gut verstehen. Zu zweit macht das auch mehr Spaß als alleine, weil man sich gegenseitig helfen kann.
 I: Mhm, verstehe. Und wie ist die Stimmung bei euch in der Gruppe?
-K: Ja also (--) es ist halt schon alles eher so lustig und locker bei uns. Wir lachen ganz viel zusammen, auch mit dem Trainer. Der macht dann manchmal auch so Späße. Und wenn ich mal ’nen Ball verhaue, so richtig weit weg, dann äh (.) lache ich da ja auch drüber, und die anderen lachen mit, aber nicht gemein.
+K: Ja also (--) es ist halt schon alles eher so lustig und locker bei uns. Wäre auch voll blöd, wenn es so nur ernst wäre. Wir lachen ganz viel zusammen, auch mit dem Trainer. Der macht dann manchmal auch so Späße. Und wenn ich mal ’nen Ball verhaue, so richtig weit weg, dann äh (.) lache ich da ja auch drüber, und die anderen lachen mit, aber nicht gemein.
 I: Das ist wirklich lustig. Und wie findest du denn eigentlich deinen Trainer so?
 K: Er ist gut.
 I: Fällt dir eine konkrete Situation ein, in der du das gemerkt hast?
@@ -475,7 +475,7 @@ K: Mh (---) ja. Also letztens hatte ich ein richtig schlechtes Spiel und war zie
 I: Ah okay, verstehe. Gut (--) danke, dass du mir so viele Sachen über dein Training erzählen konntest. Ich kann mir das jetzt schon viel besser vorstellen. Ich wollte dich noch eine letzte Sache fragen, wenn das okay ist?
 K: Mhm.
 I: Stell dir mal vor, du dürftest für einen Tag mal das Training selber zusammenstellen. Eins, in dem du dich so richtig gut und stark fühlst. Wie würde das aussehen?
-K: Oh (.) mh. Also (--) auf jeden Fall würden wir ganz viel Aufschlag machen, weil ich da ja gut bin, aber nicht nur, so (.) auch Sachen, die ich noch nicht so kann, aber nicht zu schwer. Also so, dass man’s schafft, wenn man sich ein bisschen anstrengt. Und der Trainer würde zwischendurch immer mal kurz zu einem hinkommen und was sagen, so wie: „Das war schon gut“ oder so und dann zeigen, was man noch besser machen kann. Und ähm (.) wir würden ganz am Anfang schon ein Spiel machen, bei dem wir die Teams aber selber bestimmen können. Und, dass man auch mal selber entscheiden darf, was man üben will. Und wenn wir dann spielen, dass die anderen halt auch so mitjubeln, wenn was klappt, so wie beim Turnier. Das ist schon richtig nice, wenn man merkt, dass die sich mitfreuen. Das wär’ dann so (--) ja, das wär’ mein perfektes Training, wo ich richtig Bock darauf hätte!
+K: Oh (.) mh. Also (--) auf jeden Fall würden wir ganz viel Aufschlag machen, weil ich da ja gut bin und das Spaß macht. Aber auch nicht nur! Auch so (.) Sachen, die ich noch nicht so kann, aber nicht zu schwer. Also so, dass man’s schafft, wenn man sich ein bisschen anstrengt. Und der Trainer würde zwischendurch immer mal kurz zu einem hinkommen und was sagen, so wie: „Das war schon gut“ oder so und dann zeigen, was man noch besser machen kann. Und ähm (.) wir würden ganz am Anfang schon ein Spiel machen, bei dem wir die Teams aber selber bestimmen können. Und, dass man auch mal selber entscheiden darf, was man üben will. Und wenn wir dann spielen, dass die anderen halt auch so mitjubeln, wenn was klappt, so wie beim Turnier. Das ist schon richtig nice, wenn man merkt, dass die sich mitfreuen. Das wär’ dann so (--) ja, das wär’ mein perfektes Training, wo ich richtig Bock darauf hätte!
 I: Mhm, das klingt richtig gut. Du hast gesagt, du würdest merken, dass du etwas schaffst, wenn du dich ein bisschen anstrengst. Wie fühlt sich das für dich an?
 K: So (.) stolz, irgendwie. Und auch so, ich kann das jetzt. Dann will man gleich noch mehr machen.
 I: Danke dir, das war richtig schön zu hören. Gibt’s sonst noch was, das du mir erzählen möchtest?
@@ -770,12 +770,12 @@ var AUS = [
     [[['S1', 'Ich würde sehr gerne noch etwas mehr über eure Gruppe erfahren. Stell dir mal vor, ein neues Kind würde zu euch ins Team kommen. Was würdest du ihm oder ihr über eure Gruppe erzählen?'],
       ['S2', 'Dass es einfach das Beste ist, mit allen zusammen zu spielen!'],
       ['S1', 'Aha, wieso ist das das Beste?'],
-      ['S2', 'Mhm (--) naja. Wir sind halt eine coole Gruppe. Also ich mag die meisten richtig gerne und wir machen auch manchmal sogar auch was zusammen. Äh, also so in der Freizeit meine ich, wenn wir nicht beim Training sind.']],
+      ['S2', 'Mhm (--) naja. Wir sind halt eine coole Gruppe. Also ich mag die meisten richtig gerne und wir machen auch manchmal sogar so auch was zusammen in der Freizeit. Das Training macht mit denen gleich zehn Mal mehr Spaß!']],
      'k3', 'Hier geht es um soziale Eingebundenheit, weil das Kind davon erzählt, dass es sich in der Gruppe wohlfühlt, die anderen mag und auch in der Freizeit etwas mit ihnen unternimmt.']
   ]},
   {titel: 'Ausschnitt 4', units: [
     [[['S1', 'Stell dir mal vor, du dürftest für einen Tag mal das Training selber zusammenstellen. Eins, in dem du dich so richtig gut und stark fühlst. Wie würde das aussehen?'],
-      ['S2', 'Oh (.) mh. Also (--) auf jeden Fall würden wir ganz viel Aufschlag machen, weil ich da ja gut bin, aber nicht nur, so (.) auch Sachen, die ich noch nicht so kann, aber nicht zu schwer. Also so, dass man’s schafft, wenn man sich ein bisschen anstrengt. Und der Trainer würde zwischendurch immer mal kurz zu einem hinkommen und was sagen, so wie: „Das war schon gut“ oder so und dann zeigen, was man noch besser machen kann.']],
+      ['S2', 'Oh (.) mh. Also (--) auf jeden Fall würden wir ganz viel Aufschlag machen, weil ich da ja gut bin und das Spaß macht. Aber auch nicht nur! Auch so (.) Sachen, die ich noch nicht so kann, aber nicht zu schwer. Also so, dass man’s schafft, wenn man sich ein bisschen anstrengt. Und der Trainer würde zwischendurch immer mal kurz zu einem hinkommen und was sagen, so wie: „Das war schon gut“ oder so und dann zeigen, was man noch besser machen kann.']],
      'k2', 'Hier geht es um Kompetenzerleben, weil das Kind sich Anforderungen wünscht, die zu seinem Können passen (fordernd, aber schaffbar), und Rückmeldungen des Trainers, die zeigen, was es noch besser machen kann.'],
     [[['S2', 'Und ähm (.) wir würden ganz am Anfang schon ein Spiel machen, bei dem wir die Teams aber selber bestimmen können. Und, dass man auch mal selber entscheiden darf, was man üben will.']],
      'k1', 'Hier geht es um Autonomie, weil das Kind sich wünscht, die Teams selbst zu bestimmen und selbst zu entscheiden, was geübt wird.'],
@@ -981,7 +981,7 @@ var META = [
   ['Dauer', '23:05 Minuten'],
   ['Form', 'Nicht-standardisiertes Leitfadeninterview']
 ]
-var FRAGE = 'Hier neue Forschungsfrage noch einfügen';
+var FRAGE = 'Welche Bedingungen und Handlungen erleben Kinder im Training als motivationsfördernd?';
 
 // HIER das komplette codierte Transkript einfügen (ersetzt den Beispieltext).
 // Überschriften in eckigen Klammern, die mit Einstiegsphase, Themenblock
@@ -1008,9 +1008,9 @@ K: Mh (--) also wir machen immer erst Aufwärmen mit so Laufen und Dehnen und so
 I: Ah okay. Also der Trainer zeigt euch Sachen? Ich kann mir das nicht ganz so gut vorstellen, wie das genau abläuft. Kannst du mir das vielleicht nochmal genauer erklären?
 K: Also meistens stehen wir nach dem Aufwärmen alle so in einem Kreis halt. Und ähm (.) der Trainer macht dann eine Ansage, welche Übung wir machen. Wenn wir die noch gar nicht kennen, dann macht er das einmal vor, wie das geht. Und dann machen wir das so nach, wie er das gemacht hat.
 I: Aha, und wer entscheidet eigentlich, was ihr im Training macht? Dürft ihr euch auch mal was aussuchen? B
-K: Meistens sagt der Trainer, was wir machen. Aber am Ende dürfen wir uns manchmal ein Spiel wünschen, und dann stimmen wir ab. Ich wünsch’ mir immer Zwei gegen Zwei, aber meistens gewinnt was anderes ((lacht)). B
+K: Meistens sagt der Trainer, was wir machen. Aber am Ende dürfen wir uns manchmal ein Spiel wünschen, und dann stimmen wir ab. Ich wünsch’ mir immer Zwei gegen Zwei, aber meistens gewinnt was anderes ((lacht)). Das ist schon deprimierend. B
 I: ((lacht)) Ach wie schade. Und wie findest du das, dass der Trainer meistens bestimmt, was gemacht wird? B
-K: Eigentlich okay. Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen. B
+K: Eigentlich okay. Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen, schon doof. B
 I: Gab es denn schon mal Situationen, wo du dir etwas aussuchen durftest? B
 K: Ja, bei manchen Übungen sagt der Trainer schon, dass wir uns da eine Variante aussuchen können. B
 I: Fällt dir da ein Beispiel zu ein? B
@@ -1047,7 +1047,7 @@ K: Der guckt uns immer genau zu und geht in der Halle rum. Wenn wir was falsch m
 I: Kommt er dann manchmal auch zu dir und hilft dir? O
 K: Ja, genau. Letzte Woche ähm (--) hat er mir sogar extra gezeigt, wie (.) also wie ich besser aufschlagen kann. Und er äh (.) hat sich dann so richtig Zeit dafür genommen, obwohl die anderen alle schon fertig waren. O
 I: Habe ich das richtig verstanden, dass es dir wichtig war, dass der Trainer dir extra Zeit gegeben hat? O
-K: Ja, schon, weil er mir dann genau gezeigt hat, was ich falsch mache. Danach habe ich die Übung halt auch echt besser gemacht so. Also mein Aufschlag hat sich so richtig dadurch verbessert, glaube ich. O
+K: Ja, schon, weil er mir dann genau gezeigt hat, was ich falsch mache. Danach habe ich die Übung halt auch echt besser gemacht so. Also mein Aufschlag hat sich so richtig dadurch verbessert, glaube ich. Das war so ein richtig cooles AHA-Erlebnis. O
 I: Hat er dich dabei auch mal gelobt? O
 K: Ja, er hat dann so ‚Genau so!‘ gesagt und den Daumen hochgehalten. O
 I: Das freut mich! Und gibt der Trainer auch mal Rückmeldungen? Also, dass er sagt, wie’s gelaufen ist? O
@@ -1061,7 +1061,7 @@ K: Mh (--), weil ich das dann direkt besser machen kann, glaube ich. O
 I: Mhm. Und wie ist das eigentlich, wenn mal was nicht so klappt im Training? O
 K: Ähm, ja das ist manchmal blöd, (--) aber passiert halt. O
 I: Sagt der Trainer dann was dazu, wenn ein Fehler passiert? O
-K: Also meistens sagt er einfach, wie man’s besser machen kann. Nicht so, dass er schimpft oder so. O
+K: Also meistens sagt er einfach, wie man’s besser machen kann. Nicht so, dass er schimpft oder so. Wenn es dann besser klappt, ist das ja auch voll gut. O
 I: Ach so ist das, mhm, okay. Erzähl mir doch mal von einem Moment im Training, auf den du richtig stolz warst. O
 K: Also letzte Woche ähm (.) da, also da hatten wir ein Turnier (.) und bei dem habe ich ein Ball gerettet so, der eigentlich schon viel zu weit weg war so. Da war ich richtig stolz auf mich, weil ich echt nicht gedacht hätte, dass ich den noch kriege. O
 I: Das klingt toll! Woran liegt es denn, dass du so etwas jetzt hinkriegst? O
@@ -1074,7 +1074,7 @@ K: Nein, nein, mit meiner Gruppe ((lacht)).
 I: Ich würde sehr gerne noch etwas mehr über eure Gruppe erfahren. Stell dir mal vor, ein neues Kind würde zu euch ins Team kommen. Was würdest du ihm oder ihr über eure Gruppe erzählen? G
 K: Dass es einfach das Beste ist, mit allen zusammen zu spielen! G
 I: Aha, wieso ist das das Beste? G
-K: Mhm (--) naja. Wir sind halt eine coole Gruppe. Also ich mag die meisten richtig gerne und wir machen auch manchmal sogar auch was zusammen. Äh, also so in der Freizeit meine ich, wenn wir nicht beim Training sind. G
+K: Mhm (--) naja. Wir sind halt eine coole Gruppe. Also ich mag die meisten richtig gerne und wir machen auch manchmal sogar so auch was zusammen in der Freizeit. Das Training macht mit denen gleich zehn Mal mehr Spaß! G
 I: Das ist ja schön. Seid ihr beim Training denn immer eine feste Gruppe, also immer die gleichen Leute? G
 K: Ja, genau. Manchmal aber (--) ähm teilen wir uns die Halle ja, aber auch mit so anderen Gruppen aus unserem Verein. Die sind dann meistens älter als wir. Und am Ende spielen wir dann auch mal mit denen zusammen. G
 I: Ah, okay. Und wie findest du das so? G
@@ -1086,7 +1086,7 @@ K: Halt nicht die aus dem Training. Wir haben da Teams gemischt mit den Älteren
 I: Mhm. Du hast vorhin schon von dem Turnier erzählt, bei dem du den Ball gerettet hast. Wie haben die anderen aus deiner Mannschaft da reagiert? G
 K: Die ganze Mannschaft hat danach total gejubelt, das war richtig cool! G
 I: Wie war das für dich, als die anderen so gejubelt haben? G
-K: MEGA gut, also da fühlt man sich schon irgendwie wichtig (.) so für’s Team auch. G
+K: MEGA gut, also da fühlt man sich schon irgendwie wichtig (.) so für’s Team auch. Ich wollte direkt noch viel besser spielen! G
 I: Ja, sehr cool. Und wie ist es sonst so mit den anderen im Team, also aus deiner Mannschaft; helft ihr euch da gegenseitig? G
 K: Ja klar. Also wenn zum Beispiel, ähm (--) jemand was nicht so gut kann, zeigen die anderen das manchmal auch. Ich habe letztens da ’ner anderen meinen kleinen Trick für’s Baggern gezeigt. Hat danach auch besser geklappt! G
 I: Oh wow. Wird dir auch manchmal geholfen von anderen? G
@@ -1094,11 +1094,11 @@ K: Ja, auch. Die eine kann das besser, der andere halt das. Wenn mir jemand ’n
 I: Und wenn du im Training mal etwas nicht verstehst, kannst du dann einfach fragen? G
 K: Mh (--) ja schon, aber ich frag’ meistens erst die neben mir. Die erklärt mir das dann nochmal in Ruhe. G
 I: Und wenn dir im Spiel mal ein Fehler passiert, wie reagieren die anderen dann? G
-K: Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch. G
+K: Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch und man fühlt sich viel besser danach. G
 I: Mhm, okay. Und wie läuft das, wenn ihr zu zweit oder in Teams übt? Wer ist da mit wem? G
 K: Meistens suche ich mir <Name> aus, weil wir uns schon lange kennen und gut verstehen. Zu zweit macht das auch mehr Spaß als alleine, weil man sich gegenseitig helfen kann. G
 I: Mhm, verstehe. Und wie ist die Stimmung bei euch in der Gruppe? G
-K: Ja also (--) es ist halt schon alles eher so lustig und locker bei uns. Wir lachen ganz viel zusammen, auch mit dem Trainer. Der macht dann manchmal auch so Späße. Und wenn ich mal ’nen Ball verhaue, so richtig weit weg, dann äh (.) lache ich da ja auch drüber, und die anderen lachen mit, aber nicht gemein. G
+K: Ja also (--) es ist halt schon alles eher so lustig und locker bei uns. Wäre auch voll blöd, wenn es so nur ernst wäre. Wir lachen ganz viel zusammen, auch mit dem Trainer. Der macht dann manchmal auch so Späße. Und wenn ich mal ’nen Ball verhaue, so richtig weit weg, dann äh (.) lache ich da ja auch drüber, und die anderen lachen mit, aber nicht gemein. G
 I: Das ist wirklich lustig. Und wie findest du denn eigentlich deinen Trainer so?
 K: Er ist gut.
 I: Fällt dir eine konkrete Situation ein, in der du das gemerkt hast? G/O
@@ -1107,7 +1107,7 @@ K: Mh (---) ja. Also letztens hatte ich ein richtig schlechtes Spiel und war zie
 I: Ah okay, verstehe. Gut (--) danke, dass du mir so viele Sachen über dein Training erzählen konntest. Ich kann mir das jetzt schon viel besser vorstellen. Ich wollte dich noch eine letzte Sache fragen, wenn das okay ist?
 K: Mhm.
 I: Stell dir mal vor, du dürftest für einen Tag mal das Training selber zusammenstellen. Eins, in dem du dich so richtig gut und stark fühlst. Wie würde das aussehen?
-K: Oh (.) mh. Also (--) auf jeden Fall würden wir ganz viel Aufschlag machen, weil ich da ja gut bin, aber nicht nur, so (.) auch Sachen, die ich noch nicht so kann, aber nicht zu schwer. Also so, dass man’s schafft, wenn man sich ein bisschen anstrengt. Und der Trainer würde zwischendurch immer mal kurz zu einem hinkommen und was sagen, so wie: „Das war schon gut“ oder so und dann zeigen, was man noch besser machen kann. O
+K: Oh (.) mh. Also (--) auf jeden Fall würden wir ganz viel Aufschlag machen, weil ich da ja gut bin und das Spaß macht. Aber auch nicht nur! Auch so (.) Sachen, die ich noch nicht so kann, aber nicht zu schwer. Also so, dass man’s schafft, wenn man sich ein bisschen anstrengt. Und der Trainer würde zwischendurch immer mal kurz zu einem hinkommen und was sagen, so wie: „Das war schon gut“ oder so und dann zeigen, was man noch besser machen kann. O
 K: Und ähm (.) wir würden ganz am Anfang schon ein Spiel machen, bei dem wir die Teams aber selber bestimmen können. Und, dass man auch mal selber entscheiden darf, was man üben will. B
 K: Und wenn wir dann spielen, dass die anderen halt auch so mitjubeln, wenn was klappt, so wie beim Turnier. Das ist schon richtig nice, wenn man merkt, dass die sich mitfreuen. G
 K: Das wär’ dann so (--) ja, das wär’ mein perfektes Training, wo ich richtig Bock darauf hätte!
@@ -1384,7 +1384,7 @@ init(40);
 
 #### Autonomie (K1)
 <div style="border-left: 6px solid rgba(44, 17, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-<span style="font-size: 1.0em;">Für unsere erste Hauptkategorie Autonomie (K1) haben wir den Prozess der induktiven Kategorienfindung beispielhaft schon einmal gemacht. Aus dem Material wurden zwei Subkategorien gefunden.
+<span style="font-size: 1.0em;">Für unsere erste Hauptkategorie **Autonomie (K1)** haben wir den Prozess der induktiven Kategorienfindung beispielhaft schon einmal gemacht. Aus dem Material wurden **zwei Subkategorien** gefunden.
 </span>
 </div>
 
@@ -1393,15 +1393,13 @@ init(40);
 
 **Das Kind erlebt, dass es auswählen, abstimmen oder selbst entscheiden darf.**
 
-- Z. 20: „Ja, bei manchen Übungen sagt der Trainer schon, dass wir uns da eine Variante aussuchen können."
-- Z. 22: „… Da dürfen wir auch ganz oft selber entscheiden, wann wir da wechseln."
+- **Ankerzitat:** Wenn wir da so die Wahl haben, so zwischen Pritschen und Baggern zum Beispiel auch, ähm (.) dann ist das alles ein bisschen entspannter. Ich kann dann halt das machen, was mir am meisten Spaß macht, also Pritsche ich dann oft. (Z. 24)
 
 <details>
 <summary>👉 Weitere Beiträge zu K1.1</summary>
-- Z. 16: „… Aber am Ende dürfen wir uns manchmal ein Spiel wünschen, und dann stimmen wir ab. …"
-- Z. 22 (Fortsetzung): „… machen wir das dann oft einfach auch so wie wir wollen, wenn er gerade mal nicht aufpasst."
-- Z. 24: „Wenn wir da so die Wahl haben … dann ist das alles ein bisschen entspannter. Ich kann dann halt das machen, was mir am meisten Spaß macht …"
-- Z. 112: „… ein Spiel machen, bei dem wir die Teams aber selber bestimmen können. Und, dass man auch mal selber entscheiden darf, was man üben will."
+- Z. 20: „Ja, bei manchen Übungen sagt der Trainer schon, dass wir uns da eine Variante aussuchen können."
+- Z. 22: „[...]. Da dürfen wir auch ganz oft selber entscheiden, wann wir da wechseln. Genau (.) und manchmal sagt der Trainer dann schon so: „Nach fünf-mal wird gewechselt“, aber ehrlich gesagt (.) machen wir das dann oft einfach auch so wie wir wollen, wenn er gerade mal nicht aufpasst."
+- Z. 112: "Und ähm (.) wir würden ganz am Anfang schon ein Spiel machen, bei dem wir die Teams aber selber bestimmen können. Und, dass man auch mal selber entscheiden darf, was man üben will. "
 </details>
 
 <span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f3a618e; border-radius: 12px; padding: 0.4rem 1rem;">**K1.2 Fremdbestimmung und fehlender Einfluss** </span>
@@ -1409,18 +1407,17 @@ init(40);
 
 **Das Kind erlebt Vorgaben ohne Spielraum oder wünscht sich mehr Mitsprache.**
 
-- Z. 16: „Meistens sagt der Trainer, was wir machen. …"
-- Z. 18: „… manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen."
+- **Ankerzitat:** Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen, schon doof. (Z. 18)
 
 <details>
 <summary>👉 Weitere Beiträge zu K1.2</summary>
-- Z. 16 (Fortsetzung): „… Ich wünsch’ mir immer Zwei gegen Zwei, aber meistens gewinnt was anderes."
+- Z. 16: "Meistens sagt der Trainer, was wir machen. Aber am Ende dürfen wir uns manchmal ein Spiel wünschen, und dann stimmen wir ab. Ich wünsch’ mir immer Zwei gegen Zwei, aber meistens gewinnt was anderes ((lacht)). Das ist schon deprimierend."
 </details>
 
 
 <details>
 <summary>❗Ein Beitrag bleibt ohne Subkategorie </summary>
-- Z. 28: „… wenn wir zum Beispiel Pritschen gegen die Wand machen sollen und der Trainer nur sagt: ‚Das machen wir jetzt zehn Minuten‘ und man weiß gar nicht richtig, wofür das gut ist. …"
+- Z. 28: " [...] wenn wir zum Beispiel Pritschen gegen die Wand machen sollen und der Trainer nur sagt: ‚Das machen wir jetzt zehn Minuten‘ und man weiß gar nicht richtig, wofür das gut ist. Dann mach’ ich das halt, aber so richtig Lust hab’ ich dann nicht, weil ist ja auch langweilig irgendwann."
 
 Das Thema „Sinn und Begründung" kommt nur in dieser einen Stelle vor. Für eine eigene Subkategorie reicht das nicht. Nicht jeder Beitrag braucht eine Subkategorie, einzelne Stellen dürfen offen bleiben.
 </details>
@@ -1432,8 +1429,8 @@ Das Thema „Sinn und Begründung" kommt nur in dieser einen Stelle vor. Für ei
 
 | Hauptkategorie | Subkategorie | Ankerbeispiel |
 |---|---|---|
-| K1 Autonomie | K1.1 Wahl- und Mitbestimmungsmöglichkeiten | „Bei manchen Übungen sagt der Trainer schon, dass wir uns da eine Variante aussuchen können." (Z. 20) |
-| | K1.2 Fremdbestimmung und fehlender Einfluss | „Dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen." (Z. 18) |
+| K1 Autonomie | **K1.1 Wahl- und Mitbestimmungsmöglichkeiten** | Wenn wir da so die Wahl haben, so zwischen Pritschen und Baggern zum Beispiel auch, ähm (.) dann ist das alles ein bisschen entspannter. Ich kann dann halt das machen, was mir am meisten Spaß macht, also Pritsche ich dann oft. (Z. 24) |
+| | **K1.2 Fremdbestimmung und fehlender Einfluss** | "Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘. Da kann man dann nichts machen, schon doof. (Z. 18) |
 
 </section>
 
@@ -1452,38 +1449,41 @@ Das Thema „Sinn und Begründung" kommt nur in dieser einen Stelle vor. Für ei
 <span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f615d8e; border-radius: 12px; padding: 0.4rem 1rem;">**K2.1 Passung der Anforderungen** </span>
 <div style="height: 15px;"></div>
 
-**Das Kind...*
+**Das Kind beschreibt, ob Schwierigkeit und Tempo der Übungen zu seinem Können passen: über-, unter- oder genau richtig gefordert.**
 
-- Z. 
-- Z. 
+- **Ankerzitat:** "Wenn das so schnell geht alles und ich nicht mitkomme, dann nervt das schon. Also ich fühle mich dann einfach schlecht, weil ich es nicht hinkriege, obwohl ich mich anstrenge. Und es stresst halt auch, wenn man so hektisch hin- und her rennen muss (--), also find’ ich." (Z. 48)
 
 <details>
 <summary>👉 Weitere Beiträge zu K2.1</summary>
-- Z. ...
+- Z. 42: "Mh (--) manchmal ist es schon zu schnell. Äh, zum Beispiel (.) wenn wir so Reihen-Übungen machen und man direkt wieder dran ist."
+- Z. 44: " [...]. Aber ähm (--) weil die Schlange so kurz ist, ist man sofort wieder dran und hat gar keine Zeit zum Durchatmen! Da kommt man total aus der Puste und (.) und ich schaff’s dann gar nicht mehr, die Arme richtig durchzustrecken, wie das halt richtig ist."
+- Z. 111: "Also (--) auf jeden Fall würden wir ganz viel Aufschlag machen, weil ich da ja gut bin und das Spaß macht. Aber auch nicht nur! Auch so (.) Sachen, die ich noch nicht so kann, aber nicht zu schwer. Also so, dass man’s schafft, wenn man sich ein bisschen anstrengt."
 </details>
 
 <span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f3a618e; border-radius: 12px; padding: 0.4rem 1rem;">**K2.2 Rückmeldung** </span>
 <div style="height: 15px;"></div>
 
-**Das Kind...*
+**Das Kind beschreibt Lob, Korrekturen, Hinweise und Hilfen des Trainers sowie dessen Umgang mit Fehlern.**
 
-- Z. 
-- Z. 
+- **Ankerzitat:** "Ja, letztens, da hat er erklärt, warum wir beim Aufschlag die Füße so hinstellen müssen, wegen dem Gleichgewicht und so. Das hab’ ich dann gerne gemacht, weil ich verstanden habe, warum und es dann auch echt besser gemacht habe." (Z. 30)
 
 <details><summary>👉 Weitere Beiträge zu K2.2</summary>
-- Z....
+- Z. 54: "Ja, schon, weil er mir dann genau gezeigt hat, was ich falsch mache. Danach habe ich die Übung halt auch echt besser gemacht so. Also mein Aufschlag hat sich so richtig dadurch verbessert, glaube ich."
+- Z. 68: "Also meistens sagt er einfach, wie man’s besser machen kann. Nicht so, dass er schimpft oder so. Wenn es dann besser klappt, ist das ja auch voll gut."
+- Z. 111: " Und der Trainer würde zwischendurch immer mal kurz zu einem hinkommen und was sagen, so wie: 'Das war schon gut' oder so und dann zeigen, was man noch besser machen kann."
 </details>
 
 <span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f3a618e; border-radius: 12px; padding: 0.4rem 1rem;">**K2.3 Erfolgs- und Fortschrittserleben** </span>
 <div style="height: 15px;"></div>
 
-**Das Kind ...*
+**Das Kind Das Kind erlebt Stolz, Erfolg und Können oder merkt, dass es besser wird.**
 
-- Z. 
-- Z. 
+- **Ankerzitat:** "Beim Baggern muss ich mich aber immer so richtig konzentrieren und tausend Dinge gleichzeitig beachten. Ähm (--) das ist voll anstrengend, aber ich mag das Gefühl danach, wenn man die Übung gemacht hat und dann vielleicht halt auch was gelernt hat und besser geworden ist." (Z. 38)
 
 <details><summary>👉 Weitere Beiträge zu K2.3</summary>
-- Z. ...
+- Z. 38: "Also natürlich übe ich auch super gerne Aufschlagen, weil äh (.) ich das ja gut kann."
+- Z. 54: "Danach habe ich die Übung halt auch echt besser gemacht so. Also mein Aufschlag hat sich so richtig dadurch verbessert, glaube ich. Das war so ein richtig cooles AHA-Erlebnis!"
+- Z. 111: "Also (--) auf jeden Fall würden wir ganz viel Aufschlag machen, weil ich da ja gut bin und das Spaß macht."
 </details>
 
 <div style="border-left: 6px solid #240a80; background: rgb(235, 247, 255); border-radius: 8px; padding: 0.7rem 1.2rem;">
@@ -1492,11 +1492,11 @@ Das Thema „Sinn und Begründung" kommt nur in dieser einen Stelle vor. Für ei
 
 | Hauptkategorie | Subkategorie | Ankerbeispiel |
 |---|---|---|
-| **K1 Autonomie** | K1.1 Wahl- und Mitbestimmungsmöglichkeiten | „Bei manchen Übungen sagt der Trainer schon, dass wir uns da eine Variante aussuchen können." (Z. 20) |
-| | K1.2 Fremdbestimmung und fehlender Einfluss | „Dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen." (Z. 18) | 
-| **K2 Kompetenzerleben** | K2.1 Passung der Anforderungen | Anker |
-| | K2.2 Passung der Anforderungen | Anker |
-| | K2.3 Erfolgs- und Fortschrittserleben | Anker |
+| K1 Autonomie | **K1.1 Wahl- und Mitbestimmungsmöglichkeiten** | „Bei manchen Übungen sagt der Trainer schon, dass wir uns da eine Variante aussuchen können." (Z. 20) |
+| | **K1.2 Fremdbestimmung und fehlender Einfluss** | „Dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen." (Z. 18) | 
+| K2 Kompetenzerleben | **K2.1 Passung der Anforderungen** | "Wenn das so schnell geht alles und ich nicht mitkomme, dann nervt das schon. Also ich fühle mich dann einfach schlecht, weil ich es nicht hinkriege, obwohl ich mich anstrenge. Und es stresst halt auch, wenn man so hektisch hin- und her rennen muss (--), also find’ ich." (Z. 48) |
+| | **K2.2 Rückmeldung** | "Ja, letztens, da hat er erklärt, warum wir beim Aufschlag die Füße so hinstellen müssen, wegen dem Gleichgewicht und so. Das hab’ ich dann gerne gemacht, weil ich verstanden habe, warum und es dann auch echt besser gemacht habe." (Z. 30) |
+| | **K2.3 Erfolgs- und Fortschrittserleben** | "Beim Baggern muss ich mich aber immer so richtig konzentrieren und tausend Dinge gleichzeitig beachten. Ähm (--) das ist voll anstrengend, aber ich mag das Gefühl danach, wenn man die Übung gemacht hat und dann vielleicht halt auch was gelernt hat und besser geworden ist." (Z. 38) |
 
 
 
@@ -1516,35 +1516,33 @@ Das Thema „Sinn und Begründung" kommt nur in dieser einen Stelle vor. Für ei
 <span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f615d8e; border-radius: 12px; padding: 0.4rem 1rem;">**K3.1** </span>
 <div style="height: 15px;"></div>
 
-
 - Z. 77: „Dass es einfach das Beste ist, mit allen zusammen zu spielen!"
-- Z. 79: „Wir sind halt eine coole Gruppe. Also ich mag die meisten richtig gerne und wir machen auch manchmal sogar auch was zusammen."
+- Z. 79: „Wir sind halt eine coole Gruppe. Also ich mag die meisten richtig gerne und wir machen auch manchmal sogar so auch was zusammen in der Freizeit. Das Training macht mit denen gleich zehn Mal mehr Spaß!."
 - Z. 83: „Am Anfang war das schon einschüchternd, weil die sich alle schon länger kennen und ich da nicht so richtig dazugehört habe."
-- Z. 103: „… es ist halt schon alles eher so lustig und locker bei uns. Wir lachen ganz viel zusammen, auch mit dem Trainer."
+- Z. 103: "[...] es ist halt schon alles eher so lustig und locker bei uns. Wäre auch voll blöd, wenn es so nur ernst wäre. Wir lachen ganz viel zusammen, auch mit dem Trainer."
 
 <span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f615d8e; border-radius: 12px; padding: 0.4rem 1rem;">**K3.2** </span>
 <div style="height: 15px;"></div>
 
-- Z. 93: „… jemand was nicht so gut kann, zeigen die anderen das manchmal auch. Ich habe letztens … meinen kleinen Trick für’s Baggern gezeigt."
+- Z. 93: „Also wenn zum Beispiel, ähm (--) jemand was nicht so gut kann, zeigen die anderen das manchmal auch. Ich habe letztens da ’ner anderen meinen kleinen Trick für’s Baggern gezeigt. Hat danach auch besser geklappt!"
 - Z. 95: „Wenn mir jemand ’nen Tipp gibt, dann bin ich immer voll dankbar."
-- Z. 97: „… ich frag’ meistens erst die neben mir. Die erklärt mir das dann nochmal in Ruhe."
-- Z. 99: „Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch."
+- Z. 97: „[...] ich frag’ meistens erst die neben mir. Die erklärt mir das dann nochmal in Ruhe."
+- Z. 99: „Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch und man fühlt sich viel besser danach."
 
 <span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f615d8e; border-radius: 12px; padding: 0.4rem 1rem;">**K3.3** </span>
 <div style="height: 15px;"></div>
 
-
 - Z. 89: „Die ganze Mannschaft hat danach total gejubelt, das war richtig cool!"
-- Z. 91: „MEGA gut, also da fühlt man sich schon irgendwie wichtig so für’s Team auch."
-- Z. 107: „… Da hat er mich nach dem Spiel kurz beiseitegenommen und gefragt, ob alles okay ist. Das war schon nett von ihm."
-- Z. 113: „… dass die anderen halt auch so mitjubeln, wenn was klappt … wenn man merkt, dass die sich mitfreuen."
+- Z. 91: „MEGA gut, also da fühlt man sich schon irgendwie wichtig so für’s Team auch. Ich wollte direkt noch viel besser spielen!"
+- Z. 107: „Also letztens hatte ich ein richtig schlechtes Spiel und war ziemlich niedergeschlagen. Da hat er mich nach dem Spiel kurz beiseitegenommen und gefragt, ob alles okay ist. Das war schon nett von ihm."
+- Z. 113: „Und wenn wir dann spielen, dass die anderen halt auch so mitjubeln, wenn was klappt, so wie beim Turnier. Das ist schon richtig nice, wenn man merkt, dass die sich mitfreuen."
 
 <div style="border-left: 6px solid #240a80; background: rgb(229, 243, 253); border-radius: 8px; padding: 0.7rem 1.2rem;">
 ✏️ Trage deine Ergebnisse in die Tabelle ein und vergleiche anschließend mit der Musterlösung!
 </div>
 
 
-| Gruppe | Bezeichnung | Definition | Ankerbeispiel |
+| Subkategorie | Bezeichnung | Definition | Ankerbeispiel |
 |---|---|---|---|
 | K3.1 | | | |
 | K3.2 | | | |
@@ -1552,19 +1550,17 @@ Das Thema „Sinn und Begründung" kommt nur in dieser einen Stelle vor. Für ei
 
 <details>
 <summary>Musterlösung anzeigen</summary>
-<table>
-<tr><th>Hauptkategorie</th><th>Subkategorie</th><th>Definition</th><th>Ankerbeispiel</th></tr>
-<tr><td>K3 Soziale Eingebundenheit</td><td>K3.1 Zugehörigkeit und Gruppenklima</td><td>Dazugehören, Stimmung und Wohlbefinden in der Gruppe</td><td>„Wir sind halt eine coole Gruppe." (Z. 79)</td></tr>
-<tr><td></td><td>K3.2 Unterstützung</td><td>Hilfe, Tipps und Zuspruch von Mitspielenden</td><td>„Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch." (Z. 99)</td></tr>
-<tr><td></td><td>K3.3 Wertschätzung und Beziehung</td><td>Anerkennung durch das Team, persönliche Zuwendung des Trainers</td><td>„… da fühlt man sich schon irgendwie wichtig so für’s Team auch." (Z. 91)</td></tr>
-</table>
-Deine Bezeichnungen müssen nicht wortgleich sein. Entscheidend ist, dass sie das Gemeinsame der Gruppe treffen und nah am Material bleiben.
+| Hauptkategorie | Subkategorie | Definition | Ankerbeispiel |
+| Soziale Eingebundenheit |---|---|---|
+|---| K3.1 Zugehörigkeit und Gruppenklima | Dazugehören, Stimmung und Wohlbefinden in der Gruppe | „Wir sind halt eine coole Gruppe. Also ich mag die meisten richtig gerne und wir machen auch manchmal sogar so auch was zusammen in der Freizeit. Das Training macht mit denen gleich zehn mal mehr Spaß!." (Z. 79) |
+|---| K3.2 Unterstützung | Hilfe, Tipps und Zuspruch von Mitspielenden | „Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch und man fühlt sich viel besser danach." (Z. 99) |
+|---| K3.3 Wertschätzung und Beziehung | Anerkennung durch das Team, persönliche Zuwendung des Trainers | „MEGA gut, also da fühlt man sich schon irgendwie wichtig so für’s Team auch. Ich wolte direkt noch viel besser spielen!" (Z. 91) |
 </details>
 
 <details>
 <summary>❗ Grenzfälle: Diese Beiträge passen nicht eindeutig</summary>
 - Z. 87: „Die haben mich richtig mit einbezogen und mir die Bälle zugespielt, das war irgendwie schön." Zugehörigkeit (K3.1) oder Wertschätzung (K3.3)
-- Z. 101: „Meistens suche ich mir [Name] aus, weil wir uns schon lange kennen und gut verstehen. Zu zweit macht das auch mehr Spaß als alleine, weil man sich gegenseitig helfen kann." Gruppenklima (K3.1) oder Unterstützung (K3.2)?
+- Z. 101: „Meistens suche ich mir [Name] aus, weil wir uns schon lange kennen und gut verstehen. Zu zweit macht das auch mehr Spaß als alleine, weil man sich gegenseitig helfen kann." Gruppenklima (K3.1) oder Unterstützung (K3.2)
 
 Solche Fälle sind normal. Wichtig ist, dass du begründen kannst, welchen Schwerpunkt du siehst, und dass die Entscheidung im Team einheitlich getroffen wird.
 </details>
