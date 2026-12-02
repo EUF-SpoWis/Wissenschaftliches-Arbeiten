@@ -678,10 +678,8 @@ function init(tries){
 init(40);
 </script>
 
-<details>
-<summary><b>Beispiel-Memo</b></summary>
+<details><summary><b>Beispiel-Memo</b></summary>
 Wird noch eingefügt
-
 </details>
 
 ---
@@ -722,8 +720,8 @@ Erfüllt das Codieren im Probelauf die Gütekriterien *nicht*, so kann dies beis
 </div>
 
 <div style="border-left: 6px solid #4e66bd; background: rgba(193, 229, 255, 0); border-radius: 8px; padding: 0.7rem 1.2rem;">
-Dafür gibt es den **Codierleitfaden**
-<p>Folgender Codierleitfaden wurde für unsere Hauptkategorien entworfen:</p>
+<span style="font-style: normal; font-size: 1.1em; margin-left: 0.35rem;">Dafür gibt es den **Codierleitfaden**
+<p>Folgender Codierleitfaden wurde für unsere Hauptkategorien entworfen:</p></span>
 </div>
 
 <table style="width:100%;border-collapse:collapse;margin:12px 0;"> <tr> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:18%;">Kategorie</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Definition</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Codierregel</th> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#a6cee3;color:#222;"><b>K1 Autonomie</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, das eigene Handeln selbst zu bestimmen und frei zu wählen, statt sich von außen gesteuert zu fühlen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wer im Training über Inhalte und Abläufe entscheidet: ob es auswählen oder mitbestimmen darf oder nicht.</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#fdbf6f;color:#222;"><b>K2 Kompetenzerleben</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich als fähig und wirksam zu erleben, Anforderungen zu bewältigen und Fortschritte zu machen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wie gut es etwas kann oder schafft, und was dabei hilft oder hindert (Anforderungen, Rückmeldungen, Erfolge, Fortschritte).</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#b2df8a;color:#222;"><b>K3 Soziale Eingebundenheit</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich anderen zugehörig, angenommen und verbunden zu fühlen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wie es zu anderen im Training steht (Team, Trainer): Zugehörigkeit, Stimmung, Unterstützung, Anerkennung.</td> </tr> </table> 
@@ -762,8 +760,8 @@ Dafür gibt es den **Codierleitfaden**
 #### Das Beispielinterview
 
 <div style="border-left: 6px solid #4e66bd; background: rgba(212, 237, 255, 0); border-radius: 8px; padding: 0.7rem 1.2rem;">
-Du bekommst nun vier kurze Ausschnitte aus dem Interview vorgelegt. Die Ausschnitte sind bereits in **Kodiereinheiten** gegliedert (gestrichelt umrandet).
-<p>**Aufgabe:** Markiere diese Sinneinheiten farbig und ordne sie damit einer deduktiven Hauptkategorie zu.</p>
+<span style="font-style: normal; font-size: 1.1em; margin-left: 0.35rem;">Du bekommst nun vier kurze Ausschnitte aus dem Interview vorgelegt. Die Ausschnitte sind bereits in **Kodiereinheiten** gegliedert (gestrichelt umrandet).
+<p>**Aufgabe:** Markiere diese Sinneinheiten farbig und ordne sie damit einer deduktiven Hauptkategorie zu.</p></span>
 </div>
 
 
@@ -1443,26 +1441,45 @@ init(40);
 
 ### Schritt 5: Induktives Bestimmen von Subkategorien am Material
 
-- **Blick ins Material:** Aus den gebündelten Textstellen einer Hauptkategorie werden nun **induktiv** (materialnah) Unterkategorien herausgearbeitet.
-- **Ausdifferenzierung:** 
-  1. Ähnliche Aussagen zusammenfassen.
-  2. Subkategorien benennen und definieren.
-  3. Ankerbeispiele (prägnante Zitate) zur Illustration festlegen.
-
-#### Das Beispielinterview 
-<section>
-
-#### <span style="background: linear-gradient(transparent 55%, rgba(44, 17, 177, 0.62) 150%);">Autonomie (K1)</span>.
-<div style="border-left: 6px solid rgba(44, 17, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-<span style="font-size: 1.0em;">Für unsere erste Hauptkategorie **Autonomie (K1)** haben wir den Prozess der induktiven Kategorienfindung beispielhaft schon einmal gemacht. Aus dem Material wurden **zwei Subkategorien** gefunden.
-</span>
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Überleitender Satz ...
 </div>
 
-<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f615d8e; border-radius: 12px; padding: 0.4rem 1rem;">**K1.1 Wahl- und Mitbestimmungsmöglichkeiten** </span>
+> [!TIP] 🔍  **Blick ins Material**
+> Aus den gebündelten Textstellen einer Hauptkategorie werden nun **induktiv** (materialnah) Unterkategorien herausgearbeitet.
+
+> [!NOTE] 🏷️ **Ausdifferenzierung**
+> Relevante Stellen (Kodiereinheiten) werden den passenden Hauptkategorien zugewiesen.<br>
+>   1. Ähnliche Aussagen zusammenfassen. 
+>   2. Subkategorien benennen und definieren.
+>   3. Ankerbeispiele (prägnante Zitate) zur Illustration festlegen.
+
+<details><summary>⚙️ MAXQDA</summary> <div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**In MAXQDA kann eine erste Codierung beispielsweise so aussehen:**
+</div>
+<div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><i>[Foto wird noch eingefügt]</i></div>
+<div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">
+<b>Pro-Tipp:</b> Textstelle im Dokument-Browser markieren und direkt per **Drag & Drop** auf die gewünschte Hauptkategorie im Code-System ziehen!
+</div>
+<div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><i>[Foto wird noch eingefügt]</i></div> </details> 
+
+
+#### Das Beispielinterview 
+
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Überleitender Satz ...
+</div>
+
+<section>
+
+#### <span style="background: linear-gradient(transparent 55%, rgba(17, 46, 177, 0.62) 150%);">Autonomie (K1)</span>.
+<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
+<span style="font-size: 1.0em;">Unsere erste Hauptkategorie **Autonomie (K1)** hat den Prozess der induktiven Subkategorienfindung bereits schon einmal beispielhaft durchlaufen. Aus dem Material wurden **zwei Subkategorien gefunden. Auch hier gibt es wieder eine **Codierregel und ein Ankerzitat!**
+</div>
+
+<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f78b4; border-radius: 12px; padding: 0.4rem 1rem;">**K1.1 Wahl- und Mitbestimmungsmöglichkeiten** </span>
 <div style="height: 15px;"></div>
 
-**Das Kind erlebt, dass es auswählen, abstimmen oder selbst entscheiden darf.**
-
+- **Codierregel**: Codiere alle Aussagen, in denen das Kind beschreibt, dass es etwas auswählen, abstimmen oder selbst entscheiden darf.
 - **Ankerzitat:** "Wenn wir da so die Wahl haben, so zwischen Pritschen und Baggern zum Beispiel auch, ähm (.) dann ist das alles ein bisschen entspannter. Ich kann dann halt das machen, was mir am meisten Spaß macht, also Pritsche ich dann oft." (Z. 24)
 
 <details>
@@ -1472,11 +1489,10 @@ init(40);
 - Z. 112: "Und ähm (.) wir würden ganz am Anfang schon ein Spiel machen, bei dem wir die Teams aber selber bestimmen können. Und, dass man auch mal selber entscheiden darf, was man üben will. "
 </details>
 
-<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f3a618e; border-radius: 12px; padding: 0.4rem 1rem;">**K1.2 Fremdbestimmung und fehlender Einfluss** </span>
+<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f78b4; border-radius: 12px; padding: 0.4rem 1rem;">**K1.2 Fremdbestimmung und fehlender Einfluss** </span>
 <div style="height: 15px;"></div>
 
-**Das Kind erlebt Vorgaben ohne Spielraum oder wünscht sich mehr Mitsprache.**
-
+- **Codierregel**: Codiere alle Aussagen, in denen das Kind beschreibt, dass andere über Inhalte und Abläufe bestimmen, ohne dass es mitentscheiden kann, oder in denen es sich mehr Mitsprache wünscht.
 - **Ankerzitat:** "Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen, schon doof." (Z. 18)
 
 <details>
@@ -1490,17 +1506,17 @@ init(40);
 - Z. 28: " [...] wenn wir zum Beispiel Pritschen gegen die Wand machen sollen und der Trainer nur sagt: ‚Das machen wir jetzt zehn Minuten‘ und man weiß gar nicht richtig, wofür das gut ist. Dann mach’ ich das halt, aber so richtig Lust hab’ ich dann nicht, weil ist ja auch langweilig irgendwann."
 
 Das Thema „Sinn und Begründung" kommt nur in dieser einen Stelle vor. Für eine eigene Subkategorie reicht das nicht. Nicht jeder Beitrag braucht eine Subkategorie, einzelne Stellen dürfen offen bleiben.
+<p>**Aber**: In der echten Forschung gibt es natürlich mehr als nur ein Interviewtranskript. In diesem Fall würde es sich lohnen, diese Überegung für eine weitere Subkategorie nicht gleich zu verwerfen, sondern sie in Form einer Memo festzuhalten. So kann geht der Gedanke nicht verloren und kann in der Analyse weitere Interviews wiederverwendet werden!
 </details>
 
-
 <div style="border-left: 6px solid #240a80; background: rgb(235, 247, 255); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 Unsere Tabelle der Hauptkategorien kann also nun um die Subkategorien für Autonomie ergänzt werden:
+💡 Unsere **Codierleitfaden** kann also nun um die Subkategorien für Autonomie ergänzt werden:
 </div>
 
-| Hauptkategorie | Subkategorie | Ankerbeispiel |
+| Subkategorie | Codierregel | Ankerbeispiel |
 |---|---|---|
-| K1 Autonomie | **K1.1 Wahl- und Mitbestimmungsmöglichkeiten** | Wenn wir da so die Wahl haben, so zwischen Pritschen und Baggern zum Beispiel auch, ähm (.) dann ist das alles ein bisschen entspannter. Ich kann dann halt das machen, was mir am meisten Spaß macht, also Pritsche ich dann oft. (Z. 24) |
-| | **K1.2 Fremdbestimmung und fehlender Einfluss** | "Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘. Da kann man dann nichts machen, schon doof. (Z. 18) |
+**K1.1 Wahl- und Mitbestimmungsmöglichkeiten** | Codiere alle Aussagen, in denen das Kind beschreibt, dass es etwas auswählen, abstimmen oder selbst entscheiden darf. | Wenn wir da so die Wahl haben, so zwischen Pritschen und Baggern zum Beispiel auch, ähm (.) dann ist das alles ein bisschen entspannter. Ich kann dann halt das machen, was mir am meisten Spaß macht, also Pritsche ich dann oft. (Z. 24) | 
+| **K1.2 Fremdbestimmung und fehlender Einfluss** | Codiere alle Aussagen, in denen das Kind beschreibt, dass andere über Inhalte und Abläufe bestimmen, ohne dass es mitentscheiden kann, oder in denen es sich mehr Mitsprache wünscht. | "Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘. Da kann man dann nichts machen, schon doof. (Z. 18) |
 
 </section>
 
@@ -1508,19 +1524,18 @@ Das Thema „Sinn und Begründung" kommt nur in dieser einen Stelle vor. Für ei
 
 <section>
 
-#### <span style="background: linear-gradient(transparent 55%, rgba(44, 17, 177, 0.62) 150%);">Kompetenzerleben (K2)</span>.
+#### <span style="background: linear-gradient(transparent 55%, rgba(177, 73, 17, 0.62) 150%);">Kompetenzerleben (K2)</span>.
 
-<div style="border-left: 6px solid rgba(44, 17, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-<span style="font-size: 1.0em;">Auch für unserer zweite Hauptkategorie konnten mehrere Subkategorien festgestellt werden.
+<div style="border-left: 6px solid rgba(177, 73, 17, 0.62); background: #fbf6f2; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
+<span style="font-size: 1.0em;">Auch für unserer zweite Hauptkategorie **Kompetenzerleben (K2)** konnten **drei Subkategorien** festgestellt werden.
 </span>
 </div>
 
 
-<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f615d8e; border-radius: 12px; padding: 0.4rem 1rem;">**K2.1 Passung der Anforderungen** </span>
+<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #d9730d; border-radius: 12px; padding: 0.4rem 1rem;">**K2.1 Passung der Anforderungen** </span>
 <div style="height: 15px;"></div>
 
-**Das Kind beschreibt, ob Schwierigkeit und Tempo der Übungen zu seinem Können passen: über-, unter- oder genau richtig gefordert.**
-
+- **Codierregel:** Codiere alle Aussagen, in denen das Kind beschreibt, dass Schwierigkeit, Tempo oder Umfang einer Übung zu schwer, zu leicht oder genau passend sind.
 - **Ankerzitat:** "Wenn das so schnell geht alles und ich nicht mitkomme, dann nervt das schon. Also ich fühle mich dann einfach schlecht, weil ich es nicht hinkriege, obwohl ich mich anstrenge. Und es stresst halt auch, wenn man so hektisch hin- und her rennen muss (--), also find’ ich." (Z. 48)
 
 <details>
@@ -1530,11 +1545,10 @@ Das Thema „Sinn und Begründung" kommt nur in dieser einen Stelle vor. Für ei
 - Z. 111: "Also (--) auf jeden Fall würden wir ganz viel Aufschlag machen, weil ich da ja gut bin und das Spaß macht. Aber auch nicht nur! Auch so (.) Sachen, die ich noch nicht so kann, aber nicht zu schwer. Also so, dass man’s schafft, wenn man sich ein bisschen anstrengt."
 </details>
 
-<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f3a618e; border-radius: 12px; padding: 0.4rem 1rem;">**K2.2 Rückmeldung** </span>
+<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #d9730d; border-radius: 12px; padding: 0.4rem 1rem;">**K2.2 Rückmeldung** </span>
 <div style="height: 15px;"></div>
 
-**Das Kind beschreibt Lob, Korrekturen, Hinweise und Hilfen des Trainers sowie dessen Umgang mit Fehlern.**
-
+- **Codierregel:** Codiere alle Aussagen, in denen das Kind beschreibt, wie der Trainer Leistung, Fehler oder Technik lobt, korrigiert, kommentiert oder erklärt.
 - **Ankerzitat:** "Ja, letztens, da hat er erklärt, warum wir beim Aufschlag die Füße so hinstellen müssen, wegen dem Gleichgewicht und so. Das hab’ ich dann gerne gemacht, weil ich verstanden habe, warum und es dann auch echt besser gemacht habe." (Z. 30)
 
 <details><summary>👉 Weitere Beiträge zu K2.2</summary>
@@ -1543,11 +1557,10 @@ Das Thema „Sinn und Begründung" kommt nur in dieser einen Stelle vor. Für ei
 - Z. 111: " Und der Trainer würde zwischendurch immer mal kurz zu einem hinkommen und was sagen, so wie: 'Das war schon gut' oder so und dann zeigen, was man noch besser machen kann."
 </details>
 
-<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f3a618e; border-radius: 12px; padding: 0.4rem 1rem;">**K2.3 Erfolgs- und Fortschrittserleben** </span>
+<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #d9730d; border-radius: 12px; padding: 0.4rem 1rem;">**K2.3 Erfolgs- und Fortschrittserleben** </span>
 <div style="height: 15px;"></div>
 
-**Das Kind Das Kind erlebt Stolz, Erfolg und Können oder merkt, dass es besser wird.**
-
+- **Codierregel:** Kodiere alle Aussagen, in denen das Kind beschreibt, dass ihm etwas gelungen ist, dass es etwas kann oder besser wird, oder in denen es Stolz darüber äußert.
 - **Ankerzitat:** "Beim Baggern muss ich mich aber immer so richtig konzentrieren und tausend Dinge gleichzeitig beachten. Ähm (--) das ist voll anstrengend, aber ich mag das Gefühl danach, wenn man die Übung gemacht hat und dann vielleicht halt auch was gelernt hat und besser geworden ist." (Z. 38)
 
 <details><summary>👉 Weitere Beiträge zu K2.3</summary>
@@ -1560,14 +1573,11 @@ Das Thema „Sinn und Begründung" kommt nur in dieser einen Stelle vor. Für ei
 💡 Unsere Tabelle der Hauptkategorien kann also nun um die Subkategorien für Kompetenzerleben ergänzt werden:
 </div>
 
-| Hauptkategorie | Subkategorie | Ankerbeispiel |
+| Subkategorie | Codierregel | Ankerbeispiel |
 |---|---|---|
-| K1 Autonomie | **K1.1 Wahl- und Mitbestimmungsmöglichkeiten** | „Bei manchen Übungen sagt der Trainer schon, dass wir uns da eine Variante aussuchen können." (Z. 20) |
-| | **K1.2 Fremdbestimmung und fehlender Einfluss** | „Dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen." (Z. 18) | 
-| K2 Kompetenzerleben | **K2.1 Passung der Anforderungen** | "Wenn das so schnell geht alles und ich nicht mitkomme, dann nervt das schon. Also ich fühle mich dann einfach schlecht, weil ich es nicht hinkriege, obwohl ich mich anstrenge. Und es stresst halt auch, wenn man so hektisch hin- und her rennen muss (--), also find’ ich." (Z. 48) |
-| | **K2.2 Rückmeldung** | "Ja, letztens, da hat er erklärt, warum wir beim Aufschlag die Füße so hinstellen müssen, wegen dem Gleichgewicht und so. Das hab’ ich dann gerne gemacht, weil ich verstanden habe, warum und es dann auch echt besser gemacht habe." (Z. 30) |
-| | **K2.3 Erfolgs- und Fortschrittserleben** | "Beim Baggern muss ich mich aber immer so richtig konzentrieren und tausend Dinge gleichzeitig beachten. Ähm (--) das ist voll anstrengend, aber ich mag das Gefühl danach, wenn man die Übung gemacht hat und dann vielleicht halt auch was gelernt hat und besser geworden ist." (Z. 38) |
-
+| **K2.1 Passung der Anforderungen** | Codiere alle Aussagen, in denen das Kind beschreibt, dass Schwierigkeit, Tempo oder Umfang einer Übung zu schwer, zu leicht oder genau passend sind. | "Wenn das so schnell geht alles und ich nicht mitkomme, dann nervt das schon. Also ich fühle mich dann einfach schlecht, weil ich es nicht hinkriege, obwohl ich mich anstrenge. Und es stresst halt auch, wenn man so hektisch hin- und her rennen muss (--), also find’ ich." (Z. 48) |
+**K2.2 Rückmeldung** | Codiere alle Aussagen, in denen das Kind beschreibt, wie der Trainer Leistung, Fehler oder Technik lobt, korrigiert, kommentiert oder erklärt. | "Ja, letztens, da hat er erklärt, warum wir beim Aufschlag die Füße so hinstellen müssen, wegen dem Gleichgewicht und so. Das hab’ ich dann gerne gemacht, weil ich verstanden habe, warum und es dann auch echt besser gemacht habe." (Z. 30) |
+**K2.3 Erfolgs- und Fortschrittserleben** | Kodiere alle Aussagen, in denen das Kind beschreibt, dass ihm etwas gelungen ist, dass es etwas kann oder besser wird, oder in denen es Stolz darüber äußert. | "Beim Baggern muss ich mich aber immer so richtig konzentrieren und tausend Dinge gleichzeitig beachten. Ähm (--) das ist voll anstrengend, aber ich mag das Gefühl danach, wenn man die Übung gemacht hat und dann vielleicht halt auch was gelernt hat und besser geworden ist." (Z. 38) |
 
 
 </section>
@@ -1575,15 +1585,15 @@ Das Thema „Sinn und Begründung" kommt nur in dieser einen Stelle vor. Für ei
 #### Übung: Soziale Eingebundenheit (K3)
 
 <div style="border-left: 6px solid rgba(44, 17, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-<span style="font-size: 1.0em;">Jetzt bist du dran! Die Beträge der Hauptkategorie **Soziale Eingebundenheit** wurden unten bereits nach Gemeinsamkeiten in Subkategorien vorsortiert. Deine Aufgabe:
+<span style="font-size: 1.0em;">Jetzt bist du dran! Die Beträge der Hauptkategorie **Soziale Eingebundenheit** wurden unten bereits nach Gemeinsamkeiten in induktive Subkategorien vorsortiert. Deine Aufgabe:
 </span>
 
 1. Finde eine **kurze, materialnahe Bezeichnung** für die Subkategorie.
-2. Formuliere eine **Definition der Subkategorie in einem Satz**.
+2. Formuliere eine **Kodierregel** für die Subkategorie.
 3. Wähle ein **Ankerbeispiel** (mit Zeilennummer).
 </div>
 
-<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f615d8e; border-radius: 12px; padding: 0.4rem 1rem;">**K3.1** </span>
+<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #33a02c; border-radius: 12px; padding: 0.4rem 1rem;">**K3.1** </span>
 <div style="height: 15px;"></div>
 
 - Z. 77: „Dass es einfach das Beste ist, mit allen zusammen zu spielen!"
@@ -1591,7 +1601,7 @@ Das Thema „Sinn und Begründung" kommt nur in dieser einen Stelle vor. Für ei
 - Z. 83: „Am Anfang war das schon einschüchternd, weil die sich alle schon länger kennen und ich da nicht so richtig dazugehört habe."
 - Z. 103: "[...] es ist halt schon alles eher so lustig und locker bei uns. Wäre auch voll blöd, wenn es so nur ernst wäre. Wir lachen ganz viel zusammen, auch mit dem Trainer."
 
-<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f615d8e; border-radius: 12px; padding: 0.4rem 1rem;">**K3.2** </span>
+<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #33a02c; border-radius: 12px; padding: 0.4rem 1rem;">**K3.2** </span>
 <div style="height: 15px;"></div>
 
 - Z. 93: „Also wenn zum Beispiel, ähm (--) jemand was nicht so gut kann, zeigen die anderen das manchmal auch. Ich habe letztens da ’ner anderen meinen kleinen Trick für’s Baggern gezeigt. Hat danach auch besser geklappt!"
@@ -1599,7 +1609,7 @@ Das Thema „Sinn und Begründung" kommt nur in dieser einen Stelle vor. Für ei
 - Z. 97: „[...] ich frag’ meistens erst die neben mir. Die erklärt mir das dann nochmal in Ruhe."
 - Z. 99: „Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch und man fühlt sich viel besser danach."
 
-<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f615d8e; border-radius: 12px; padding: 0.4rem 1rem;">**K3.3** </span>
+<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #33a02c; border-radius: 12px; padding: 0.4rem 1rem;">**K3.3** </span>
 <div style="height: 15px;"></div>
 
 - Z. 89: „Die ganze Mannschaft hat danach total gejubelt, das war richtig cool!"
@@ -1612,19 +1622,19 @@ Das Thema „Sinn und Begründung" kommt nur in dieser einen Stelle vor. Für ei
 </div>
 
 
-| Subkategorie | Bezeichnung | Definition | Ankerbeispiel |
+| Subkategorie | Bezeichnung | Codierregel | Ankerbeispiel |
 |---|---|---|---|
 | K3.1 | | | |
 | K3.2 | | | |
 | K3.3 | | | |
 
 <details><summary>Musterlösung anzeigen</summary>
-<table>
-<tr><th>Hauptkategorie</th><th>Subkategorie</th><th>Definition</th><th>Ankerbeispiel</th></tr>
-<tr><td>K3 Soziale Eingebundenheit</td><td>K3.1 Zugehörigkeit und Gruppenklima</td><td>Dazugehören, Stimmung und Wohlbefinden in der Gruppe</td><td>„Wir sind halt eine coole Gruppe. Also ich mag die meisten richtig gerne und wir machen auch manchmal sogar so auch was zusammen in der Freizeit. Das Training macht mit denen gleich zehn mal mehr Spaß!" (Z. 79)</td></tr>
-<tr><td></td><td>K3.2 Unterstützung</td><td>Hilfe, Tipps und Zuspruch von Mitspielenden</td><td>„Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch und man fühlt sich viel besser danach." (Z. 99)</td></tr>
-<tr><td></td><td>K3.3 Wertschätzung und Beziehung</td><td>Anerkennung durch das Team, persönliche Zuwendung des Trainers</td><td>„MEGA gut, also da fühlt man sich schon irgendwie wichtig so für’s Team auch. Ich wollte direkt noch viel besser spielen!" (Z. 91)</td></tr>
-</table>
+| Subkategorie | Bezeichnung | Codierregel | Ankerbeispiel |
+|---|---|---|---|
+| K3.1 | Zugehörigkeit und Gruppenklima | Codiere alle Aussagen, in denen das Kind die Gruppe, deren Stimmung oder sein Dazugehören (oder Nicht-Dazugehören) beschreibt. | „Wir sind halt eine coole Gruppe. Also ich mag die meisten richtig gerne und wir machen auch manchmal sogar so auch was zusammen in der Freizeit. Das Training macht mit denen gleich zehn mal mehr Spaß!" (Z. 79) |
+| K3.2 | Unterstützung | Codiere alle Aussagen, in denen das Kind beschreibt, dass Mitspielende ihm helfen, Tipps oder Zuspruch geben, oder dass es selbst anderen hilft. | „Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch und man fühlt sich viel besser danach." (Z. 99) |
+| K3.3 | Wertschätzung und Beziehungen | Kodiere alle Aussagen, in denen das Kind beschreibt, dass Team oder Trainer es anerkennen, beachten oder sich ihm persönlich zuwenden. | „MEGA gut, also da fühlt man sich schon irgendwie wichtig so für’s Team auch. Ich wollte direkt noch viel besser spielen!" (Z. 91) |
+
 </details>
 
 <details>
