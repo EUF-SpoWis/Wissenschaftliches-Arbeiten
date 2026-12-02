@@ -678,6 +678,12 @@ function init(tries){
 init(40);
 </script>
 
+<details>
+<summary><b>Beispiel-Memo</b></summary>
+Wird noch eingefügt
+
+</details>
+
 ---
 
 ### Schritt 2: Entwickeln von thematischen Hauptkategorien
@@ -706,7 +712,7 @@ Erfüllt das Codieren im Probelauf die Gütekriterien *nicht*, so kann dies beis
 ((Hier muss noch geklärt werden, wo genau das hinkommen soll, daher erstmal Schritt 2.5...))
 
 <section>
-#### Aus der Theorie und dem Interviewleitfaden konnten **drei deduktive Hauptkategorien** herausgestellt werden.<p>Bevor wir damit codieren können, brauchen wir:</p>
+#### Aus der Theorie und dem Interviewleitfaden konnten **drei deduktive Hauptkategorien** herausgestellt werden.<p>Bevor wir damit codieren können, brauchen wir allerdings noch:</p>
 </section>
 
 <div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 0.8rem 0;">
@@ -715,7 +721,7 @@ Erfüllt das Codieren im Probelauf die Gütekriterien *nicht*, so kann dies beis
 <p> Denn ➔ *„Der Anspruch von Transparenz und Nachvollziehbarkeit sowie das Prinzip, dass alle Daten von allen an der Durchführung der Analyse Beteiligten in derselben Art und Weise bearbeitet werden, verlangt danach, Regeln des Codierens festzulegen."*<div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Kuckartz & Rädiker, 2026, S. 55)</div> </p>
 </div>
 
-<div style="border-left: 6px solid #4e66bd; background: rgba(213, 237, 254, 0); border-radius: 8px; padding: 0.7rem 1.2rem;">
+<div style="border-left: 6px solid #4e66bd; background: rgba(193, 229, 255, 0); border-radius: 8px; padding: 0.7rem 1.2rem;">
 Dafür gibt es den **Codierleitfaden**
 <p>Folgender Codierleitfaden wurde für unsere Hauptkategorien entworfen:</p>
 </div>
@@ -739,11 +745,10 @@ Dafür gibt es den **Codierleitfaden**
 </div>
 
 > [!TIP] 🔍  **Erster Durchgang**
-> Der gesamte Text wird Zeile für Zeile durchgearbeitet. <br>
-> z. B. "Je älter die Schüler:innen sind, desto weniger erleben sie Freude im Sportunterricht."
+> **Der gesamte Text wird Zeile für Zeile durchgearbeitet.**
 
 > [!NOTE] 🏷️ **Zuordnung**
-> Relevante Stellen (Kodiereinheiten) werden den passenden Hauptkategorien zugewiesen.<br>
+> **Relevante Stellen (Kodiereinheiten) werden den passenden Hauptkategorien zugewiesen.**<br>
 > <span style="background:#a6cee3;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Autonomie</span><span style="background:#fdbf6f;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Kompetenzerleben</span><span style="background:#b2df8a;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Soziale Eingebundenheit</span>
 
 <details><summary>⚙️ MAXQDA</summary> <div style="background: #ebf4ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**In MAXQDA kann eine erste Kodierung beispielsweise so aussehen:**
@@ -758,7 +763,7 @@ Dafür gibt es den **Codierleitfaden**
 
 <div style="border-left: 6px solid #4e66bd; background: rgba(212, 237, 255, 0); border-radius: 8px; padding: 0.7rem 1.2rem;">
 Du bekommst nun vier kurze Ausschnitte aus dem Interview vorgelegt. Die Ausschnitte sind bereits in **Kodiereinheiten** gegliedert (gestrichelt umrandet).
-<b>**Aufgabe:** Markiere diese Sinneinheiten farbig und ordne sie damit einer deduktiven Hauptkategorie zu.</b>
+<p>**Aufgabe:** Markiere diese Sinneinheiten farbig und ordne sie damit einer deduktiven Hauptkategorie zu.</p>
 </div>
 
 
@@ -768,7 +773,7 @@ Du bekommst nun vier kurze Ausschnitte aus dem Interview vorgelegt. Die Ausschni
 1. Wähle oben einen Markierstift (Blau = K1, Orange = K2, Grün = K3).
 2. Klicke auf eine Sinneinheit, um sie zu markieren. Erneutes Klicken entfernt die Markierung.
 3. Eine Sinneinheit kann Frage und Antwort umfassen. Du codierst sie immer als Ganzes. Einheiten ohne Bezug zur Forschungsfrage bleiben unmarkiert.
-4. Klicke auf **Auswerten**, um die Musterlösung zu sehen.<
+4. Klicke auf **Auswerten**, um die Musterlösung zu sehen.
 </div>
 
 
@@ -1004,7 +1009,7 @@ init(40);
 
 <div style="border-left: 6px solid #4e66bd; background: rgba(212, 237, 255, 0); border-radius: 8px; padding: 0.7rem 1.2rem;">
 Hier siehst du das gesamte Interview mit den Codierungen entlang der drei **Hauptkategorien**.
-<b>**Aufgabe:** Mache dich mit der Codierung vertraut und finde anschließend für jede Hauptkategorie eine passendes Ankerzitat</b>
+<p>**Aufgabe:** Mache dich mit der Codierung vertraut und finde anschließend für jede Hauptkategorie eine passendes Ankerzitat</p>
 </div>
 
 <div style="border: 2px solid #1c615c49; border-radius: 12px; padding: 0.8rem 1.3rem;">
@@ -1416,7 +1421,7 @@ function init(tries){
 init(40);
 </script>
 
-Trage hier deine Ankerzitate ein. Vergiss nicht die Zeilenangabe!
+**✏️Trage hier deine Ankerzitate ein. Vergiss nicht die Zeilenangabe!**
 
 | Kategorie | Ankerzitat |
 | :--- |:--- |
