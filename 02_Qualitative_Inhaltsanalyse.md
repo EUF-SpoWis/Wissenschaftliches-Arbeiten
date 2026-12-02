@@ -329,7 +329,6 @@ Kategorien entstehen nicht einfach „aus dem Nichts“. In der qualitativen Inh
 <p style="font-size: 1.0em;">So kannst du das Transkript erkunden:</p>
 
 - Die **Zeilennummern** helfen dir beim Zitieren und Vergleichen (z. B. "Z. 17").
-- Mit **Nur Aussagen des Kindes** blendest du die Fragen der Interviewerin aus.
 - Die **Suche** markiert alle Stellen mit einem Begriff, z. B. "Trainer" oder "Gruppe".
 </div>
 
@@ -592,7 +591,6 @@ function head(){
   h += '<div class="tv-frage"><b>Forschungsfrage:</b> ' + esc(FRAGE) + '</div>';
   h += '<div class="tv-tools">' +
        '<label><input type="checkbox" data-opt="nr" checked> Zeilennummern</label>' +
-       '<label><input type="checkbox" data-opt="kid"> Nur Aussagen des Kindes</label>' +
        '<input type="search" id="tv-q" placeholder="Im Transkript suchen ...">' +
        '</div>';
   h += '<div id="tv-list"></div>';
@@ -702,22 +700,63 @@ Erfüllt das Codieren im Probelauf die Gütekriterien *nicht*, so kann dies beis
 
 ---
 
+### Schritt 2.5
+((Hier muss noch geklärt werden, wo genau das hinkommen soll, daher erstmal Schritt 2.5...))
+
+<section>
+#### Aus der Theorie und dem Interviewleitfaden konnten **drei deduktive Hauptkategorien** herausgestellt werden.<p>Bevor wir damit codieren können, brauchen wir:</p>
+</section>
+
+<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 0.8rem 0;">
+- Klare **Kategoriendefinitionen**, welche die inhaltlichen Zuordnungen einer Kategorie zu den Textstellen regeln.
+- Klare **Kodierregeln**, durch die eine genaue Abgrenzung zu anderen Kategorien gezogen wird.
+<p> Denn ➔ *„Der Anspruch von Transparenz und Nachvollziehbarkeit sowie das Prinzip, dass alle Daten von allen an der Durchführung der Analyse Beteiligten in derselben Art und Weise bearbeitet werden, verlangt danach, Regeln des Codierens festzulegen."* (Kuckartz & Rädiker, 2026, S. 55) </p>
+</div>
+
+<div style="border-left: 6px solid #4e66bd; background: rgba(213, 237, 254, 0); border-radius: 8px; padding: 0.7rem 1.2rem;">
+Dafür gibt es den **Kodierleitfaden**
+<p>Folgender Kodierleitfaden wurde für unsere Hauptkategorien entworfen:</p>
+</div>
+
+<table style="width:100%;border-collapse:collapse;margin:12px 0;"> <tr> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:18%;">Kategorie</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Definition</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Kodierregel</th> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#a6cee3;color:#222;"><b>K1 Autonomie</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, das eigene Handeln selbst zu bestimmen und frei zu wählen, statt sich von außen gesteuert zu fühlen.<br><i>(Quelle)</i></td> <td style="border:1px solid #4e66bd;padding:8px;">Kodiere alle Aussagen, in denen das Kind beschreibt, wer im Training über Inhalte und Abläufe entscheidet: ob es auswählen oder mitbestimmen darf oder nicht.</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#fdbf6f;color:#222;"><b>K2 Kompetenzerleben</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich als fähig und wirksam zu erleben, Anforderungen zu bewältigen und Fortschritte zu machen.<br><i>(Quelle)</i></td> <td style="border:1px solid #4e66bd;padding:8px;">Kodiere alle Aussagen, in denen das Kind beschreibt, wie gut es etwas kann oder schafft, und was dabei hilft oder hindert (Anforderungen, Rückmeldungen, Erfolge, Fortschritte).</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#b2df8a;color:#222;"><b>K3 Soziale Eingebundenheit</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich anderen zugehörig, angenommen und verbunden zu fühlen.<br><i>(Quelle)</i></td> <td style="border:1px solid #4e66bd;padding:8px;">Kodiere alle Aussagen, in denen das Kind beschreibt, wie es zu anderen im Training steht (Team, Trainer): Zugehörigkeit, Stimmung, Unterstützung, Anerkennung.</td> </tr> </table> 
+
+<details><summary>⚙️ MAXQDA: Code-System-Memo</summary> <p>Auch in MAXQDA kann man die Codierregeln speichern. Vor allem für die Zusammenarbeit im Team kann das sehr hilfreich sein.</p> <div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><i>[Foto wird noch eingefügt]</i></div> </details> 
+
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Zusätzlich zu den Definitionen und Regeln der Kategorien brauchen auch die eher technischen Aspekte gewisse Regeln.
+</div>
+
+<div style="border:2px solid #4e66bd;border-radius:12px;padding:12px 18px;margin:16px 0;"> <p><b>Umfang der Codierung: Die Kodiereinheit</b></p> <p>In der Regel gilt: <i>„Lieber zu viel als zu wenig Text codieren"</i> (Kuckartz &  Rädiker, 2026, S. 55). Das heißt: Zusammenhängende Aussagen, sogenannte <b>Sinneinheiten</b>, sollten gemeinsam codiert werden, sodass sie auch später, außerhalb ihres Kontexts, noch verständlich sind.</p> <div style="border:1px dashed #4e66bd;border-radius:8px;padding:8px 14px;margin:8px 0;"> <p><b>Beispiel</b></p> <p style="margin:2px 0;"><small>Z. 61</small> <i>I: Achso, verstehe. Was findest du denn besser? Wenn er das so danach sagt oder schon während ihr die Übung macht?</i></p> <p style="margin:2px 0;"><small>Z. 62</small> K: Dabei.</p> <p style="margin:2px 0;"><small>Z. 63</small> <i>I: Wieso?</i></p> <p style="margin:2px 0;"><small>Z. 64</small> K: Mh (--), weil ich das dann direkt besser machen kann, glaube ich.</p> </div> <p>➔ Die Aussagen „Dabei" (Z. 62) und „[…] weil ich das dann direkt besser machen kann, glaube ich" (Z. 64) sind alleinstehend wenig aufschlussreich. Erst mit den Fragen der Interviewerin wird ihnen Kontext verliehen, weshalb hier die <b>Frage unbedingt mitcodiert</b> werden muss.</p> </div>
+
+---
+
 ### Schritt 3: Codieren des gesamten Materials mit Hauptkategorien
 
-- **Durchgang:** Der gesamte Text wird Zeile für Zeile durchgearbeitet.
-- **Zuordnung:** Relevante Stellen (Kodiereinheiten) werden den passenden Hauptkategorien zugewiesen.
-
-<div style="background: #fffbe6; border-left: 4px solid #f59e0b; padding: 12px; border-radius: 4px; margin: 15px 0;">
-<b>Pro-Tipp für MAXQDA:</b> Textstelle im Dokument-Browser markieren und direkt per Drag & Drop auf die gewünschte Hauptkategorie im Code-System ziehen!
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Mit unserem Kodierleitfaden können wir nun an unser Transkript gehen und die erste Basiscodierung durchführen
 </div>
+
+> [!TIP] 🔍  **Erster Durchgang**
+> Der gesamte Text wird Zeile für Zeile durchgearbeitet. <br>
+> z. B. "Je älter die Schüler:innen sind, desto weniger erleben sie Freude im Sportunterricht."
+
+> [!NOTE] 🏷️ **Zuordnung**
+> Relevante Stellen (Kodiereinheiten) werden den passenden Hauptkategorien zugewiesen.<br>
+> <span style="background:#a6cee3;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Autonomie</span><span style="background:#fdbf6f;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Kompetenzerleben</span><span style="background:#b2df8a;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Soziale Eingebundenheit</span>
+
+<details><summary>⚙️ MAXQDA</summary> <div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**In MAXQDA kann eine erste Kodierung beispielsweise so aussehen:**
+</div>
+<div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><i>[Foto wird noch eingefügt]</i></div>
+<div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">
+<b>Pro-Tipp:</b> Textstelle im Dokument-Browser markieren und direkt per **Drag & Drop** auf die gewünschte Hauptkategorie im Code-System ziehen!
+</div>
+<div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><i>[Foto wird noch eingefügt]</i></div> </details> 
 
 #### Das Beispielinterview
 
->Du bekommst nun vier kurze Ausschnitte aus dem Interview vorgelegt. Die Ausschnitte sind in **Sinneinheiten** gegliedert (gestrichelt umrandet).
+>Du bekommst nun vier kurze Ausschnitte aus dem Interview vorgelegt. Die Ausschnitte sind bereits in **Kodiereinheiten** gegliedert (gestrichelt umrandet).
 >
->**Aufgabe:** Markiere die Sinneinheiten farbig und ordne sie damit einer deduktiven Kategorie zu.
->
->**Hinweis:** Die Zuordnung ist nicht immer eindeutig. Nutze die Musterlösung als Orientierung und Anregung für den Vergleich im Plenum, nicht als "die einzig richtige" Antwort.
+>**Aufgabe:** Markiere diese Sinneinheiten farbig und ordne sie damit einer deduktiven Hauptkategorie zu.
 
 
 <div style="border: 2px solid #1c615c49; border-radius: 12px; padding: 0.8rem 1.3rem;">
@@ -1279,7 +1318,6 @@ function head(){
   h += '<span class="tv-hint">Kein Häkchen = alles anzeigen</span></div>';
   h += '<div class="tv-tools">' +
        '<label><input type="checkbox" data-opt="nr" checked> Zeilennummern</label>' +
-       '<label><input type="checkbox" data-opt="kid"> Nur Aussagen des Kindes</label>' +
        '<input type="search" id="tv-q" placeholder="Im Transkript suchen ...">' +
        '</div>';
   h += '<div id="tv-list"></div>';
