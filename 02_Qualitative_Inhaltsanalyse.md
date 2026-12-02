@@ -323,9 +323,11 @@ Kategorien entstehen nicht einfach „aus dem Nichts“. In der qualitativen Inh
 
 #### Das Beispielinterview
 
-> Dieses Interview begleitet dich nun durch den gesamten Forschungszyklus nach Kuckartz (2016). Führe nun die initiierende Textarbeit hypothetisch aus und gehe mittels sequenziellen lesens durch das Transkript.
+<div style="border-left: 6px solid #4e66bd; background: rgba(212, 237, 255, 0); border-radius: 8px; padding: 0.7rem 1.2rem;">
+Dieses Interview begleitet dich nun durch den gesamten Forschungszyklus nach Kuckartz (2016). Führe nun die initiierende Textarbeit hypothetisch aus und gehe mittels sequenziellen lesens durch das Transkript.
+</div>
 
-<div style="border: 2px solid #1c615c49; border-radius: 12px; padding: 0.8rem 1.3rem;">
+<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem;">
 <p style="font-size: 1.0em;">So kannst du das Transkript erkunden:</p>
 
 - Die **Zeilennummern** helfen dir beim Zitieren und Vergleichen (z. B. "Z. 17").
@@ -709,16 +711,16 @@ Erfüllt das Codieren im Probelauf die Gütekriterien *nicht*, so kann dies beis
 
 <div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 0.8rem 0;">
 - Klare **Kategoriendefinitionen**, welche die inhaltlichen Zuordnungen einer Kategorie zu den Textstellen regeln.
-- Klare **Kodierregeln**, durch die eine genaue Abgrenzung zu anderen Kategorien gezogen wird.
+- Klare **Codierregeln**, durch die eine genaue Abgrenzung zu anderen Kategorien gezogen wird.
 <p> Denn ➔ *„Der Anspruch von Transparenz und Nachvollziehbarkeit sowie das Prinzip, dass alle Daten von allen an der Durchführung der Analyse Beteiligten in derselben Art und Weise bearbeitet werden, verlangt danach, Regeln des Codierens festzulegen."*<div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Kuckartz & Rädiker, 2026, S. 55)</div> </p>
 </div>
 
 <div style="border-left: 6px solid #4e66bd; background: rgba(213, 237, 254, 0); border-radius: 8px; padding: 0.7rem 1.2rem;">
-Dafür gibt es den **Kodierleitfaden**
-<p>Folgender Kodierleitfaden wurde für unsere Hauptkategorien entworfen:</p>
+Dafür gibt es den **Codierleitfaden**
+<p>Folgender Codierleitfaden wurde für unsere Hauptkategorien entworfen:</p>
 </div>
 
-<table style="width:100%;border-collapse:collapse;margin:12px 0;"> <tr> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:18%;">Kategorie</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Definition</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Kodierregel</th> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#a6cee3;color:#222;"><b>K1 Autonomie</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, das eigene Handeln selbst zu bestimmen und frei zu wählen, statt sich von außen gesteuert zu fühlen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Kodiere alle Aussagen, in denen das Kind beschreibt, wer im Training über Inhalte und Abläufe entscheidet: ob es auswählen oder mitbestimmen darf oder nicht.</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#fdbf6f;color:#222;"><b>K2 Kompetenzerleben</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich als fähig und wirksam zu erleben, Anforderungen zu bewältigen und Fortschritte zu machen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Kodiere alle Aussagen, in denen das Kind beschreibt, wie gut es etwas kann oder schafft, und was dabei hilft oder hindert (Anforderungen, Rückmeldungen, Erfolge, Fortschritte).</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#b2df8a;color:#222;"><b>K3 Soziale Eingebundenheit</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich anderen zugehörig, angenommen und verbunden zu fühlen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Kodiere alle Aussagen, in denen das Kind beschreibt, wie es zu anderen im Training steht (Team, Trainer): Zugehörigkeit, Stimmung, Unterstützung, Anerkennung.</td> </tr> </table> 
+<table style="width:100%;border-collapse:collapse;margin:12px 0;"> <tr> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:18%;">Kategorie</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Definition</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Codierregel</th> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#a6cee3;color:#222;"><b>K1 Autonomie</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, das eigene Handeln selbst zu bestimmen und frei zu wählen, statt sich von außen gesteuert zu fühlen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wer im Training über Inhalte und Abläufe entscheidet: ob es auswählen oder mitbestimmen darf oder nicht.</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#fdbf6f;color:#222;"><b>K2 Kompetenzerleben</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich als fähig und wirksam zu erleben, Anforderungen zu bewältigen und Fortschritte zu machen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wie gut es etwas kann oder schafft, und was dabei hilft oder hindert (Anforderungen, Rückmeldungen, Erfolge, Fortschritte).</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#b2df8a;color:#222;"><b>K3 Soziale Eingebundenheit</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich anderen zugehörig, angenommen und verbunden zu fühlen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wie es zu anderen im Training steht (Team, Trainer): Zugehörigkeit, Stimmung, Unterstützung, Anerkennung.</td> </tr> </table> 
 
 <details><summary>⚙️ MAXQDA: Code-System-Memo</summary> <p>Auch in MAXQDA kann man die Codierregeln speichern. Vor allem für die Zusammenarbeit im Team kann das sehr hilfreich sein.</p> <div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><i>[Foto wird noch eingefügt]</i></div> </details> 
 
@@ -726,7 +728,7 @@ Dafür gibt es den **Kodierleitfaden**
 💡 Zusätzlich zu den Definitionen und Regeln der Kategorien brauchen auch die eher technischen Aspekte gewisse Regeln.
 </div>
 
-<div style="border:2px solid #4e66bd;border-radius:12px;padding:12px 18px;margin:16px 0;"> <p><b>Umfang der Codierung: Die Kodiereinheit</b></p> <p>In der Regel gilt: <i>„Lieber zu viel als zu wenig Text codieren"</i> <span style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Kuckartz & Rädiker, 2026, S. 55)</span> <p>Das heißt: Zusammenhängende Aussagen, sogenannte <b>Sinneinheiten</b>, sollten gemeinsam codiert werden, sodass sie auch später, außerhalb ihres Kontexts, noch verständlich sind.</p> <div style="border:1px dashed #4e66bd;border-radius:8px;padding:8px 14px;margin:8px 0;"> <p><b>Beispiel</b></p> <p style="margin:2px 0;"><small>Z. 61</small> <i>I: Achso, verstehe. Was findest du denn besser? Wenn er das so danach sagt oder schon während ihr die Übung macht?</i></p> <p style="margin:2px 0;"><small>Z. 62</small> K: Dabei.</p> <p style="margin:2px 0;"><small>Z. 63</small> <i>I: Wieso?</i></p> <p style="margin:2px 0;"><small>Z. 64</small> K: Mh (--), weil ich das dann direkt besser machen kann, glaube ich.</p> </div> <p>➔ Die Aussagen „Dabei" (Z. 62) und „[…] weil ich das dann direkt besser machen kann, glaube ich" (Z. 64) sind alleinstehend wenig aufschlussreich. Erst mit den Fragen der Interviewerin wird ihnen Kontext verliehen, weshalb hier die <b>Frage unbedingt mitcodiert</b> werden muss.</p> </div>
+<div style="border:2px solid #4e66bd;border-radius:12px;padding:12px 18px;margin:16px 0;"> <p><b>Umfang der Codierung: Die Kodiereinheit</b></p> In der Regel gilt: <i>„Lieber zu viel als zu wenig Text codieren"</i> <span style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Kuckartz & Rädiker, 2026, S. 55)</span> <p>Das heißt: Zusammenhängende Aussagen, sogenannte <b>Sinneinheiten</b>, sollten gemeinsam codiert werden, sodass sie auch später, außerhalb ihres Kontexts, noch verständlich sind.</p> <div style="border:1px dashed #4e66bd;border-radius:8px;padding:8px 14px;margin:8px 0;"> <p><b>Beispiel</b></p> <p style="margin:2px 0;"><small>Z. 61</small> <i>I: Achso, verstehe. Was findest du denn besser? Wenn er das so danach sagt oder schon während ihr die Übung macht?</i></p> <p style="margin:2px 0;"><small>Z. 62</small> K: Dabei.</p> <p style="margin:2px 0;"><small>Z. 63</small> <i>I: Wieso?</i></p> <p style="margin:2px 0;"><small>Z. 64</small> K: Mh (--), weil ich das dann direkt besser machen kann, glaube ich.</p> </div> <p>➔ Die Aussagen „Dabei" (Z. 62) und „[…] weil ich das dann direkt besser machen kann, glaube ich" (Z. 64) sind alleinstehend wenig aufschlussreich. Erst mit den Fragen der Interviewerin wird ihnen Kontext verliehen, weshalb hier die <b>Frage unbedingt mitcodiert</b> werden muss.</p> </div>
 
 ---
 
@@ -744,22 +746,23 @@ Dafür gibt es den **Kodierleitfaden**
 > Relevante Stellen (Kodiereinheiten) werden den passenden Hauptkategorien zugewiesen.<br>
 > <span style="background:#a6cee3;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Autonomie</span><span style="background:#fdbf6f;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Kompetenzerleben</span><span style="background:#b2df8a;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Soziale Eingebundenheit</span>
 
-<details><summary>⚙️ MAXQDA</summary> <div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**In MAXQDA kann eine erste Kodierung beispielsweise so aussehen:**
+<details><summary>⚙️ MAXQDA</summary> <div style="background: #ebf4ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**In MAXQDA kann eine erste Kodierung beispielsweise so aussehen:**
 </div>
 <div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><i>[Foto wird noch eingefügt]</i></div>
-<div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">
+<div style="background: #ebf4ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">
 <b>Pro-Tipp:</b> Textstelle im Dokument-Browser markieren und direkt per **Drag & Drop** auf die gewünschte Hauptkategorie im Code-System ziehen!
 </div>
 <div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><i>[Foto wird noch eingefügt]</i></div> </details> 
 
 #### Das Beispielinterview
 
->Du bekommst nun vier kurze Ausschnitte aus dem Interview vorgelegt. Die Ausschnitte sind bereits in **Kodiereinheiten** gegliedert (gestrichelt umrandet).
->
->**Aufgabe:** Markiere diese Sinneinheiten farbig und ordne sie damit einer deduktiven Hauptkategorie zu.
+<div style="border-left: 6px solid #4e66bd; background: rgba(212, 237, 255, 0); border-radius: 8px; padding: 0.7rem 1.2rem;">
+Du bekommst nun vier kurze Ausschnitte aus dem Interview vorgelegt. Die Ausschnitte sind bereits in **Kodiereinheiten** gegliedert (gestrichelt umrandet).
+<b>**Aufgabe:** Markiere diese Sinneinheiten farbig und ordne sie damit einer deduktiven Hauptkategorie zu.</b>
+</div>
 
 
-<div style="border: 2px solid #1c615c49; border-radius: 12px; padding: 0.8rem 1.3rem;">
+<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem;">
 <p style="font-size: 1.0em;">So geht's:</p>
 
 1. Wähle oben einen Markierstift (Blau = K1, Orange = K2, Grün = K3).
@@ -770,13 +773,13 @@ Dafür gibt es den **Kodierleitfaden**
 
 
 <details>
-<summary><b>👉 Klicke hier, für eine kleine Hilfe.</b></summary>
+<summary><b>👉 Unser Codierleitfaden</b></summary>
 
-| Kategorie | Kodiere alle Äußerung, in denen das Kind... | Fokus-Frage |
+| Kategorie | Definition | Codierregel |
 | ----------| --------------------------------------------|------------ |
-| **K1 Autonomie** | beschreibt, wann und unter welchen Bedingungen es mitentscheiden oder wählen darf oder fremdbestimmt wird. | Wer bestimmt, wann und wie? |
-| **K2 Kompetenzerleben** | beschreibt, wann und unter welchen Bedingungen es sich als fähig oder überfordert erlebt, etwas lernt oder besser wird. Das schließt Anforderungen, Rückmeldungen, Hilfen und Erklärungen ein, die dabei helfen. Negative Erfahrungen zählen ausdrücklich mit. | Wie gut kommt das Kind klar? |
-| **K3 Soziale Eingebundenheit** | beschreibt, wann und unter welchen Bedingungen es sich zugehörig, unterstützt oder anerkannt erlebt (Team, Trainer). | Wie steht das Kind zu anderen/ andere zum Kind? |
+| **K1 Autonomie** | Das Bedürfnis, das eigene Handeln selbst zu bestimmen und frei zu wählen, statt sich von außen gesteuert zu fühlen. | Kodiere alle Aussagen, in denen das Kind beschreibt, wer im Training über Inhalte und Abläufe entscheidet: ob es auswählen oder mitbestimmen darf oder nicht. |
+| **K2 Kompetenzerleben** | Das Bedürfnis, sich als fähig und wirksam zu erleben, Anforderungen zu bewältigen und Fortschritte zu machen. | Kodiere alle Aussagen, in denen das Kind beschreibt, wie gut es etwas kann oder schafft, und was dabei hilft oder hindert (Anforderungen, Rückmeldungen, Erfolge, Fortschritte). |
+| **K3 Soziale Eingebundenheit** | Das Bedürfnis, sich anderen zugehörig, angenommen und verbunden zu fühlen. | Kodiere alle Aussagen, in denen das Kind beschreibt, wie es zu anderen im Training steht (Team, Trainer): Zugehörigkeit, Stimmung, Unterstützung, Anerkennung. |
 </details>
 
 <div id="qd-widget"></div>
@@ -999,15 +1002,17 @@ init(40);
 
 #### Das Beispielinterview
 
-> Hier siehst du das gesamte Interview mit den Codierungen entlang der drei **Hauptkategorien**.
-
+<div style="border-left: 6px solid #4e66bd; background: rgba(212, 237, 255, 0); border-radius: 8px; padding: 0.7rem 1.2rem;">
+Hier siehst du das gesamte Interview mit den Codierungen entlang der drei **Hauptkategorien**.
+<b>**Aufgabe:** Mache dich mit der Codierung vertraut und finde anschließend für jede Hauptkategorie eine passendes Ankerzitat</b>
+</div>
 
 <div style="border: 2px solid #1c615c49; border-radius: 12px; padding: 0.8rem 1.3rem;">
 So kannst du das Material erkunden:
 
-- Die **Farben** zeigen die Hauptkategorie: Blau = Autonomie, Orange = Kompetenz, Grün = Soziale Eingebundenheit. Das Schildchen an jeder Sprechblase nennt die Kategorie zusätzlich in Worten.
+- Die **Farben** zeigen die Hauptkategorie: Blau = Autonomie, Orange = Kompetenz, Grün = Soziale Eingebundenheit.
 - **Kein Häkchen** bei den Kategorien zeigt das ganze Interview. Setzt du ein Häkchen, siehst du **nur** die Aussagen dieser Kategorie.
-- **Grenzfälle** sind in zwei Farben dargestellt (gestrichelter Rand, Schildchen mit „?"). Sie gehören zu beiden Kategorien und erscheinen deshalb bei beiden Häkchen. Mit „Grenzfälle" siehst du nur diese Stellen.
+- **Grenzfälle** sind in mehreren Farben dargestellt.
 - Die **Zeilennummern** helfen dir beim Zitieren und Vergleichen (z. B. „Z. 17").
 </div>
 
@@ -1315,7 +1320,6 @@ function head(){
   }
   h += '<label><input type="checkbox" data-f="gf"><span class="tv-dot" style="background:linear-gradient(135deg,#a6cee3 50%,#fdbf6f 50%)"></span>Grenzfälle (' + cnt.gf + ')</label>';
   h += '<label><input type="checkbox" data-f="none">ohne Code (' + cnt.none + ')</label>';
-  h += '<span class="tv-hint">Kein Häkchen = alles anzeigen</span></div>';
   h += '<div class="tv-tools">' +
        '<label><input type="checkbox" data-opt="nr" checked> Zeilennummern</label>' +
        '<input type="search" id="tv-q" placeholder="Im Transkript suchen ...">' +
@@ -1411,6 +1415,26 @@ function init(tries){
 }
 init(40);
 </script>
+
+Trage hier deine Ankerzitate ein. Vergiss nicht die Zeilenangabe!
+
+| Kategorie | Ankerzitat |
+| :--- |:--- |
+| **K1 Autonomie** | <textarea rows="2" style="width:100%;"></textarea> |
+| **K2 Kompetenzerleben** | <textarea rows="3" style="width:100%;"></textarea> |
+| **K3 Soziale Eingebundenheit** | <textarea rows="4" style="width:100%;"></textarea> |
+
+<details>
+<summary><b>👉 Muster-Vorschlag</b></summary>
+
+| Kategorie | Ankerzitat |
+| :--- |:--- |
+| **K1 Autonomie** | "Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag'. Da kann man dann nichts machen, schon doof." (Z. 18) |
+| **K2 Kompetenzerleben** | "Wenn das so schnell geht alles und ich nicht mitkomme, dann nervt das schon. Also ich fühle mich dann einfach schlecht, weil ich es nicht hinkriege, obwohl ich mich anstrenge. Und es stresst halt auch, wenn man so hektisch hin- und her rennen muss (--), also find’ ich." (Z. 48)|
+| **K3 Soziale Eingebundenheit** | "Wir sind halt eine coole Gruppe. Also ich mag die meisten richtig gerne und wir machen auch manchmal sogar so auch was zusammen in der Freizeit. Das Training macht mit denen gleich zehn Mal mehr Spaß!" (Z. 79) |
+
+</details>
+
 
 ### Schritt 5: Induktives Bestimmen von Subkategorien am Material
 
