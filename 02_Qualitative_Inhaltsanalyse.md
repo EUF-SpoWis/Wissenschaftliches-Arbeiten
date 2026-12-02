@@ -727,7 +727,11 @@ Erfüllt das Codieren im Probelauf die Gütekriterien *nicht*, so kann dies beis
 
 <table style="width:100%;border-collapse:collapse;margin:12px 0;"> <tr> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:18%;">Kategorie</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Definition</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Codierregel</th> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#a6cee3;color:#222;"><b>K1 Autonomie</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, das eigene Handeln selbst zu bestimmen und frei zu wählen, statt sich von außen gesteuert zu fühlen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wer im Training über Inhalte und Abläufe entscheidet: ob es auswählen oder mitbestimmen darf oder nicht.</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#fdbf6f;color:#222;"><b>K2 Kompetenzerleben</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich als fähig und wirksam zu erleben, Anforderungen zu bewältigen und Fortschritte zu machen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wie gut es etwas kann oder schafft, und was dabei hilft oder hindert (Anforderungen, Rückmeldungen, Erfolge, Fortschritte).</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#b2df8a;color:#222;"><b>K3 Soziale Eingebundenheit</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich anderen zugehörig, angenommen und verbunden zu fühlen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wie es zu anderen im Training steht (Team, Trainer): Zugehörigkeit, Stimmung, Unterstützung, Anerkennung.</td> </tr> </table> 
 
-<details><summary>⚙️ MAXQDA: Code-System-Memo</summary> <p>Auch in MAXQDA kann man die Codierregeln speichern. Vor allem für die Zusammenarbeit im Team kann das sehr hilfreich sein.</p> <div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><i>[Foto wird noch eingefügt]</i></div> </details> 
+<details><summary>⚙️ MAXQDA: Code-System-Memo</summary>
+<p>Auch in MAXQDA kann man die Codierregeln speichern. Vor allem für die Zusammenarbeit im Team kann das sehr hilfreich sein.</p>
+<img src="https://raw.githubusercontent.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/main/img/Code-Memo.png" alt="Code-System-Memo in MAXQDA" style="max-width:100%;border-radius:8px;">
+<p style="text-align:center;font-size:0.85em;"><i>Code-System-Memo in MAXQDA</i></p>
+</details>
 
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
 💡 Zusätzlich zu den Definitionen und Regeln der Kategorien brauchen auch die eher technischen Aspekte gewisse Regeln.
@@ -1420,6 +1424,7 @@ init(40);
 </script>
 
 <div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">**✏️Trage hier deine Ankerzitate ein. Vergiss nicht die Zeilenangabe!**
+</div>
 
 | Kategorie | Ankerzitat |
 | :--- |:--- |
