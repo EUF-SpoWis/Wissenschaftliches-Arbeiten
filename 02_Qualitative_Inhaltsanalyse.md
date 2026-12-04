@@ -686,7 +686,7 @@ init(40);
 <p>**Gedanke:** Das Kind formuliert den Wunsch nach Mitsprache nur vorsichtig, möglicherweise aus Rücksicht auf den Trainer oder weil die Frage der Interviewerin ein wenig nahelegt, dass sich das Kind etwas anderes wünschen könnte. Vorsicht bei der Interpretation. Kontrast zu Z. 19–24: Dort werden Wahlmöglichkeiten positiv erwähnt („dann ist das alles ein bisschen entspannter“).</p>
 <p>**Vorläufige Idee:** Entscheidungsfreiheit wird im Material von zwei Seiten sichtbar, über vorhandene Wahl und über fehlenden Einfluss. Später prüfen, ob beides zusammengehört.</p></div> 
 <div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**⚙️ MAXQDA**</div>
-<div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><img src="https://raw.githubusercontent.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/main/img/ErsteMemo.png"></div> </details>
+<div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><img src="https://raw.githubusercontent.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/main/img/ErsteMemo.gif"></div> </details>
 
 ---
 
@@ -1469,8 +1469,8 @@ init(40);
 >   2. Subkategorien benennen und definieren.
 >   3. Ankerbeispiele (prägnante Zitate) zur Illustration festlegen.
 
-<details><summary>⚙️ MAXQDA</summary> <div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**Entdeckst du eine neue Subkategorie, kannst du sie bei MAXQDA direkt erstellen und der passenden Hauptkategorie zuordnen. Entweder: Modus 'Offenes Codieren' auswählen und Textabschnitt markieren (siehe Beispielvideo)
-<p> oder Textabschitt markieren und Tastenkombination Alt + W**</p>
+<details><summary>⚙️ MAXQDA</summary> <div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**Entdeckst du eine neue Subkategorie, kannst du sie bei MAXQDA direkt erstellen und der passenden Hauptkategorie zuordnen. Entweder: Modus 'Offenes Codieren' auswählen und Textabschnitt markieren (siehe Beispielvideo)**
+<p> **oder Textabschitt markieren und Tastenkombination Alt + W**</p>
 </div>
 <div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><img src="https://raw.githubusercontent.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/main/img/InduktiveKategorie.gif"></div> </details> 
 
