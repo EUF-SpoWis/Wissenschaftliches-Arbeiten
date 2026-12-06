@@ -33,78 +33,133 @@ link:   https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
  
 ---
  
-## Überblick
+## Inhalt des Kurses
  
-<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 In diesem Kurs lernst du, wie du Daten mit <b>Kennwerten und Grafiken beschreibst</b>, wie du diese Kennwerte <b>in JASP berechnest</b> und <b>welcher statistische Test</b> zu welcher Fragestellung passt. Als Beispiel dient wie im Grundlagenkurs der 12-Minuten-Lauf mit und ohne Musik.
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Im Grundlagenkurs hast du den Forschungskreislauf kennengelernt und Daten zum 12-Minuten-Lauf mit und ohne Musik erhoben. In diesem Kurs geht es darum, diese Daten auszuwerten: Du beschreibst sie zuerst und lernst dann, wie statistische Tests prüfen, ob ein Ergebnis mehr als Zufall ist. Folgende Inhalte begegnen dir auf den nachfolgenden Seiten:
 </div>
 
 <div style="height: 15px;"></div>
-<div style="display: flex; flex-direction: column; gap: 8px; margin: 12px 0;">
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #eef2fb; border-left: 6px solid #4e66bd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">📊</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Deskriptive Statistik</b></div>
-<div style="font-size: 0.9em;">Du beschreibst die Daten mit Kennwerten und Grafiken und berechnest sie in JASP.</div>
-</div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #eaf6ee; border-left: 6px solid #2a9a50; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">📋</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Reliabilität und Skalenmittelwerte</b></div>
-<div style="font-size: 0.9em;">Du prüfst, ob die Items eines Fragebogens dasselbe messen, und fasst sie zu einem Wert zusammen.</div>
-</div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #f6f1fa; border-left: 6px solid #a74ebd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">🧭</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Übersicht über statistische Tests</b></div>
-<div style="font-size: 0.9em;">Du erfährst, welcher statistische Test für welche Fragestellung geeignet ist.</div>
-</div>
-</div>
-</div>
+
+<section>
+1. Grundlagen: Deskriptive und inferenzielle Statistik
+2. Auswertung Schritt für Schritt
+    3. **Daten vorbereiten**: die Software JASP
+    4. **Daten beschreiben**: Kennwerte und Grafiken
+    5. **Skalen bilden**: Reliabilität und Skalenmittelwerte
+    6. **Hypothesen testen**: Grundidee und Auswahl statistischer Tests
+    7. **Voraussetzungen prüfen**: Normalverteilung und nichtparametrische Alternativen
+</section>
+
+## Lesehinweise für den Kurs
  
+<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 In diesen Boxen stehen Hinweise, um den Ablauf des Kurses besser zu verstehen. Sie tauchen auf, wenn du den Kurs in den Lehrbuchmodus stellst. Klicke dafür oben rechts auf das Sprechblasensymbol.
+</div>
+<div style="height: 15px;"></div>
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ Gelbe Boxen 🏃🏾‍♀️<br>
+In den gelben Boxen findest du wie im Grundlagenkurs das Anwendungsbeispiel zum Einfluss von Musik auf die <b>Ausdauerleistung</b>. An ihm wird jeder Auswertungsschritt gezeigt.
+</div>
+<div style="height: 15px;"></div>
+<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem;">
+👉 Ausklappbare Bereiche 👉<br>
+Hinter den ausklappbaren Bereichen findest du Vertiefungen, Rechenwege und Musterlösungen zum selbstständigen Erarbeiten.
+</div>
+## Ablaufdiagramm
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Hier siehst du die Schritte der Auswertung. Sie gehören zum Schritt „Auswerten & Interpretieren“ aus dem Forschungskreislauf des Grundlagenkurses. Diese Schritte gehen wir nun Stück für Stück durch.
+</div>
+<section>
+<div lang="de" style="margin:1.5em 0; font-family:system-ui,-apple-system,'Segoe UI',sans-serif; color:#253446;">
+<div style="display:flex; align-items:stretch;">
+<div style="flex:1 1 0; min-width:0; border:2px solid #24558a; border-radius:12px; padding:12px 9px 14px; background:#eff3f7; min-height:200px; hyphens:auto; overflow-wrap:break-word;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#24558a; color:#fff; font-size:14px; font-weight:700;">01</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#24558a; margin:10px 0; min-height:38px;">Daten vorbereiten</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Datendatei anlegen</li>
+<li style="margin-top:5px;">In JASP öffnen</li>
+<li style="margin-top:5px;">Skalenniveau prüfen</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #009ead; border-radius:12px; padding:12px 9px 14px; background:#edf8f9; min-height:200px; hyphens:auto; overflow-wrap:break-word;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#009ead; color:#fff; font-size:14px; font-weight:700;">02</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#009ead; margin:10px 0; min-height:38px;">Daten beschreiben</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Lage- und Streuungsmaße</li>
+<li style="margin-top:5px;">Grafiken erstellen</li>
+<li style="margin-top:5px;">Ergebnisse berichten</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #8056a5; border-radius:12px; padding:12px 9px 14px; background:#f6f3f9; min-height:200px; hyphens:auto; overflow-wrap:break-word;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#8056a5; color:#fff; font-size:14px; font-weight:700;">03</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#8056a5; margin:10px 0; min-height:38px;">Skalen bilden</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Items umpolen</li>
+<li style="margin-top:5px;">Reliabilität prüfen</li>
+<li style="margin-top:5px;">Skalenmittelwert bilden</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #d77b24; border-radius:12px; padding:12px 9px 14px; background:#fcf6f0; min-height:200px; hyphens:auto; overflow-wrap:break-word;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#d77b24; color:#fff; font-size:14px; font-weight:700;">04</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#d77b24; margin:10px 0; min-height:38px;">Hypothesen testen</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Logik statistischer Tests</li>
+<li style="margin-top:5px;">p-Wert und Effektstärke</li>
+<li style="margin-top:5px;">Passenden Test auswählen</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #c43d65; border-radius:12px; padding:12px 9px 14px; background:#fbf1f4; min-height:200px; hyphens:auto; overflow-wrap:break-word;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#c43d65; color:#fff; font-size:14px; font-weight:700;">05</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#c43d65; margin:10px 0; min-height:38px;">Voraussetzungen prüfen</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Normalverteilung prüfen</li>
+<li style="margin-top:5px;">Nichtparametrische Alternativen</li>
+<li style="margin-top:5px;">Test festlegen</li>
+</ul>
+</div>
+</div>
+</div>
+<p style="text-align:center; color:#617080; font-size:13px;">Auswerten & Interpretieren · Schritt für Schritt</p>
+</section>
 ---
-## Das Beispiel: Musik und Ausdauerleistung
-
  
-
-
+## Einstiegsbeispiel
  
-<div style="display: flex; flex-direction: column; gap: 8px; margin: 12px 0;">
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #eef2fb; border-left: 6px solid #4e66bd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">🎯</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Fragestellung</b></div>
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Wie im Grundlagenkurs begleitet dich das Musikbeispiel durch den ganzen Kurs. Hier findest du noch einmal die Fragestellung, das Studiendesign und die erhobenen Daten.
+</div>
+<div style="height: 15px;"></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin: 20px 0;">
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">🎯</div>
+<div style="text-align: center; font-size: 1.1em;"><b>Fragestellung</b></div>
 <div style="font-size: 0.9em;">Laufen Sportstudierende <b>mit Musik</b> weiter als <b>ohne Musik</b>?</div>
 </div>
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">👥</div>
+<div style="text-align: center; font-size: 1.1em;"><b>Studiendesign</b></div>
+<div style="font-size: 0.9em;">20 Sportstudierende werden zufällig zwei Gruppen zugeteilt und laufen einen <b>Cooper-Test</b> (12 Minuten): Gruppe 1 ohne, Gruppe 2 mit Musik.</div>
 </div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #eef2fb; border-left: 6px solid #4e66bd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">👥</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Studiendesign</b></div>
-<div style="font-size: 0.9em;">20 Sportstudierende werden zufällig zwei Gruppen zugeteilt. Gruppe 1 läuft <b>ohne Musik</b>, Gruppe 2 <b>mit Musik</b>. Alle absolvieren einen <b>Cooper-Test</b> (12 Minuten Laufen).</div>
-</div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #eef2fb; border-left: 6px solid #4e66bd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">📏</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Variablen</b></div>
-<div style="font-size: 0.9em;"><b>UV:</b> Musik (ohne Musik / mit Musik), nominalskaliert<br><b>AV:</b> Ausdauerleistung = gelaufene Strecke in Metern, verhältnisskaliert</div>
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">📏</div>
+<div style="text-align: center; font-size: 1.1em;"><b>Variablen</b></div>
+<div style="font-size: 0.9em;"><b>UV:</b> Musik (ohne / mit), nominalskaliert<br><b>AV:</b> gelaufene Strecke in Metern, verhältnisskaliert</div>
 </div>
 </div>
-</div>
-<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-🏃🏾‍♀️ <b>Strecke (m)</b> 🏃🏾‍♀️<br>
-Ausdauerleistung, <b>metrisch</b>. Sie ist in diesem Kurs die abhängige Variable.
-</div>
+
+
 <details>
-<summary><b>👉 Rohdaten</b></summary>
-Die gelaufene Strecke in Metern im Cooper-Test:
- 
+<summary><b>👉 Klicke hier, um die Rohdaten zu sehen.</b></summary>
+
 <!-- data-type="none" -->
 | Person | Gruppe | Strecke (m) |
-| :-: | :-- | :-: |
+| :---: | :---: | :---: |
 | 1 | ohne Musik | 2350 |
 | 2 | ohne Musik | 2480 |
 | 3 | ohne Musik | 2410 |
@@ -127,48 +182,146 @@ Die gelaufene Strecke in Metern im Cooper-Test:
 | 20 | mit Musik | 2560 |
  
 </details>
-<div style="border-left: 6px solid #e08a1e; background: rgba(224,138,30,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-⚠️ <b>Problem:</b> Aus 20 einzelnen Zahlen lässt sich kaum ablesen, ob Musik einen Unterschied macht. Wir brauchen Kennwerte, die die Daten <b>zusammenfassen</b>.
+<div style="height: 15px;"></div>
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Wirkung von Musik auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
+Aus 20 einzelnen Zahlen lässt sich kaum ablesen, ob Musik einen Unterschied macht. Wir brauchen Kennwerte, die die Daten <b>zusammenfassen</b>, und ein Verfahren, das prüft, ob ein Unterschied <b>mehr als Zufall</b> ist.
 </div>
- 
 ---
-## Deskriptive vs. inferenzielle Statistik
  
-<div style="display: flex; flex-direction: column; gap: 8px; margin: 12px 0;">
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #eef2fb; border-left: 6px solid #4e66bd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">📊</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Deskriptive Statistik (beschreibend)</b></div>
-<div style="font-size: 0.9em;">Fasst die Daten der <b>Stichprobe</b> zusammen, mit Kennwerten (z. B. Mittelwert) und Grafiken (z. B. Boxplot).</div>
-<div style="margin-top: 6px; padding: 5px 10px; background: #ffffff; border-radius: 6px; font-size: 0.85em;">🏃🏾‍♀️ <i>„Die Gruppe mit Musik lief im Mittel 2584 m, die Gruppe ohne Musik 2450 m.“</i></div>
+## Grundlagen
+ 
+<div style="border: 2px solid #090ceb; border-radius: 12px; padding: 0.8rem 1.3rem;">
+<span style="font-size: 1.2em;">In den Grundlagen unterscheiden wir die zwei zentralen Bereiche der Statistik: die <b>beschreibende</b> und die <b>schließende</b> Statistik.</span>
 </div>
+### Deskriptive vs. inferenzielle Statistik
+ 
+<section>
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Zunächst geht es darum, zwei zentrale Bereiche der Statistik zu unterscheiden. Beide beantworten unterschiedliche Fragen und werden nacheinander eingesetzt.
 </div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #f6f1fa; border-left: 6px solid #a74ebd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">🔬</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Inferenzielle Statistik (schließend)</b></div>
-<div style="font-size: 0.9em;">Überprüft, ob sich Ergebnisse auf die <b>Population</b> übertragen lassen, mit statistischen Tests (z. B. t-Test), p-Werten und Effektstärken.</div>
-<div style="margin-top: 6px; padding: 5px 10px; background: #ffffff; border-radius: 6px; font-size: 0.85em;">🏃🏾‍♀️ <i>„Ist der Unterschied von 134 m groß genug, um nicht nur zufällig zu sein?“</i></div>
-</div>
-</div>
-</div>
+<div style="height: 15px;"></div>
+> [!TIP] 📊 Deskriptive Statistik (beschreibend)
+> Fasst die Daten der <b>Stichprobe</b> zusammen, mit Kennwerten (z. B. Mittelwert) und Grafiken (z. B. Boxplot).<br>
+> z. B. „Die Gruppe mit Musik lief im Mittel 2584 m, die Gruppe ohne Musik 2450 m.“
+ 
+> [!NOTE] 🔬 Inferenzielle Statistik (schließend)
+> Überprüft, ob sich Ergebnisse der Stichprobe auf die <b>Population</b> übertragen lassen, mit statistischen Tests, <i>p</i>-Werten und Effektstärken.<br>
+> z. B. „Ist der Unterschied von 134 m groß genug, um nicht nur zufällig zu sein?“
+ 
+<div style="height: 10px;"></div>
 <div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
 📌 <b>Merke:</b> Die deskriptive Statistik ist immer der erste Schritt. Bevor getestet wird, müssen die Daten beschrieben werden.
 </div>
+<div style="height: 15px;"></div>
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Eid, Gollwitzer & Schmitt (2017)
+</div>
+</section>
+---
+ 
+## Daten vorbereiten
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Kennwerte und Tests werden heute fast immer mit einer Software berechnet. Bevor es inhaltlich losgeht, bringen wir deshalb die Daten in die Software JASP.
+</div>
+<div lang="de" style="margin:1.5em 0; font-family:system-ui,-apple-system,'Segoe UI',sans-serif; color:#253446;">
+<div style="display:flex; align-items:stretch;">
+<div style="flex:1 1 0; min-width:0; border:2px solid #24558a; border-radius:12px; padding:12px 9px 14px; background:#eff3f7; min-height:200px; hyphens:auto; overflow-wrap:break-word;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#24558a; color:#fff; font-size:14px; font-weight:700;">01</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#24558a; margin:10px 0; min-height:38px;">Daten vorbereiten</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Datendatei anlegen</li>
+<li style="margin-top:5px;">In JASP öffnen</li>
+<li style="margin-top:5px;">Skalenniveau prüfen</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #009ead; border-radius:12px; padding:12px 9px 14px; background:#edf8f9; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#009ead; color:#fff; font-size:14px; font-weight:700;">02</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#009ead; margin:10px 0; min-height:38px;">Daten beschreiben</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Lage- und Streuungsmaße</li>
+<li style="margin-top:5px;">Grafiken erstellen</li>
+<li style="margin-top:5px;">Ergebnisse berichten</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #8056a5; border-radius:12px; padding:12px 9px 14px; background:#f6f3f9; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#8056a5; color:#fff; font-size:14px; font-weight:700;">03</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#8056a5; margin:10px 0; min-height:38px;">Skalen bilden</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Items umpolen</li>
+<li style="margin-top:5px;">Reliabilität prüfen</li>
+<li style="margin-top:5px;">Skalenmittelwert bilden</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #d77b24; border-radius:12px; padding:12px 9px 14px; background:#fcf6f0; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#d77b24; color:#fff; font-size:14px; font-weight:700;">04</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#d77b24; margin:10px 0; min-height:38px;">Hypothesen testen</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Logik statistischer Tests</li>
+<li style="margin-top:5px;">p-Wert und Effektstärke</li>
+<li style="margin-top:5px;">Passenden Test auswählen</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #c43d65; border-radius:12px; padding:12px 9px 14px; background:#fbf1f4; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#c43d65; color:#fff; font-size:14px; font-weight:700;">05</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#c43d65; margin:10px 0; min-height:38px;">Voraussetzungen prüfen</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Normalverteilung prüfen</li>
+<li style="margin-top:5px;">Nichtparametrische Alternativen</li>
+<li style="margin-top:5px;">Test festlegen</li>
+</ul>
+</div>
+</div>
+</div>
+<p style="text-align:center; color:#617080; font-size:13px;">Auswerten & Interpretieren · Schritt für Schritt</p>
+---
+ 
+### Die Software JASP
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Hier lernst du JASP kennen und erfährst, in welcher Form die Daten vorliegen müssen.
+</div>
+<div style="height: 15px;"></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin: 20px 0;">
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">💻</div>
+<div style="text-align: center; font-size: 1.1em;"><b>Was ist JASP?</b></div>
+<div style="font-size: 0.9em;">Kostenlose Open-Source-Statistiksoftware für Windows, macOS und Linux. Download über <a href="https://jasp-stats.org/">jasp-stats.org</a>.</div>
+</div>
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">📋</div>
+<div style="text-align: center; font-size: 1.1em;"><b>Datenformat</b></div>
+<div style="font-size: 0.9em;"><b>Jede Zeile ist eine Person, jede Spalte eine Variable.</b> Die erste Zeile enthält die Variablennamen.</div>
+</div>
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">📄</div>
+<div style="text-align: center; font-size: 1.1em;"><b>CSV-Datei</b></div>
+<div style="font-size: 0.9em;">Ein einfaches Dateiformat für Tabellen: Die Werte einer Zeile sind durch Kommas getrennt.</div>
+</div>
+</div>
+!?[Allgemeine Einführung in JASP](https://youtu.be/2lGMEnK6f2A)
  
 ---
-## Deskriptive Statistik in JASP
  
-[JASP](https://jasp-stats.org/) ist eine kostenlose Open-Source-Statistiksoftware. Sie ist für Windows, macOS und Linux verfügbar.
+### Datendatei anlegen und öffnen
  
-<span style="font-size: 1.1em;"><b>Die Daten</b></span>
- 
-<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-📋 <b>Datenformat</b> 📋<br>
-Jede Zeile ist eine Person, jede Spalte eine Variable. Speichere die Daten als CSV-Datei (z. B. <code>ausdauer_musik.csv</code>). Die Spalten M1 bis M4 enthalten die Antworten auf den Motivationsfragebogen (siehe Zusatzbeispiel), M3 ist noch <b>nicht</b> umgepolt.
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Hier legst du die Datendatei für das Musikbeispiel selbst an und öffnest sie in JASP. Die Spalten M1 bis M4 brauchst du erst später: Sie enthalten die Antworten auf einen Motivationsfragebogen (Kapitel <i>Skalen bilden</i>).
 </div>
+<div style="height: 15px;"></div>
+> [!NOTE] **Aufgabe**
+> 1. Klappe unten die CSV-Daten auf und kopiere den gesamten Text.
+> 2. Öffne einen einfachen Texteditor (z. B. Editor unter Windows, TextEdit unter macOS im Modus „Reiner Text“).
+> 3. Füge den Text ein und speichere die Datei als `ausdauer_musik.csv`. Achte darauf, dass die Endung `.csv` lautet und nicht `.txt`.
+> 4. Öffne die Datei in JASP: Menü oben links (☰) ➜ Open ➜ Computer ➜ Browse ➜ `ausdauer_musik.csv`.
+ 
 <details>
-<summary><b>👉 CSV-Datei</b></summary>
+<summary><b>👉 Klicke hier, um die CSV-Daten zum Kopieren zu sehen.</b></summary>
 ``` text
 Person,Gruppe,Strecke,M1,M2,M3,M4
 1,ohne Musik,2350,1,2,4,2
@@ -194,45 +347,213 @@ Person,Gruppe,Strecke,M1,M2,M3,M4
 ```
  
 </details>
-<span style="font-size: 1.1em;"><b>Durchführung in JASP</b></span>
+<div style="height: 15px;"></div>
+<span style="font-size: 1.1em;"><b>Skalenniveau in JASP prüfen</b></span>
  
-<div style="display: flex; flex-direction: column; gap: 8px; margin: 12px 0;">
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #f6f1fa; border-left: 6px solid #a74ebd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">🏷️</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>1. Variablen einstellen</b></div>
-<div style="font-size: 0.9em;">Gruppe als nominal, Strecke als scale.</div>
-</div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #f6f1fa; border-left: 6px solid #a74ebd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">🧪</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>2. Analyse öffnen</b></div>
-<div style="font-size: 0.9em;">Descriptives ➜ Descriptive Statistics.</div>
-</div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #f6f1fa; border-left: 6px solid #a74ebd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">🔗</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>3. Variablen zuweisen</b></div>
-<div style="font-size: 0.9em;">Strecke in „Variables“, Gruppe in „Split“.</div>
-</div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #f6f1fa; border-left: 6px solid #a74ebd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">📈</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>4. Kennwerte und Grafiken</b></div>
-<div style="font-size: 0.9em;">Unter „Statistics“ Lage- und Streuungsmaße anhaken, unter „Plots“ Histogramme und Boxplots.</div>
-</div>
-</div>
-</div>
-
+JASP rät das Skalenniveau jeder Spalte. Das Symbol im Spaltenkopf zeigt es an. Ein Klick auf das Symbol ändert es.
+ 
+| Symbol | JASP-Bezeichnung | Skalenniveau |
+| :-: | :-- | :-- |
+| 📏 Lineal | Scale | metrisch (intervall- oder verhältnisskaliert) |
+| 📶 Balken | Ordinal | ordinal |
+| ⚪ drei Kreise | Nominal | nominal |
+ 
 <div style="height: 10px;"></div>
-!?[Allgemeine Einführung in JASP](https://youtu.be/2lGMEnK6f2A)
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Wirkung von Musik auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
+<b>Gruppe</b> muss auf <i>Nominal</i> stehen, <b>Strecke</b> auf <i>Scale</i>.
+</div>
+<div style="height: 15px;"></div>
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 JASP Team (2024)
+</div>
+---
+ 
+## Daten beschreiben
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Die Daten liegen jetzt in JASP. Als Erstes beschreiben wir sie mit Kennwerten und Grafiken.
+</div>
+<div lang="de" style="margin:1.5em 0; font-family:system-ui,-apple-system,'Segoe UI',sans-serif; color:#253446;">
+<div style="display:flex; align-items:stretch;">
+<div style="flex:1 1 0; min-width:0; border:2px solid #24558a; border-radius:12px; padding:12px 9px 14px; background:#eff3f7; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#24558a; color:#fff; font-size:14px; font-weight:700;">01</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#24558a; margin:10px 0; min-height:38px;">Daten vorbereiten</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Datendatei anlegen</li>
+<li style="margin-top:5px;">In JASP öffnen</li>
+<li style="margin-top:5px;">Skalenniveau prüfen</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #009ead; border-radius:12px; padding:12px 9px 14px; background:#edf8f9; min-height:200px; hyphens:auto; overflow-wrap:break-word;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#009ead; color:#fff; font-size:14px; font-weight:700;">02</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#009ead; margin:10px 0; min-height:38px;">Daten beschreiben</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Lage- und Streuungsmaße</li>
+<li style="margin-top:5px;">Grafiken erstellen</li>
+<li style="margin-top:5px;">Ergebnisse berichten</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #8056a5; border-radius:12px; padding:12px 9px 14px; background:#f6f3f9; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#8056a5; color:#fff; font-size:14px; font-weight:700;">03</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#8056a5; margin:10px 0; min-height:38px;">Skalen bilden</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Items umpolen</li>
+<li style="margin-top:5px;">Reliabilität prüfen</li>
+<li style="margin-top:5px;">Skalenmittelwert bilden</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #d77b24; border-radius:12px; padding:12px 9px 14px; background:#fcf6f0; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#d77b24; color:#fff; font-size:14px; font-weight:700;">04</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#d77b24; margin:10px 0; min-height:38px;">Hypothesen testen</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Logik statistischer Tests</li>
+<li style="margin-top:5px;">p-Wert und Effektstärke</li>
+<li style="margin-top:5px;">Passenden Test auswählen</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #c43d65; border-radius:12px; padding:12px 9px 14px; background:#fbf1f4; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#c43d65; color:#fff; font-size:14px; font-weight:700;">05</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#c43d65; margin:10px 0; min-height:38px;">Voraussetzungen prüfen</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Normalverteilung prüfen</li>
+<li style="margin-top:5px;">Nichtparametrische Alternativen</li>
+<li style="margin-top:5px;">Test festlegen</li>
+</ul>
+</div>
+</div>
+</div>
+<p style="text-align:center; color:#617080; font-size:13px;">Auswerten & Interpretieren · Schritt für Schritt</p>
+---
+ 
+### Kennwerte
+ 
+<section>
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Die wichtigsten Kennwerte kennst du schon aus dem Grundlagenkurs. Sie beantworten zwei Fragen: <b>Wo liegt die Mitte?</b> (Lagemaße) und <b>Wie stark unterscheiden sich die Werte?</b> (Streuungsmaße). Neu hinzu kommen die Quartile.
+</div>
+<div style="height: 15px;"></div>
+
+
+| Kennwert | Bedeutung | Skala mindestens | Abkürzung |
+| :--- | :--- | :--- | :--- |
+| **Mittelwert** | Summe aller Werte geteilt durch die Anzahl der Werte | Intervallskala | *M* |
+| **Median** | Mittlerer Wert der sortierten Daten; teilt die Verteilung in zwei Hälften | Ordinalskala | *Mdn* |
+| **Modus** | Häufigster Wert bzw. häufigste Kategorie | Nominalskala | *Mo* |
+| **Spannweite** | Differenz zwischen größtem und kleinstem Wert | Intervallskala | *R* |
+| **Standardabweichung** | Durchschnittliche Abweichung der Werte vom Mittelwert, in der Einheit der Daten | Intervallskala | *SD* |
+| **Quartile** *(neu)* | Teilen die sortierten Daten in vier gleich große Teile (25., 50., 75. Perzentil) | Ordinalskala | *Q1, Q2, Q3* |
+| **Interquartilsabstand** *(neu)* | Abstand zwischen Q1 und Q3, also der Bereich der mittleren 50 % | Ordinalskala | *IQR* |
+ 
+<div style="height: 10px;"></div>
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Gruppe ohne Musik</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Mittelwert:</b> 24 500 m / 10 = 2450 m</p><p style="margin: 0.5rem 0 0 0;"><b>Median:</b> 2290, 2350, 2380, 2410, <b>2450, 2470</b>, 2480, 2520, 2550, 2600 ➜ (2450 + 2470) / 2 = 2460 m</p><p style="margin: 0.5rem 0 0 0;"><b>Spannweite:</b> 2600 − 2290 = 310 m</p><p style="margin: 0.5rem 0 0 0;"><b>Standardabweichung:</b> 94,75 m, die Läufe weichen im Mittel um etwa 95 m von 2450 m ab.</p><p style="margin: 0.5rem 0 0 0;"><b>IQR:</b> 2510 − 2387,5 = 122,5 m</p>
+</div>
+<div style="height: 15px;"></div>
+<details>
+<summary><b>👉 Vertiefung: Mittelwert oder Median?</b></summary>
+>[!TIP] Mittelwert
+> Nutzt alle Werte und ist deshalb empfindlich gegenüber Ausreißern.
+> - Beispiel: Läuft eine Person der Gruppe ohne Musik wegen einer Verletzung nur 400 m, sinkt der Mittelwert stark.
+ 
+>[!TIP] Median
+> Hängt nur von der Reihenfolge der Werte ab und ist deshalb robust gegenüber Ausreißern.
+> - Beispiel: Der Median ändert sich durch den 400-m-Lauf kaum.
+ 
+>[!TIP] Faustregel
+> Liegen Mittelwert und Median nah beieinander, ist die Verteilung annähernd symmetrisch. Liegen sie weit auseinander, ist sie schief oder es gibt Ausreißer.
+ 
+</details>
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Eid, Gollwitzer & Schmitt (2017)
+</div>
+</section>
+---
+ 
+### Grafiken
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Grafiken zeigen auf einen Blick, wie die Werte verteilt sind und wie sich Gruppen unterscheiden. Zwei Grafiken brauchst du in diesem Kurs immer wieder.
+</div>
+<div style="height: 15px;"></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 15px; margin: 20px 0;">
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">📊</div>
+<div style="text-align: center; font-size: 1.1em;"><b>Histogramm</b></div>
+<div style="text-align: center; font-style: italic; color: #4a5568; margin: 6px 0 8px 0;">„Wie sind die Werte verteilt?“</div>
+<div style="font-size: 0.9em;">Zeigt, wie häufig Werte in bestimmten Bereichen vorkommen (z. B. 2300–2400 m). So erkennst du die <b>Form der Verteilung</b>: symmetrisch, schief, mit einem oder mehreren Gipfeln.</div>
+</div>
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">📦</div>
+<div style="text-align: center; font-size: 1.1em;"><b>Boxplot</b></div>
+<div style="text-align: center; font-style: italic; color: #4a5568; margin: 6px 0 8px 0;">„Wie unterscheiden sich Gruppen?“</div>
+<div style="font-size: 0.9em;">Die Box umfasst die mittleren 50 % (IQR), der Strich in der Box ist der Median. Die Linien („Whisker“) reichen bis zu den übrigen Werten, Ausreißer erscheinen als einzelne Punkte.</div>
+</div>
+</div>
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Wirkung von Musik auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
+Zwei Boxplots nebeneinander zeigen: Die Box der Gruppe mit Musik liegt insgesamt höher, beide Boxen sind ähnlich breit.
+</div>
+
+
+<!--
+data-type="barchart"
+data-title="Histogramm: gelaufene Strecke im Cooper-Test"
+data-xlabel="Strecke (m)"
+data-ylabel="Anzahl Personen"
+-->
+| Strecke (m) | ohne Musik | mit Musik |
+| --- | --- | --- |
+| 2250–2349 | 1 | 0 |
+| 2350–2449 | 3 | 1 |
+| 2450–2549 | 4 | 3 |
+| 2550–2649 | 2 | 3 |
+| 2650–2749 | 0 | 2 |
+| 2750–2849 | 0 | 1 |
+
+
+<!--
+data-type="boxplot"
+data-title="Boxplot: gelaufene Strecke im Cooper-Test"
+data-ylabel="Strecke (m)"
+-->
+| ohne Musik | mit Musik |
+| --- | --- |
+| 2350 | 2500 |
+| 2480 | 2620 |
+| 2410 | 2480 |
+| 2600 | 2710 |
+| 2290 | 2440 |
+| 2520 | 2590 |
+| 2450 | 2650 |
+| 2380 | 2530 |
+| 2550 | 2760 |
+| 2470 | 2560 |
+---
 
  
-<span style="font-size: 1.1em;"><b>Ergebnis lesen</b></span>
+### Deskriptive Statistik in JASP
  
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Jetzt berechnest du die Kennwerte und Grafiken für beide Gruppen in JASP. Voraussetzung: Die Datei <code>ausdauer_musik.csv</code> ist geöffnet.
+</div>
+<div style="height: 15px;"></div>
+>[!TIP] 🧪 1. Analyse öffnen
+> In der oberen Leiste: Descriptives ➜ Descriptive Statistics.
+ 
+>[!TIP] 🔗 2. Variablen zuweisen
+> Strecke in das Feld „Variables“ ziehen, Gruppe in das Feld „Split“. So werden alle Kennwerte getrennt für jede Gruppe berechnet.
+ 
+>[!TIP] 📈 3. Kennwerte und Grafiken wählen
+> Unter „Statistics“ Lage- und Streuungsmaße sowie Quartile anhaken, unter „Plots“ Distribution plots (Histogramme) und Boxplots.
+ 
+<details>
+<summary><b>👉 Klicke hier, um die JASP-Ausgabe zu sehen.</b></summary>
 <div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
 <div style="font-weight: bold; margin-bottom: 6px;">Descriptive Statistics</div>
 <table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
@@ -251,312 +572,31 @@ Person,Gruppe,Strecke,M1,M2,M3,M4
 </table>
 </div>
 <div style="font-size: 0.8em; opacity: 0.7; margin-bottom: 10px;">Fiktive Daten, nachgebaut im Stil der JASP-Ausgabe.</div>
-<ul style="font-size: 0.95em;">
-<li><b>Mittelwert:</b> Die Gruppe <b>mit Musik</b> lief im Mittel <b>134 m weiter</b> (<i>M</i> = 2584 m) als die Gruppe <b>ohne Musik</b> (<i>M</i> = 2450 m).</li>
-<li><b>Median:</b> Mittelwert und Median liegen in beiden Gruppen nah beieinander ➜ kein Hinweis auf eine stark schiefe Verteilung.</li>
-<li><b>Streuung:</b> Die Standardabweichungen sind in beiden Gruppen ähnlich (<i>SD</i> = 94,75 m vs. <i>SD</i> = 102,55 m).</li>
-</ul>
-<div style="border-left: 6px solid #e08a1e; background: rgba(224,138,30,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-⚠️ <b>Aber:</b> Ob dieser Unterschied von 134 m nur zufällig zustande gekommen ist, kann die deskriptive Statistik <b>nicht</b> beantworten. Dafür brauchen wir einen <b>statistischen Test</b>.
+</details>
+<div style="height: 10px;"></div>
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Wirkung von Musik auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Mittelwert:</b> Mit Musik wurde im Mittel <b>134 m weiter</b> gelaufen (<i>M</i> = 2584 m vs. <i>M</i> = 2450 m).</p><p style="margin: 0.5rem 0 0 0;"><b>Median:</b> Mittelwert und Median liegen in beiden Gruppen nah beieinander ➜ kein Hinweis auf eine schiefe Verteilung.</p><p style="margin: 0.5rem 0 0 0;"><b>Streuung:</b> Die Standardabweichungen sind ähnlich (<i>SD</i> = 102,55 m vs. <i>SD</i> = 94,75 m).</p>
 </div>
-<span style="font-size: 1.1em;"><b>So berichtest du das Ergebnis</b></span>
- 
+<div style="height: 15px;"></div>
 <div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
 ✍️ <b>Musterbericht (APA):</b><br>
 <i>Die Teilnehmenden, die mit Musik liefen, legten im Cooper-Test im Mittel eine größere Strecke zurück (M = 2584 m, SD = 102,55) als die Teilnehmenden ohne Musik (M = 2450 m, SD = 94,75).</i>
 </div>
-<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
-📚 Döring & Bortz (2016); JASP Team (2024)
-</div>
- 
----
-## Zusatzbeispiel: Fragebogen, Reliabilität und Skalenmittelwerte
- 
-<div style="border: 2px solid #2a9a50; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-📋 <b>Zusätzlich erhobener Fragebogen</b> 📋<br>
-Nach dem Cooper-Test füllen alle 20 Personen einen kurzen Fragebogen zur <b>Laufmotivation</b> aus. Die vier Items werden auf einer Likert-Skala von 1 (<i>trifft gar nicht zu</i>) bis 5 (<i>trifft voll zu</i>) beantwortet.
-</div>
-| Item | Aussage |
-| :-: | :-- |
-| M1 | Ich hatte Lust, weiterzulaufen. |
-| M2 | Das Laufen hat mir Spaß gemacht. |
-| M3 | Ich wollte möglichst schnell aufhören. *(invertiert)* |
-| M4 | Ich habe mich beim Laufen angestrengt, weil ich es wollte. |
- 
-<div style="display: flex; flex-direction: column; gap: 8px; margin: 12px 0;">
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #eaf6ee; border-left: 6px solid #2a9a50; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">🔗</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Reliabilität: Messen die Items dasselbe?</b></div>
-<div style="font-size: 0.9em;">Bevor die Items zu einem Wert zusammengefasst werden, wird die <b>interne Konsistenz</b> geprüft. <b>Cronbachs Alpha</b> (α) liegt zwischen 0 und 1: ab <b>,70 akzeptabel</b>, ab <b>,80 gut</b>, ab <b>,90 sehr gut</b>. Die Werte <i>„if item dropped“</i> zeigen, ob ein einzelnes Item die Reliabilität verschlechtert.</div>
-</div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #fdf3e7; border-left: 6px solid #e08a1e; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">🔄</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Achtung: invertierte Items!</b></div>
-<div style="font-size: 0.9em;">Item M3 ist negativ formuliert. Es muss <b>vor</b> der Reliabilitätsanalyse umgepolt werden (1 ➜ 5, 2 ➜ 4, …), sonst sinkt die Reliabilität deutlich.</div>
-<div style="margin-top: 6px; padding: 5px 10px; background: #ffffff; border-radius: 6px; font-size: 0.85em;">Formel: M3<sub>neu</sub> = 6 − M3</div>
-</div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #f6f1fa; border-left: 6px solid #a74ebd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">➗</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Skalenmittelwert bilden</b></div>
-<div style="font-size: 0.9em;">Ist die Reliabilität ausreichend, wird pro Person der Mittelwert über alle Items berechnet: Motivation = (M1 + M2 + M3<sub>neu</sub> + M4) / 4. Der Skalenmittelwert kann anschließend wie die Strecke deskriptiv beschrieben werden.</div>
-<div style="margin-top: 6px; padding: 5px 10px; background: #ffffff; border-radius: 6px; font-size: 0.85em;">Beispiel: M1 = 4, M2 = 5, M3 = 2 (umgepolt: 4), M4 = 3 ➜ Motivation = (4 + 5 + 4 + 3) / 4 = 4</div>
-</div>
-</div>
-</div>
-<span style="font-size: 1.1em;"><b>Durchführung in JASP</b></span>
- 
-<div style="display: flex; flex-direction: column; gap: 8px; margin: 12px 0;">
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #f6f1fa; border-left: 6px solid #a74ebd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">🔄</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>1. Item umpolen</b></div>
-<div style="font-size: 0.9em;">Neue berechnete Spalte für M3<sub>neu</sub> = 6 − M3 anlegen (oder M3 in der Analyse als „reverse-scaled item“ angeben).</div>
-</div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #f6f1fa; border-left: 6px solid #a74ebd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">🧪</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>2. Reliabilität berechnen</b></div>
-<div style="font-size: 0.9em;">Reliability ➜ Unidimensional Reliability, M1, M2, M3<sub>neu</sub> und M4 zuweisen, Cronbach’s α und „If item dropped“ anhaken.</div>
-</div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #f6f1fa; border-left: 6px solid #a74ebd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">➗</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>3. Skalenmittelwert bilden</b></div>
-<div style="font-size: 0.9em;">Über „Compute column“ eine neue Spalte mit dem Mittelwert der vier Items anlegen.</div>
-</div>
-</div>
-</div>
-!?[Allgemeine Einführung in JASP](https://youtu.be/golKIhL8eDk)
-
-!?[Allgemeine Einführung in JASP](https://youtu.be/Xa5Hdfb9NBc)
-
-<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
-📚 Döring & Bortz (2016); JASP Team (2024)
-</div>
- 
----
-## Übersicht: Welcher statistische Test?
- 
-<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 <b>Lehrbuch Hinweis:</b> Die Wahl des Tests hängt von drei Fragen ab: der <b>Fragestellung</b>, dem <b>Studiendesign</b> und den <b>Eigenschaften der abhängigen Variable</b>.
-</div>
-<div style="display: flex; flex-direction: column; gap: 8px; margin: 12px 0;">
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #eef2fb; border-left: 6px solid #4e66bd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">🎯</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>1. Was ist die Fragestellung?</b></div>
-<div style="font-size: 0.9em;"><b>Unterschied:</b> Unterscheiden sich Gruppen oder Messzeitpunkte?<br><b>Zusammenhang:</b> Hängen zwei Variablen zusammen?</div>
-<div style="margin-top: 6px; padding: 5px 10px; background: #ffffff; border-radius: 6px; font-size: 0.85em;">🏃🏾‍♀️ Laufen Personen mit Musik weiter als ohne? / Hängt das Musiktempo mit der Strecke zusammen?</div>
-</div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #eaf6ee; border-left: 6px solid #2a9a50; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">👥</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>2. Wie sind die Daten erhoben worden?</b></div>
-<div style="font-size: 0.9em;"><b>Unabhängige Stichproben:</b> verschiedene Personen in den Gruppen<br><b>Abhängige Stichproben:</b> dieselben Personen werden mehrfach gemessen<br><b>Anzahl:</b> zwei oder mehr als zwei Gruppen bzw. Messzeitpunkte?</div>
-<div style="margin-top: 6px; padding: 5px 10px; background: #ffffff; border-radius: 6px; font-size: 0.85em;">🏃🏾‍♀️ Gruppe A ohne, Gruppe B mit Musik / alle laufen einmal ohne und einmal mit Musik</div>
-</div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #f6f1fa; border-left: 6px solid #a74ebd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">📏</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>3. Welches Skalenniveau und welche Verteilung hat die AV?</b></div>
-<div style="font-size: 0.9em;"><b>Metrisch und annähernd normalverteilt</b> ➜ parametrische Tests<br><b>Ordinal oder nicht normalverteilt</b> (bei kleinen Stichproben) ➜ nichtparametrische Tests</div>
-</div>
-</div>
-</div>
-<span style="font-size: 1.1em;"><b>Entscheidungsbaum</b></span>
- 
-``` ascii
-                          Fragestellung?
-                                |
-             +------------------+------------------+
-             |                                     |
-        Unterschied                           Zusammenhang
-             |                                     |
-     Wie viele Gruppen /               +-----------+-----------+
-     Messzeitpunkte?                   |                       |
-             |                  metrisch, normal-       ordinal / nicht
-     +-------+-------+          verteilt                normalverteilt
-     |               |                 |                       |
-   zwei        mehr als zwei      Pearson-r              Spearman-rho
-     |               |
- unabhängig?     unabhängig?
-  |       |       |       |
- ja      nein    ja      nein
-  |       |       |       |
- t-Test  t-Test  ANOVA   ANOVA mit
- (unab-  (ab-    (ein-   Messwieder-
- hängig) hängig) fakt.)  holung
-```
- 
-*Nichtparametrische Alternativen findest du in den folgenden Tabellen.*
- 
----
-### Nicht-parametrische Tests
-
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #eef2fb; border-left: 6px solid #4e66bd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">🔢</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Was sind nichtparametrische Tests?</b></div>
-<div style="font-size: 0.9em;">Sie setzen <b>keine Normalverteilung</b> voraus. Statt mit den Messwerten selbst rechnen sie mit deren **Rangplätzen**</div>
-<div style="margin-top: 6px; padding: 5px 10px; background: #ffffff; border-radius: 6px; font-size: 0.85em;">🏃🏾‍♀️ Die größte Strecke (2760 m) erhält Rang 20, die kleinste (2290 m) Rang 1.</div>
-</div> 
-</div>
-<div style="height: 10px;"></div>
-
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #eef2fb; border-left: 6px solid #4e66bd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">🎯</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Wann werden sie eingesetzt?</b></div>
-<div style="font-size: 0.9em;">Bei <b>ordinalskalierten</b> Daten (z. B. Rangplätze, einzelne Likert-Items), wenn metrische Daten <b>nicht normalverteilt</b> sind (vor allem bei kleinen Stichproben) und bei deutlichen <b>Ausreißern</b></div>
-</div> 
-</div>
-<div style="height: 10px;"></div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #eef2fb; border-left: 6px solid #4e66bd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">⚖️</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Vor- und Nachteile</b></div>
-<div style="font-size: 0.9em;"><b>+</b> robust gegenüber Ausreißern und schiefen Verteilungen<br><b>−</b> geringere Teststärke: Sind die Voraussetzungen für einen parametrischen Test erfüllt, findet dieser einen tatsächlichen Effekt eher.</div>
-</div> 
-</div>
-
-
----
- 
-### Normalverteilung prüfen
- 
-<div style="display: flex; flex-direction: column; gap: 8px; margin: 12px 0;">
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #eef2fb; border-left: 6px solid #4e66bd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">📊</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Grafisch</b></div>
-<div style="font-size: 0.9em;"><b>Histogramm:</b> Ist die Verteilung annähernd glockenförmig und symmetrisch?<br><b>Q-Q-Plot:</b> Liegen die Punkte nah an der Diagonalen? Systematische Abweichungen (z. B. Bögen oder Ausreißer an den Enden) sprechen gegen eine Normalverteilung.</div>
-</div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #f6f1fa; border-left: 6px solid #a74ebd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">🧪</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Statistisch: Shapiro-Wilk-Test</b></div>
-<div style="font-size: 0.9em;"><b>H0:</b> Die Daten sind normalverteilt.<br><i>p</i> ≤ ,05 ➜ signifikante Abweichung ➜ nichtparametrischen Test erwägen<br><i>p</i> ≥ ,05 ➜ keine signifikante Abweichung ➜ parametrischer Test möglich</div>
-<div style="margin-top: 6px; padding: 5px 10px; background: #ffffff; border-radius: 6px; font-size: 0.85em;">🏃🏾‍♀️ Ohne Musik <i>W</i> = 0,99, <i>p</i> = ,998; mit Musik <i>W</i> = 0,97, <i>p</i> = ,928 ➜ in beiden Gruppen keine Abweichung von der Normalverteilung.</div>
-</div>
-</div>
-</div>
-<div style="margin-top: 10px; padding: 8px 10px; background: #1f2933; color: #ffffff; border-radius: 8px; font-size: 0.8em;">🖥️ <b>JASP:</b> Descriptives ➜ Descriptive Statistics ➜ Statistics: Shapiro-Wilk test, Plots: Q-Q plots<br>Alternativ im t-Test bzw. in der ANOVA unter „Assumption Checks“ ➜ Normality</div>
-<div style="height: 10px;"></div>
 <div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
-📌 <b>Merke:</b> Die Normalverteilung wird <b>getrennt für jede Gruppe</b> geprüft (bei abhängigen Stichproben für die Differenzen). Bei <b>kleinen</b> Stichproben erkennt der Shapiro-Wilk-Test Abweichungen kaum, bei <b>großen</b> wird er schon bei kleinen Abweichungen signifikant. Betrachte deshalb immer zusätzlich die Grafiken. Ab etwa 30 Personen pro Gruppe sind t-Test und ANOVA relativ robust.
-</div>
-
-
-** VIDEO JASP EINFÜGEN**
- 
----
-### Unterschiedshypothesen
- 
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 10px; color: #1f2933;">
-<table style="width: 100%; border-collapse: collapse; font-size: 0.9em;">
-<tr><th style="text-align: left; padding: 8px;">Situation</th><th style="padding: 8px; background: #2f6f57; color: #ffffff;">Parametrisch</th><th style="padding: 8px; background: #e08a1e; color: #ffffff;">Nichtparametrisch</th><th style="text-align: left; padding: 8px;">Beispiel</th></tr>
-<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;"><b>Unabhängig</b><br><span style="font-size: 0.85em;">2 Gruppen</span></td><td style="padding: 8px; background: #e3efe9;">t-Test für unabhängige Stichproben</td><td style="padding: 8px; background: #fdf3e7;">Mann-Whitney-U-Test</td><td style="padding: 8px; font-size: 0.9em;">Gruppe ohne Musik vs. Gruppe mit Musik</td></tr>
-<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;"><b>Abhängig</b><br><span style="font-size: 0.85em;">2 Messungen</span></td><td style="padding: 8px; background: #e3efe9;">t-Test für verbundene Stichproben</td><td style="padding: 8px; background: #fdf3e7;">Wilcoxon-Test</td><td style="padding: 8px; font-size: 0.9em;">Dieselben Personen laufen einmal ohne und einmal mit Musik</td></tr>
-<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;"><b>Unabhängig</b><br><span style="font-size: 0.85em;">mehr als 2 Gruppen</span></td><td style="padding: 8px; background: #e3efe9;">einfaktorielle ANOVA</td><td style="padding: 8px; background: #fdf3e7;">Kruskal-Wallis-Test</td><td style="padding: 8px; font-size: 0.9em;">Ohne Musik vs. langsame Musik vs. schnelle Musik</td></tr>
-<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;"><b>Abhängig</b><br><span style="font-size: 0.85em;">mehr als 2 Messungen</span></td><td style="padding: 8px; background: #e3efe9;">ANOVA mit Messwiederholung</td><td style="padding: 8px; background: #fdf3e7;">Friedman-Test</td><td style="padding: 8px; font-size: 0.9em;">Dieselben Personen laufen ohne, mit langsamer und mit schneller Musik</td></tr>
-<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;"><b>Mehrere UV</b></td><td style="padding: 8px; background: #e3efe9;">mehrfaktorielle ANOVA</td><td style="padding: 8px; background: #fdf3e7;">–</td><td style="padding: 8px; font-size: 0.9em;">Musik (ohne / mit) × Geschlecht</td></tr>
-</table>
-</div>
- 
-### Zusammenhangshypothesen
- 
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 10px; color: #1f2933;">
-<table style="width: 100%; border-collapse: collapse; font-size: 0.9em;">
-<tr><th style="text-align: left; padding: 8px;">Situation</th><th style="padding: 8px; background: #2f6f57; color: #ffffff;">Parametrisch</th><th style="padding: 8px; background: #e08a1e; color: #ffffff;">Nichtparametrisch</th><th style="text-align: left; padding: 8px;">Beispiel</th></tr>
-<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;">2 metrische Variablen</td><td style="padding: 8px; background: #e3efe9;">Pearson-Korrelation (<i>r</i>)</td><td style="padding: 8px; background: #fdf3e7;">Spearman-Rangkorrelation (ρ)</td><td style="padding: 8px; font-size: 0.9em;">Musiktempo (BPM) und gelaufene Strecke</td></tr>
-<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;">Vorhersage einer AV durch eine oder mehrere UV</td><td style="padding: 8px; background: #e3efe9;">(multiple) lineare Regression</td><td style="padding: 8px; background: #fdf3e7;">–</td><td style="padding: 8px; font-size: 0.9em;">Vorhersage der Strecke durch Musiktempo und Trainingsumfang</td></tr>
-<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;">2 nominale Variablen</td><td style="padding: 8px; background: #e3efe9;">–</td><td style="padding: 8px; background: #fdf3e7;">Chi²-Test</td><td style="padding: 8px; font-size: 0.9em;">Musik (ohne / mit) und Cooper-Test bestanden (ja / nein)</td></tr>
-</table>
-</div>
- 
----
- 
-### Und für unser Beispiel?
- 
-<div style="display: flex; flex-direction: column; gap: 8px; margin: 12px 0;">
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #eef2fb; border-left: 6px solid #4e66bd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">🎯</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Fragestellung</b></div>
-<div style="font-size: 0.9em;">Unterschied: Laufen Personen mit Musik weiter?</div>
-</div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #eaf6ee; border-left: 6px solid #2a9a50; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">👥</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Stichproben</b></div>
-<div style="font-size: 0.9em;">Zwei unabhängige Gruppen (verschiedene Personen).</div>
-</div>
-</div>
-<div style="display: flex; gap: 12px; align-items: flex-start; background: #f6f1fa; border-left: 6px solid #a74ebd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
-<div style="font-size: 1.6em; line-height: 1;">📏</div>
-<div style="flex: 1;">
-<div style="font-size: 1em; margin-bottom: 2px;"><b>Abhängige Variable</b></div>
-<div style="font-size: 0.9em;">Strecke in Metern ➜ metrisch, in beiden Gruppen normalverteilt.</div>
-</div>
-</div>
-</div>
-<div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
-📌 <b>Merke:</b> Geeigneter Test: <b>t-Test für unabhängige Stichproben</b> (bzw. Mann-Whitney-U-Test, falls die Voraussetzungen nicht erfüllt sind).
+📌 <b>Merke:</b> Ob der Unterschied von 134 m nur zufällig zustande gekommen ist, kann die deskriptive Statistik <b>nicht</b> beantworten. Dafür brauchen wir einen <b>statistischen Test</b> (Kapitel <i>Hypothesen testen</i>).
 </div>
 <div style="height: 15px;"></div>
-<div style="border-left: 6px solid #4e66bd; background: rgba(78,102,189,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-🔜 <b>Ausblick:</b> Im nächsten Kurs <i>Unterschiede analysieren</i> führst du den t-Test für unabhängige Stichproben in JASP durch und prüfst vorher seine Voraussetzungen (Normalverteilung, Varianzhomogenität).
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Döring & Bortz (2016); JASP Team (2024)
 </div>
- 
----
-## Zusammenfassung
- 
-<div style="border: 2px solid #2b6cb0; border-radius: 8px; padding: 1rem 1.5rem; margin-bottom: 1rem;">
-**Deskriptive Statistik**
- 
-Beschreibt die Stichprobe mit Lagemaßen (Mittelwert, Median), Streuungsmaßen (Standardabweichung, IQR) und Grafiken (Histogramm, Boxplot).
- 
-</div>
-<div style="border: 2px solid #2f855a; border-radius: 8px; padding: 1rem 1.5rem; margin-bottom: 1rem;">
-**JASP**
- 
-*Descriptives → Descriptive Statistics*: AV in *Variables*, Gruppenvariable in *Split*, Kennwerte unter *Statistics*, Grafiken unter *Plots*.
- 
-</div>
-<div style="border: 2px solid #c05621; border-radius: 8px; padding: 1rem 1.5rem; margin-bottom: 1rem;">
-**Reliabilität und Skalenmittelwerte**
- 
-Invertierte Items umpolen, interne Konsistenz mit Cronbachs Alpha prüfen (ab .70 akzeptabel), dann den Mittelwert über die Items bilden.
- 
-</div>
-
-
-<div style="border: 2px solid #805ad5; border-radius: 8px; padding: 1rem 1.5rem; margin-bottom: 1rem;">
-**Testauswahl**
-
-Abhängig von Fragestellung (Unterschied / Zusammenhang), Stichprobenart (unabhängig / abhängig), Anzahl der Gruppen und Skalenniveau bzw. Verteilung der AV.
- 
-</div>
-
- 
 ---
  
-## Check-Up: Grundlagen statistischer Tests
+### Check-Up: Daten beschreiben
  
+Beantworte die Fragen. Bei einigen Fragen hilft dir ein Hinweis, und nach dem Beantworten bekommst du eine kurze Erklärung.
  
-Beantworte die Fragen. Nach dem Beantworten bekommst du eine kurze Erklärung.
- 
+<div style="height: 15px;"></div>
 **Frage 1:** Welche Aussage gehört zur <b>deskriptiven</b> Statistik?
  
 - [( )] Musik verbessert die Ausdauerleistung von Sportstudierenden signifikant (p < ,05).
@@ -569,7 +609,17 @@ Beantworte die Fragen. Nach dem Beantworten bekommst du eine kurze Erklärung.
 Die Standardabweichung beschreibt nur die Streuung <b>in der vorliegenden Stichprobe</b>. Aussagen über Signifikanz oder die Übertragbarkeit gehören zur inferenziellen Statistik.
  
 </details>
-**Frage 2:** In welches Feld ziehst du in JASP die Variable <b>Gruppe</b>, um die Kennwerte getrennt nach Gruppen zu erhalten?
+**Frage 2:** Was beschreibt der Interquartilsabstand (IQR)?
+ 
+- [( )] Den Abstand zwischen größtem und kleinstem Wert
+- [(X)] Den Bereich, in dem die mittleren 50 % der Werte liegen
+- [( )] Die durchschnittliche Abweichung vom Mittelwert
+<details>
+<summary><b>👉 Erklärung</b></summary>
+Der IQR ist der Abstand zwischen dem 25. und dem 75. Perzentil. Der Abstand zwischen größtem und kleinstem Wert ist die Spannweite, die durchschnittliche Abweichung vom Mittelwert die Standardabweichung.
+ 
+</details>
+**Frage 3:** In welches Feld ziehst du in JASP die Variable <b>Gruppe</b>, um die Kennwerte getrennt nach Gruppen zu erhalten?
  
 - [( )] Variables
 - [(X)] Split
@@ -579,7 +629,208 @@ Die Standardabweichung beschreibt nur die Streuung <b>in der vorliegenden Stichp
 Über das Feld <b>Split</b> werden alle Kennwerte und Grafiken getrennt für jede Gruppe ausgegeben.
  
 </details>
-**Frage 3:** Die Reliabilitätsanalyse der Motivationsskala ergibt nach dem Umpolen von M3 α = ,84. Wie ist dieser Wert einzuschätzen?
+---
+ 
+## Skalen bilden
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Nicht alle Merkmale lassen sich so direkt messen wie eine Laufstrecke. Merkmale wie Motivation werden mit einem Fragebogen erfasst. Bevor man mit solchen Daten rechnet, muss man prüfen, ob der Fragebogen zuverlässig misst.
+</div>
+<div lang="de" style="margin:1.5em 0; font-family:system-ui,-apple-system,'Segoe UI',sans-serif; color:#253446;">
+<div style="display:flex; align-items:stretch;">
+<div style="flex:1 1 0; min-width:0; border:2px solid #24558a; border-radius:12px; padding:12px 9px 14px; background:#eff3f7; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#24558a; color:#fff; font-size:14px; font-weight:700;">01</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#24558a; margin:10px 0; min-height:38px;">Daten vorbereiten</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Datendatei anlegen</li>
+<li style="margin-top:5px;">In JASP öffnen</li>
+<li style="margin-top:5px;">Skalenniveau prüfen</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #009ead; border-radius:12px; padding:12px 9px 14px; background:#edf8f9; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#009ead; color:#fff; font-size:14px; font-weight:700;">02</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#009ead; margin:10px 0; min-height:38px;">Daten beschreiben</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Lage- und Streuungsmaße</li>
+<li style="margin-top:5px;">Grafiken erstellen</li>
+<li style="margin-top:5px;">Ergebnisse berichten</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #8056a5; border-radius:12px; padding:12px 9px 14px; background:#f6f3f9; min-height:200px; hyphens:auto; overflow-wrap:break-word;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#8056a5; color:#fff; font-size:14px; font-weight:700;">03</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#8056a5; margin:10px 0; min-height:38px;">Skalen bilden</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Items umpolen</li>
+<li style="margin-top:5px;">Reliabilität prüfen</li>
+<li style="margin-top:5px;">Skalenmittelwert bilden</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #d77b24; border-radius:12px; padding:12px 9px 14px; background:#fcf6f0; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#d77b24; color:#fff; font-size:14px; font-weight:700;">04</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#d77b24; margin:10px 0; min-height:38px;">Hypothesen testen</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Logik statistischer Tests</li>
+<li style="margin-top:5px;">p-Wert und Effektstärke</li>
+<li style="margin-top:5px;">Passenden Test auswählen</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #c43d65; border-radius:12px; padding:12px 9px 14px; background:#fbf1f4; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#c43d65; color:#fff; font-size:14px; font-weight:700;">05</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#c43d65; margin:10px 0; min-height:38px;">Voraussetzungen prüfen</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Normalverteilung prüfen</li>
+<li style="margin-top:5px;">Nichtparametrische Alternativen</li>
+<li style="margin-top:5px;">Test festlegen</li>
+</ul>
+</div>
+</div>
+</div>
+<p style="text-align:center; color:#617080; font-size:13px;">Auswerten & Interpretieren · Schritt für Schritt</p>
+---
+ 
+### Reliabilität
+ 
+<section>
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Im Grundlagenkurs hast du Likert-Skalen und das Gütekriterium Reliabilität kennengelernt. Hier geht es darum, wie man die Reliabilität eines Fragebogens <b>berechnet</b>. Dafür klären wir zuerst, was eine Skala ist und was interne Konsistenz bedeutet.
+</div>
+<div style="height: 15px;"></div>
+<div style="border-left: 6px solid #11b11fff; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
+<span style="font-size: 1.0em;">Merkmale wie Motivation kann man nicht direkt beobachten. Deshalb stellt man mehrere Aussagen (<b>Items</b>), die alle dasselbe Merkmal erfassen sollen. Zusammen bilden sie eine <b>Skala</b>. Jede einzelne Antwort enthält Messfehler, zum Beispiel weil eine Aussage missverstanden wurde. Werden mehrere Items zusammengefasst, gleichen sich solche Fehler teilweise aus. Die <b>Reliabilität</b> beschreibt, wie genau eine Skala misst, also wie wenig Messfehler sie enthält.</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin: 20px 0;">
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">🔁</div>
+<div style="text-align: center; font-size: 1.1em;"><b>Wiederholung</b></div>
+<div style="font-size: 0.9em;">Dieselben Personen füllen den Fragebogen zweimal aus (Retest-Reliabilität).</div>
+</div>
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">⚖️</div>
+<div style="text-align: center; font-size: 1.1em;"><b>Paralleltest</b></div>
+<div style="font-size: 0.9em;">Zwei gleichwertige Fragebögen werden verglichen (Paralleltest-Reliabilität).</div>
+</div>
+<div style="background: #f6f1fa; border: 3px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">🔗</div>
+<div style="text-align: center; font-size: 1.1em;"><b>Interne Konsistenz</b></div>
+<div style="font-size: 0.9em;">Die Items eines Fragebogens hängen zusammen. Wer sehr motiviert ist, stimmt den meisten Motivations-Items zu. <b>Diese Form nutzen wir hier.</b></div>
+</div>
+</div>
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Moosbrugger & Kelava (2020)
+</div>
+</section>
+---
+ 
+### Cronbachs Alpha
+ 
+<section>
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Die interne Konsistenz wird meist mit einem einzigen Kennwert angegeben: Cronbachs Alpha. Hier erfährst du, wie man ihn liest.
+</div>
+<div style="height: 15px;"></div>
+<div style="border-left: 6px solid #11b11fff; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
+<span style="font-size: 1.0em;"><b>Cronbachs Alpha (α)</b> ist der gebräuchlichste Kennwert für die interne Konsistenz. Er wird aus den Zusammenhängen zwischen allen Items berechnet und liegt zwischen 0 und 1: Je höher der Wert, desto einheitlicher messen die Items dasselbe Merkmal.</span>
+</div>
+
+
+| Cronbachs α | Einschätzung |
+| :-: | :-- |
+| unter ,70 | nicht ausreichend |
+| ab ,70 | akzeptabel |
+| ab ,80 | gut |
+| ab ,90 | sehr gut |
+ 
+<div style="height: 10px;"></div>
+> [!TIP] 🔍 „If item dropped“
+> Zeigt für jedes Item, wie hoch α wäre, wenn man dieses Item weglässt. Steigt α dann deutlich an, passt das Item schlecht zu den übrigen.
+ 
+<div style="height: 10px;"></div>
+<div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
+📌 <b>Merke:</b> Cronbachs Alpha wird höher, je mehr Items eine Skala hat. Bei sehr kurzen Skalen (2–3 Items) sind niedrigere Werte deshalb häufiger.
+</div>
+<div style="height: 15px;"></div>
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Cronbach (1951); Moosbrugger & Kelava (2020)
+</div>
+</section>
+---
+ 
+### Invertierte Items und Skalenmittelwert
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Bevor Alpha berechnet wird, müssen negativ gepolte Items umgepolt werden. Ist die Reliabilität ausreichend, werden die Items zu einem Wert zusammengefasst. Beides kennst du im Prinzip schon aus dem Grundlagenkurs.
+</div>
+<div style="height: 15px;"></div>
+> [!WARNING] 🔄 Invertierte Items umpolen
+> Negativ formulierte Items sollen verhindern, dass Personen einfach überall zustimmen. Ein hoher Wert bedeutet bei ihnen das Gegenteil. Sie müssen <b>vor</b> der Reliabilitätsanalyse umgepolt werden.<br>
+> Regel: <b>neuer Wert = kleinster + größter Skalenwert − Antwort</b>. Bei einer Skala von 1 bis 5 also: neuer Wert = 6 − Antwort (1 ➜ 5, 2 ➜ 4, 3 ➜ 3, 4 ➜ 2, 5 ➜ 1).
+ 
+> [!TIP] ➗ Skalenmittelwert bilden
+> Für jede Person wird der Mittelwert über alle Items berechnet. Dieser Skalenmittelwert kann wie die Strecke beschrieben und in Tests verwendet werden.
+ 
+<div style="height: 10px;"></div>
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Fragebogen zur Laufmotivation</b> 🏃🏾‍♀️<br>
+
+Nach dem Cooper-Test beantworten alle 20 Personen vier Items von 1 (<i>trifft gar nicht zu</i>) bis 5 (<i>trifft voll zu</i>). Die Antworten stehen in den Spalten M1 bis M4 der Datei <code>ausdauer_musik.csv</code>.
+
+| Item | Aussage |
+| :-: | :-- |
+| M1 | Ich hatte Lust, weiterzulaufen. |
+| M2 | Das Laufen hat mir Spaß gemacht. |
+| M3 | Ich wollte möglichst schnell aufhören. *(invertiert)* |
+| M4 | Ich habe mich beim Laufen angestrengt, weil ich es wollte. |
+ 
+</div>
+---
+ 
+### Reliabilität in JASP
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Jetzt führst du die drei Schritte mit den Fragebogendaten in JASP durch: umpolen, Reliabilität berechnen, Skalenmittelwert bilden. In JASP werden Werte nicht wie in SPSS einzeln umcodiert, sondern über eine Formel in einer neuen Spalte berechnet.
+</div>
+<div style="height: 15px;"></div>
+>[!TIP] 🔄 1. Item M3 umpolen
+> Im Datenfenster auf das <b>+</b> rechts neben der letzten Spalte klicken ➜ Namen `M3_neu` eingeben ➜ „R“ wählen ➜ Formel `6 - M3` eingeben ➜ „Compute column“.
+ 
+>[!TIP] 🧪 2. Reliabilität berechnen
+> Reliability ➜ Unidimensional Reliability ➜ M1, M2, M3_neu und M4 in „Variables“ ziehen ➜ Cronbach’s α und unter „Individual Item Statistics“ „If item dropped“ anhaken.
+ 
+>[!TIP] ➗ 3. Skalenmittelwert bilden
+> Wie in Schritt 1 eine neue Spalte `Motivation` anlegen, Formel: `(M1 + M2 + M3_neu + M4) / 4`.
+ 
+<details>
+<summary><b>👉 Klicke hier, um die Videos zur Durchführung zu sehen.</b></summary>
+!?[JASP-Video zur Reliabilitätsanalyse](https://youtu.be/golKIhL8eDk)
+ 
+!?[JASP-Video zu berechneten Spalten](https://youtu.be/Xa5Hdfb9NBc)
+ 
+</details>
+<div style="height: 10px;"></div>
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Fragebogen zur Laufmotivation</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Cronbachs α = ,84</b> ➜ gute interne Konsistenz.</p><p style="margin: 0.5rem 0 0 0;"><b>Ohne Umpolen von M3:</b> α = ,48. Ein vergessenes Umpolen verfälscht das Ergebnis stark.</p><p style="margin: 0.5rem 0 0 0;"><b>If item dropped:</b> M1 ,69 · M2 ,78 · M3_neu ,86 · M4 ,80. Ohne M3_neu stiege α nur leicht an. Da ,84 bereits gut ist und das Item inhaltlich passt, bleibt es in der Skala.</p><p style="margin: 0.5rem 0 0 0;"><b>Skalenmittelwerte:</b> mit Musik <i>M</i> = 3,65 (<i>SD</i> = 0,67), ohne Musik <i>M</i> = 3,03 (<i>SD</i> = 0,87).</p>
+</div>
+<div style="height: 15px;"></div>
+<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
+✍️ <b>Musterbericht (APA):</b><br>
+<i>Die interne Konsistenz der Skala Laufmotivation (4 Items, Item 3 umgepolt) war gut (Cronbachs α = ,84). Teilnehmende mit Musik berichteten im Mittel eine höhere Laufmotivation (M = 3,65, SD = 0,67) als Teilnehmende ohne Musik (M = 3,03, SD = 0,87).</i>
+</div>
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 JASP Team (2024)
+</div>
+---
+ 
+### Check-Up: Skalen bilden
+ 
+Beantworte die Fragen. Bei einigen Fragen hilft dir ein Hinweis, und nach dem Beantworten bekommst du eine kurze Erklärung.
+ 
+<div style="height: 15px;"></div>
+**Frage 1:** Die Reliabilitätsanalyse der Motivationsskala ergibt nach dem Umpolen von M3 α = ,84. Wie ist dieser Wert einzuschätzen?
  
 - [( )] nicht akzeptabel
 - [( )] gerade noch akzeptabel
@@ -591,29 +842,285 @@ Die Standardabweichung beschreibt nur die Streuung <b>in der vorliegenden Stichp
 Werte ab ,80 gelten als gut. Die Items erfassen weitgehend dasselbe Merkmal, ein Skalenmittelwert kann gebildet werden.
  
 </details>
-**Frage 4:** Was passiert, wenn das invertierte Item <b>nicht</b> umgepolt wird?
+**Frage 2:** Was passiert, wenn das invertierte Item <b>nicht</b> umgepolt wird?
  
 - [(X)] Die Reliabilität sinkt, weil das Item den anderen Items entgegenläuft.
 - [( )] Die Reliabilität steigt, weil die Items unterschiedlicher werden.
 - [( )] Nichts, JASP polt invertierte Items automatisch um.
 <details>
 <summary><b>👉 Erklärung</b></summary>
-Ein nicht umgepoltes Item korreliert negativ mit den übrigen Items und senkt die interne Konsistenz. JASP erkennt invertierte Items nicht automatisch.
+Ein nicht umgepoltes Item hängt negativ mit den übrigen Items zusammen und senkt die interne Konsistenz (im Beispiel von ,84 auf ,48). JASP erkennt invertierte Items nicht automatisch.
  
 </details>
-**Frage 5:** Der Shapiro-Wilk-Test ergibt in einer Gruppe <i>p</i> = ,012. Was bedeutet das?
+**Frage 3:** In einer Skala mit α = ,72 zeigt „If item dropped“ für Item 5 den Wert ,85. Was bedeutet das?
  
-- [( )] Die Daten sind normalverteilt.
-- [(X)] Die Daten weichen signifikant von der Normalverteilung ab.
-- [( )] Der Unterschied zwischen den Gruppen ist signifikant.
-[[?]] Wie lautet die H0 des Tests?
+- [( )] Item 5 ist das wichtigste Item der Skala.
+- [(X)] Item 5 passt schlecht zu den übrigen Items.
+- [( )] Die Skala ist ohne Item 5 weniger reliabel.
+<details>
+<summary><b>👉 Erklärung</b></summary>
+Ohne Item 5 stiege α deutlich von ,72 auf ,85. Das Item misst offenbar etwas anderes als die übrigen Items und sollte inhaltlich geprüft werden.
+ 
+</details>
+---
+ 
+## Hypothesen testen
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Die Daten sind beschrieben. In unserer Stichprobe lief die Gruppe mit Musik 134 m weiter. Eigentlich wollen wir aber etwas über <b>alle</b> Sportstudierenden wissen. Dafür brauchen wir statistische Tests.
+</div>
+<div lang="de" style="margin:1.5em 0; font-family:system-ui,-apple-system,'Segoe UI',sans-serif; color:#253446;">
+<div style="display:flex; align-items:stretch;">
+<div style="flex:1 1 0; min-width:0; border:2px solid #24558a; border-radius:12px; padding:12px 9px 14px; background:#eff3f7; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#24558a; color:#fff; font-size:14px; font-weight:700;">01</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#24558a; margin:10px 0; min-height:38px;">Daten vorbereiten</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Datendatei anlegen</li>
+<li style="margin-top:5px;">In JASP öffnen</li>
+<li style="margin-top:5px;">Skalenniveau prüfen</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #009ead; border-radius:12px; padding:12px 9px 14px; background:#edf8f9; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#009ead; color:#fff; font-size:14px; font-weight:700;">02</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#009ead; margin:10px 0; min-height:38px;">Daten beschreiben</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Lage- und Streuungsmaße</li>
+<li style="margin-top:5px;">Grafiken erstellen</li>
+<li style="margin-top:5px;">Ergebnisse berichten</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #8056a5; border-radius:12px; padding:12px 9px 14px; background:#f6f3f9; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#8056a5; color:#fff; font-size:14px; font-weight:700;">03</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#8056a5; margin:10px 0; min-height:38px;">Skalen bilden</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Items umpolen</li>
+<li style="margin-top:5px;">Reliabilität prüfen</li>
+<li style="margin-top:5px;">Skalenmittelwert bilden</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #d77b24; border-radius:12px; padding:12px 9px 14px; background:#fcf6f0; min-height:200px; hyphens:auto; overflow-wrap:break-word;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#d77b24; color:#fff; font-size:14px; font-weight:700;">04</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#d77b24; margin:10px 0; min-height:38px;">Hypothesen testen</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Logik statistischer Tests</li>
+<li style="margin-top:5px;">p-Wert und Effektstärke</li>
+<li style="margin-top:5px;">Passenden Test auswählen</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #c43d65; border-radius:12px; padding:12px 9px 14px; background:#fbf1f4; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#c43d65; color:#fff; font-size:14px; font-weight:700;">05</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#c43d65; margin:10px 0; min-height:38px;">Voraussetzungen prüfen</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Normalverteilung prüfen</li>
+<li style="margin-top:5px;">Nichtparametrische Alternativen</li>
+<li style="margin-top:5px;">Test festlegen</li>
+</ul>
+</div>
+</div>
+</div>
+<p style="text-align:center; color:#617080; font-size:13px;">Auswerten & Interpretieren · Schritt für Schritt</p>
+---
+ 
+### Wozu statistische Tests?
+ 
+<section>
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Hier geht es um die Grundidee statistischer Tests. Die Begriffe Nullhypothese und Alternativhypothese kennst du schon aus dem Grundlagenkurs.
+</div>
+<div style="height: 15px;"></div>
+<div style="border-left: 6px solid #11b11fff; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
+<span style="font-size: 1.0em;">Eine Stichprobe ist nur ein kleiner Ausschnitt der Population. Würden wir die Studie mit 20 anderen Studierenden wiederholen, kämen andere Mittelwerte heraus. Ein Unterschied in der Stichprobe kann also auch dann auftreten, wenn Musik in Wirklichkeit gar keine Wirkung hat. Ein <b>statistischer Test</b> prüft, wie gut sich das Ergebnis noch durch <b>Zufall</b> erklären lässt.</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin: 20px 0;">
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">⚖️</div>
+<div style="text-align: center; font-size: 1.1em;"><b>1. Hypothesen aufstellen</b></div>
+<div style="font-size: 0.9em;"><b>H0:</b> kein Unterschied in der Population<br><b>H1:</b> ein Unterschied in der Population</div>
+</div>
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">📡</div>
+<div style="text-align: center; font-size: 1.1em;"><b>2. Signal und Rauschen vergleichen</b></div>
+<div style="font-size: 0.9em;">Der Test setzt den gefundenen Effekt (Signal) ins Verhältnis zur zufälligen Streuung (Rauschen) und berechnet daraus eine <b>Prüfgröße</b> (z. B. <i>t</i>).</div>
+</div>
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">✅</div>
+<div style="text-align: center; font-size: 1.1em;"><b>3. Entscheiden</b></div>
+<div style="font-size: 0.9em;">Ist ein so großer Effekt unter der H0 sehr unwahrscheinlich, wird die H0 verworfen.</div>
+</div>
+</div>
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Wirkung von Musik auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>H0:</b> Mit und ohne Musik laufen Sportstudierende im Mittel gleich weit.</p><p style="margin: 0.5rem 0 0 0;"><b>H1:</b> Mit Musik laufen Sportstudierende weiter als ohne.</p><p style="margin: 0.5rem 0 0 0;"><b>Signal und Rauschen:</b> 134 m Unterschied bei einer Streuung von etwa 100 m je Gruppe. Ist das genug, um Zufall auszuschließen?</p>
+</div>
+<div style="height: 15px;"></div>
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Eid, Gollwitzer & Schmitt (2017)
+</div>
+</section>
+---
+ 
+### p-Wert und Effektstärke
+ 
+<section>
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Jeder Test liefert zwei zentrale Informationen: den <i>p</i>-Wert und die Effektstärke. Sie beantworten unterschiedliche Fragen und werden immer zusammen berichtet.
+</div>
+<div style="height: 15px;"></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 15px; margin: 20px 0;">
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">🔢</div>
+<div style="text-align: center; font-size: 1.1em;"><b>p-Wert</b></div>
+<div style="text-align: center; font-style: italic; color: #4a5568; margin: 6px 0 8px 0;">„Ist der Effekt wahrscheinlich nicht zufällig?“</div>
+<div style="font-size: 0.9em;">Wahrscheinlichkeit für ein Ergebnis wie das gefundene (oder ein extremeres), <b>wenn die H0 stimmt</b>. Vorher wird ein Signifikanzniveau festgelegt, meist α = ,05.</div>
+<ul style="font-size: 0.85em; margin: 8px 0 0 0; padding-left: 18px;">
+<li><i>p</i> ≤ ,05 ➜ signifikant, H0 verwerfen</li>
+<li><i>p</i> ≥ ,05 ➜ nicht signifikant, H0 beibehalten</li>
+</ul>
+</div>
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">📏</div>
+<div style="text-align: center; font-size: 1.1em;"><b>Effektstärke</b></div>
+<div style="text-align: center; font-style: italic; color: #4a5568; margin: 6px 0 8px 0;">„Wie groß ist der Effekt?“</div>
+<div style="font-size: 0.9em;">Beschreibt die Größe eines Effekts unabhängig von der Stichprobengröße, z. B. Cohens <i>d</i> für Mittelwertsunterschiede.</div>
+<ul style="font-size: 0.85em; margin: 8px 0 0 0; padding-left: 18px;">
+<li>ab 0,2 klein</li>
+<li>ab 0,5 mittel</li>
+<li>ab 0,8 groß</li>
+</ul>
+</div>
+</div>
+<div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
+📌 <b>Merke:</b> Signifikant heißt nicht automatisch groß oder bedeutsam. Bei sehr großen Stichproben werden auch winzige Effekte signifikant. Berichte deshalb immer <i>p</i>-Wert <b>und</b> Effektstärke. Und: Das Signifikanzniveau α hat nichts mit Cronbachs Alpha zu tun.
+</div>
+<div style="height: 15px;"></div>
+<details>
+<summary><b>👉 Vertiefung: Was der p-Wert nicht bedeutet</b></summary>
+
+| Aussage | Richtig? |
+| --- | --- |
+| <i>p</i> = ,03 heißt: Ein solches Ergebnis wäre bei gültiger H0 unwahrscheinlich. | ✓ |
+| <i>p</i> = ,03 heißt: Die H0 ist mit 3 % Wahrscheinlichkeit wahr. | ✗ |
+| <i>p</i> = ,03 heißt: Der Effekt ist groß. | ✗ |
+| <i>p</i> = ,40 heißt: Es gibt sicher keinen Effekt. | ✗ |
+
+ 
+Ein nicht signifikantes Ergebnis bedeutet nur, dass die Daten nicht ausreichen, um die H0 zu verwerfen. Wie vor Gericht: Ein Freispruch aus Mangel an Beweisen ist kein Beweis der Unschuld.
+ 
+</details>
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Cohen (1988); Eid, Gollwitzer & Schmitt (2017)
+</div>
+</section>
+---
+ 
+### Welcher Test?
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Es gibt viele verschiedene Tests. Welcher passt, ergibt sich aus der Antwort auf drei Fragen. Zunächst lernst du die klassischen (parametrischen) Tests kennen. Was zu tun ist, wenn deren Voraussetzungen nicht erfüllt sind, folgt im nächsten Kapitel.
+</div>
+<div style="height: 15px;"></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin: 20px 0;">
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">🎯</div>
+<div style="text-align: center; font-size: 1.1em;"><b>1. Unterschied oder Zusammenhang?</b></div>
+<div style="font-size: 0.9em;"><b>Unterschied:</b> Unterscheiden sich Gruppen oder Messzeitpunkte?<br><b>Zusammenhang:</b> Hängen zwei Variablen zusammen?</div>
+</div>
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">👥</div>
+<div style="text-align: center; font-size: 1.1em;"><b>2. Wie wurden die Daten erhoben?</b></div>
+<div style="font-size: 0.9em;"><b>Unabhängig:</b> verschiedene Personen in den Gruppen<br><b>Abhängig:</b> dieselben Personen mehrfach gemessen<br><b>Anzahl:</b> zwei oder mehr als zwei?</div>
+</div>
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">📏</div>
+<div style="text-align: center; font-size: 1.1em;"><b>3. Welches Skalenniveau hat die AV?</b></div>
+<div style="font-size: 0.9em;"><b>Metrisch:</b> z. B. Strecke in Metern<br><b>Ordinal:</b> z. B. Platzierungen<br><b>Nominal:</b> z. B. bestanden ja / nein</div>
+</div>
+</div>
+<span style="font-size: 1.1em;"><b>Entscheidungsbaum für klassische Tests (metrische AV)</b></span>
+ 
+``` ascii
+                         +------------------+
+                         |  Fragestellung?  |
+                         +--------+---------+
+                                  |
+             +--------------------+--------------------+
+             |                                         |
+     +-------+-------+                         +-------+-------+
+     |  Unterschied  |                         | Zusammenhang  |
+     +-------+-------+                         +-------+-------+
+             |                                         |
+      +------+---------+                        +------+------+
+      |                |                        |             |
+  2 Gruppen /    mehr als 2 Gruppen /      2 Variablen   Vorhersage
+  Messungen         Messungen                   |             |
+      |                |                        |             |
+   +--+----+        +--+----+               Pearson-     lineare
+   |       |        |       |               Korrelation  Regression
+ unabh.   abh.    unabh.   abh.
+   |       |        |       |
+ t-Test  t-Test   ANOVA   ANOVA mit
+ unabh.  verbun.  einfakt. Messwdh.
+```
+ 
+<div style="font-size: 0.85em; opacity: 0.8;">Abbildung 1: Entscheidungsbaum für parametrische Tests. Nichtparametrische Alternativen folgen im Kapitel <i>Voraussetzungen prüfen</i>.</div>
+<div style="height: 10px;"></div>
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Wirkung von Musik auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>1.</b> Unterschied: Laufen Personen mit Musik weiter?</p><p style="margin: 0.5rem 0 0 0;"><b>2.</b> Zwei unabhängige Gruppen (verschiedene Personen).</p><p style="margin: 0.5rem 0 0 0;"><b>3.</b> Strecke in Metern ➜ metrisch.</p><p style="margin: 0.5rem 0 0 0;">➜ <b>t-Test für unabhängige Stichproben</b></p>
+</div>
+<div style="height: 15px;"></div>
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Döring & Bortz (2016); Eid, Gollwitzer & Schmitt (2017)
+</div>
+---
+ 
+#### Anwendung Testauswahl
+ 
+> [!NOTE] **Aufgabe**
+> Alle 20 Personen laufen den Cooper-Test **einmal ohne, einmal mit langsamer und einmal mit schneller Musik**. Die Strecke ist metrisch. Beantworte die drei Fragen und bestimme den passenden Test.
+ 
+| 🏃🏾‍♀️ Frage | Antwort |
+| :--- | :--- |
+| 1. Unterschied oder Zusammenhang? | <textarea rows="1" style="width:100%;"></textarea> |
+| 2. Wie wurden die Daten erhoben? | <textarea rows="1" style="width:100%;"></textarea> |
+| 3. Skalenniveau der AV? | <textarea rows="1" style="width:100%;"></textarea> |
+| Passender Test | <textarea rows="1" style="width:100%;"></textarea> |
+ 
+<details>
+<summary><b>👉 Klicke hier, um die Musterlösung einzublenden</b></summary>
+
+| 🏃🏾‍♀️ Frage | Antwort |
+| :--- | :--- |
+| 1. Unterschied oder Zusammenhang? | Unterschied zwischen drei Bedingungen |
+| 2. Wie wurden die Daten erhoben? | abhängig (dieselben Personen), mehr als zwei Messungen |
+| 3. Skalenniveau der AV? | metrisch |
+| Passender Test | **ANOVA mit Messwiederholung** |
+ 
+</details>
+---
+ 
+### Check-Up: Hypothesen testen
+ 
+Beantworte die Fragen. Bei einigen Fragen hilft dir ein Hinweis, und nach dem Beantworten bekommst du eine kurze Erklärung.
+ 
+<div style="height: 15px;"></div>
+**Frage 1:** Ein Test ergibt <i>p</i> = ,03 (Signifikanzniveau ,05). Was bedeutet das?
+ 
+- [( )] Die H0 ist mit 3 % Wahrscheinlichkeit wahr.
+- [(X)] Ein solches Ergebnis wäre unwahrscheinlich, wenn die H0 stimmt. Die H0 wird verworfen.
+- [( )] Der Effekt ist groß.
+[[?]] Unter welcher Annahme wird der p-Wert berechnet?
  
 <details>
 <summary><b>👉 Erklärung</b></summary>
-Die H0 des Shapiro-Wilk-Tests lautet „Die Daten sind normalverteilt“. Bei <i>p</i> &lt; ,05 wird sie verworfen. Prüfe zusätzlich den Q-Q-Plot und erwäge einen nichtparametrischen Test.
+Der <i>p</i>-Wert gibt an, wie wahrscheinlich ein solches Ergebnis wäre, <b>wenn die H0 stimmt</b>. Da ,03 &lt; ,05 ist, ist das Ergebnis signifikant. Über die Größe des Effekts sagt der <i>p</i>-Wert nichts, dafür braucht man eine Effektstärke.
  
 </details>
-**Frage 6:** Alle 20 Personen laufen den Cooper-Test <b>einmal ohne und einmal mit Musik</b>. Welcher Test passt, wenn die Daten normalverteilt sind?
+**Frage 2:** Alle 20 Personen laufen den Cooper-Test <b>einmal ohne und einmal mit Musik</b>. Welcher Test passt, wenn die Daten normalverteilt sind?
  
 - [( )] t-Test für unabhängige Stichproben
 - [(X)] t-Test für verbundene Stichproben
@@ -626,18 +1133,7 @@ Die H0 des Shapiro-Wilk-Tests lautet „Die Daten sind normalverteilt“. Bei <i
 Dieselben Personen werden zweimal gemessen ➜ abhängige Stichproben ➜ t-Test für verbundene Stichproben.
  
 </details>
-**Frage 7:** Drei Gruppen laufen <b>ohne Musik, mit langsamer und mit schneller Musik</b>. Die Daten sind <b>nicht</b> normalverteilt. Welcher Test passt?
- 
-- [( )] einfaktorielle ANOVA
-- [( )] Friedman-Test
-- [(X)] Kruskal-Wallis-Test
-- [( )] Wilcoxon-Test
-<details>
-<summary><b>👉 Erklärung</b></summary>
-Mehr als zwei unabhängige Gruppen mit nicht normalverteilten Daten ➜ Kruskal-Wallis-Test.
- 
-</details>
-**Frage 8:** Es soll untersucht werden, ob das <b>Musiktempo (BPM)</b> mit der <b>gelaufenen Strecke</b> zusammenhängt. Beide Variablen sind metrisch und normalverteilt. Welcher Test passt?
+**Frage 3:** Es soll untersucht werden, ob das <b>Musiktempo (BPM)</b> mit der <b>gelaufenen Strecke</b> zusammenhängt. Beide Variablen sind metrisch und normalverteilt. Welcher Test passt?
  
 - [(X)] Pearson-Korrelation
 - [( )] Chi²-Test
@@ -649,18 +1145,244 @@ Zusammenhang zwischen zwei metrischen, normalverteilten Variablen ➜ Pearson-Ko
 </details>
 ---
  
+## Voraussetzungen prüfen
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Die klassischen Tests liefern nur dann verlässliche Ergebnisse, wenn bestimmte Voraussetzungen erfüllt sind. Hier lernst du, wie man die wichtigste Voraussetzung prüft und welche Alternativen es gibt.
+</div>
+<div lang="de" style="margin:1.5em 0; font-family:system-ui,-apple-system,'Segoe UI',sans-serif; color:#253446;">
+<div style="display:flex; align-items:stretch;">
+<div style="flex:1 1 0; min-width:0; border:2px solid #24558a; border-radius:12px; padding:12px 9px 14px; background:#eff3f7; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#24558a; color:#fff; font-size:14px; font-weight:700;">01</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#24558a; margin:10px 0; min-height:38px;">Daten vorbereiten</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Datendatei anlegen</li>
+<li style="margin-top:5px;">In JASP öffnen</li>
+<li style="margin-top:5px;">Skalenniveau prüfen</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #009ead; border-radius:12px; padding:12px 9px 14px; background:#edf8f9; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#009ead; color:#fff; font-size:14px; font-weight:700;">02</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#009ead; margin:10px 0; min-height:38px;">Daten beschreiben</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Lage- und Streuungsmaße</li>
+<li style="margin-top:5px;">Grafiken erstellen</li>
+<li style="margin-top:5px;">Ergebnisse berichten</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #8056a5; border-radius:12px; padding:12px 9px 14px; background:#f6f3f9; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#8056a5; color:#fff; font-size:14px; font-weight:700;">03</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#8056a5; margin:10px 0; min-height:38px;">Skalen bilden</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Items umpolen</li>
+<li style="margin-top:5px;">Reliabilität prüfen</li>
+<li style="margin-top:5px;">Skalenmittelwert bilden</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #d77b24; border-radius:12px; padding:12px 9px 14px; background:#fcf6f0; min-height:200px; hyphens:auto; overflow-wrap:break-word; opacity:0.35;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#d77b24; color:#fff; font-size:14px; font-weight:700;">04</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#d77b24; margin:10px 0; min-height:38px;">Hypothesen testen</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Logik statistischer Tests</li>
+<li style="margin-top:5px;">p-Wert und Effektstärke</li>
+<li style="margin-top:5px;">Passenden Test auswählen</li>
+</ul>
+</div>
+<div style="flex:0 0 18px; align-self:center; text-align:center; font-size:15px; color:#526475;" aria-hidden="true">➜</div>
+<div style="flex:1 1 0; min-width:0; border:2px solid #c43d65; border-radius:12px; padding:12px 9px 14px; background:#fbf1f4; min-height:200px; hyphens:auto; overflow-wrap:break-word;">
+<div style="display:flex; align-items:center; justify-content:center; width:32px; height:32px; border-radius:50%; background:#c43d65; color:#fff; font-size:14px; font-weight:700;">05</div>
+<div style="font-size:15px; line-height:1.25; font-weight:700; color:#c43d65; margin:10px 0; min-height:38px;">Voraussetzungen prüfen</div>
+<ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
+<li>Normalverteilung prüfen</li>
+<li style="margin-top:5px;">Nichtparametrische Alternativen</li>
+<li style="margin-top:5px;">Test festlegen</li>
+</ul>
+</div>
+</div>
+</div>
+<p style="text-align:center; color:#617080; font-size:13px;">Auswerten & Interpretieren · Schritt für Schritt</p>
+---
+ 
+### Normalverteilung prüfen
+ 
+<section>
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Die wichtigste Voraussetzung der klassischen Tests ist, dass die AV <b>metrisch</b> und <b>annähernd normalverteilt</b> ist. Weitere Voraussetzungen (z. B. gleiche Streuung in den Gruppen) lernst du bei den einzelnen Tests kennen.
+</div>
+<div style="height: 15px;"></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 15px; margin: 20px 0;">
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">📊</div>
+<div style="text-align: center; font-size: 1.1em;"><b>Grafisch</b></div>
+<div style="font-size: 0.9em;"><b>Histogramm:</b> Ist die Verteilung annähernd glockenförmig und symmetrisch?<br><b>Q-Q-Plot:</b> Liegen die Punkte nah an der Diagonalen? Bögen oder Ausreißer an den Enden sprechen gegen eine Normalverteilung.</div>
+</div>
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">🧪</div>
+<div style="text-align: center; font-size: 1.1em;"><b>Statistisch: Shapiro-Wilk-Test</b></div>
+<div style="font-size: 0.9em;"><b>H0:</b> Die Daten sind normalverteilt.<br><i>p</i> ≤ ,05 ➜ signifikante Abweichung ➜ nichtparametrischen Test erwägen<br><i>p</i> ≥ ,05 ➜ keine signifikante Abweichung ➜ parametrischer Test möglich</div>
+</div>
+</div>
+<div style="padding: 8px 10px; background: #1f2933; color: #ffffff; border-radius: 8px; font-size: 0.8em;">🖥️ <b>JASP:</b> Descriptives ➜ Descriptive Statistics ➜ Statistics: Shapiro-Wilk test, Plots: Q-Q plots<br>Alternativ im t-Test bzw. in der ANOVA unter „Assumption Checks“ ➜ Normality</div>
+<div style="height: 10px;"></div>
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Wirkung von Musik auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
+Ohne Musik <i>W</i> = 0,99, <i>p</i> = ,998; mit Musik <i>W</i> = 0,97, <i>p</i> = ,928 ➜ in beiden Gruppen keine Abweichung von der Normalverteilung.
+</div>
+<div style="height: 10px;"></div>
+<div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
+📌 <b>Merke:</b> Die Normalverteilung wird <b>getrennt für jede Gruppe</b> geprüft (bei abhängigen Stichproben für die Differenzen). Bei kleinen Stichproben erkennt der Shapiro-Wilk-Test Abweichungen kaum, bei großen wird er schon bei kleinen Abweichungen signifikant. Betrachte deshalb immer zusätzlich die Grafiken. Ab etwa 30 Personen pro Gruppe sind t-Test und ANOVA relativ robust.
+</div>
+** VIDEO JASP EINFÜGEN**
+ 
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Shapiro & Wilk (1965); Eid, Gollwitzer & Schmitt (2017)
+</div>
+</section>
+---
+ 
+### Nichtparametrische Tests
+ 
+<section>
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Sind die Voraussetzungen der klassischen Tests nicht erfüllt oder ist die AV nur ordinalskaliert, gibt es für fast jeden Test eine nichtparametrische Alternative.
+</div>
+<div style="height: 15px;"></div>
+> [!TIP] 🔢 Was sind nichtparametrische Tests?
+> Sie setzen <b>keine Normalverteilung</b> voraus. Statt mit den Messwerten selbst rechnen sie mit deren <b>Rangplätzen</b>.<br>
+> z. B. Die größte Strecke (2760 m) erhält Rang 20, die kleinste (2290 m) Rang 1.
+ 
+> [!NOTE] 🎯 Wann werden sie eingesetzt?
+> Bei <b>ordinalskalierten</b> Daten, wenn metrische Daten <b>nicht normalverteilt</b> sind (vor allem bei kleinen Stichproben) und bei deutlichen <b>Ausreißern</b>.
+ 
+> [!WARNING] ⚖️ Vor- und Nachteile
+> <b>+</b> robust gegenüber Ausreißern und schiefen Verteilungen<br>
+> <b>−</b> geringere Teststärke: Sind die Voraussetzungen für einen parametrischen Test erfüllt, findet dieser einen tatsächlichen Effekt eher.
+ 
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Eid, Gollwitzer & Schmitt (2017)
+</div>
+</section>
+---
+ 
+### Übersicht der Tests
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Hier siehst du alle Tests aus diesem Kurs im Überblick: links die klassischen Tests aus dem Entscheidungsbaum, rechts ihre nichtparametrischen Alternativen.
+</div>
+<div style="height: 15px;"></div>
+<span style="font-size: 1.1em;"><b>Unterschiedshypothesen</b></span>
+ 
+<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 10px; color: #1f2933;">
+<table style="width: 100%; border-collapse: collapse; font-size: 0.9em;">
+<tr><th style="text-align: left; padding: 8px;">Situation</th><th style="padding: 8px; background: #2f6f57; color: #ffffff;">Parametrisch</th><th style="padding: 8px; background: #e08a1e; color: #ffffff;">Nichtparametrisch</th><th style="text-align: left; padding: 8px;">Beispiel</th></tr>
+<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;"><b>Unabhängig</b><br><span style="font-size: 0.85em;">2 Gruppen</span></td><td style="padding: 8px; background: #e3efe9;">t-Test für unabhängige Stichproben</td><td style="padding: 8px; background: #fdf3e7;">Mann-Whitney-U-Test</td><td style="padding: 8px; font-size: 0.9em;">Gruppe ohne Musik vs. Gruppe mit Musik</td></tr>
+<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;"><b>Abhängig</b><br><span style="font-size: 0.85em;">2 Messungen</span></td><td style="padding: 8px; background: #e3efe9;">t-Test für verbundene Stichproben</td><td style="padding: 8px; background: #fdf3e7;">Wilcoxon-Test</td><td style="padding: 8px; font-size: 0.9em;">Dieselben Personen laufen ohne und mit Musik</td></tr>
+<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;"><b>Unabhängig</b><br><span style="font-size: 0.85em;">mehr als 2 Gruppen</span></td><td style="padding: 8px; background: #e3efe9;">einfaktorielle ANOVA</td><td style="padding: 8px; background: #fdf3e7;">Kruskal-Wallis-Test</td><td style="padding: 8px; font-size: 0.9em;">Ohne Musik vs. langsame vs. schnelle Musik</td></tr>
+<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;"><b>Abhängig</b><br><span style="font-size: 0.85em;">mehr als 2 Messungen</span></td><td style="padding: 8px; background: #e3efe9;">ANOVA mit Messwiederholung</td><td style="padding: 8px; background: #fdf3e7;">Friedman-Test</td><td style="padding: 8px; font-size: 0.9em;">Dieselben Personen laufen ohne, mit langsamer und mit schneller Musik</td></tr>
+<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;"><b>Mehrere UV</b></td><td style="padding: 8px; background: #e3efe9;">mehrfaktorielle ANOVA</td><td style="padding: 8px; background: #fdf3e7;">–</td><td style="padding: 8px; font-size: 0.9em;">Musik (ohne / mit) × Geschlecht</td></tr>
+</table>
+</div>
+<div style="height: 15px;"></div>
+<span style="font-size: 1.1em;"><b>Zusammenhangshypothesen</b></span>
+ 
+<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 10px; color: #1f2933;">
+<table style="width: 100%; border-collapse: collapse; font-size: 0.9em;">
+<tr><th style="text-align: left; padding: 8px;">Situation</th><th style="padding: 8px; background: #2f6f57; color: #ffffff;">Parametrisch</th><th style="padding: 8px; background: #e08a1e; color: #ffffff;">Nichtparametrisch</th><th style="text-align: left; padding: 8px;">Beispiel</th></tr>
+<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;">2 metrische Variablen</td><td style="padding: 8px; background: #e3efe9;">Pearson-Korrelation (<i>r</i>)</td><td style="padding: 8px; background: #fdf3e7;">Spearman-Rangkorrelation (ρ)</td><td style="padding: 8px; font-size: 0.9em;">Musiktempo (BPM) und gelaufene Strecke</td></tr>
+<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;">Vorhersage einer AV durch eine oder mehrere UV</td><td style="padding: 8px; background: #e3efe9;">(multiple) lineare Regression</td><td style="padding: 8px; background: #fdf3e7;">–</td><td style="padding: 8px; font-size: 0.9em;">Vorhersage der Strecke durch Musiktempo und Trainingsumfang</td></tr>
+<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;">2 nominale Variablen</td><td style="padding: 8px; background: #e3efe9;">–</td><td style="padding: 8px; background: #fdf3e7;">Chi²-Test</td><td style="padding: 8px; font-size: 0.9em;">Musik (ohne / mit) und Cooper-Test bestanden (ja / nein)</td></tr>
+</table>
+</div>
+<div style="height: 15px;"></div>
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Wirkung von Musik auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
+Zwei unabhängige Gruppen, metrische AV, in beiden Gruppen normalverteilt ➜ <b>t-Test für unabhängige Stichproben</b>. Wäre die Normalverteilung verletzt, würde der <b>Mann-Whitney-U-Test</b> verwendet.
+</div>
+---
+ 
+### Check-Up: Voraussetzungen prüfen
+ 
+Beantworte die Fragen. Bei einigen Fragen hilft dir ein Hinweis, und nach dem Beantworten bekommst du eine kurze Erklärung.
+ 
+<div style="height: 15px;"></div>
+**Frage 1:** Der Shapiro-Wilk-Test ergibt in einer Gruppe <i>p</i> = ,012. Was bedeutet das?
+ 
+- [( )] Die Daten sind normalverteilt.
+- [(X)] Die Daten weichen signifikant von der Normalverteilung ab.
+- [( )] Der Unterschied zwischen den Gruppen ist signifikant.
+[[?]] Wie lautet die H0 des Tests?
+ 
+<details>
+<summary><b>👉 Erklärung</b></summary>
+Die H0 des Shapiro-Wilk-Tests lautet „Die Daten sind normalverteilt“. Bei <i>p</i> &lt; ,05 wird sie verworfen. Prüfe zusätzlich den Q-Q-Plot und erwäge einen nichtparametrischen Test.
+ 
+</details>
+**Frage 2:** Drei Gruppen laufen <b>ohne Musik, mit langsamer und mit schneller Musik</b>. Die Daten sind <b>nicht</b> normalverteilt. Welcher Test passt?
+ 
+- [( )] einfaktorielle ANOVA
+- [( )] Friedman-Test
+- [(X)] Kruskal-Wallis-Test
+- [( )] Wilcoxon-Test
+<details>
+<summary><b>👉 Erklärung</b></summary>
+Mehr als zwei unabhängige Gruppen mit nicht normalverteilten Daten ➜ Kruskal-Wallis-Test.
+ 
+</details>
+**Frage 3:** Womit rechnen nichtparametrische Tests statt mit den Messwerten selbst?
+ 
+- [( )] mit den Mittelwerten
+- [(X)] mit den Rangplätzen
+- [( )] mit den Standardabweichungen
+<details>
+<summary><b>👉 Erklärung</b></summary>
+Nichtparametrische Tests ordnen alle Werte der Größe nach und rechnen mit den Rangplätzen. Deshalb setzen sie keine Normalverteilung voraus.
+ 
+</details>
+---
+ 
+## Zusammenfassung
+ 
+<div style="border: 2px solid #2b6cb0; border-radius: 8px; padding: 1rem 1.5rem; margin-bottom: 1rem;">
+**Daten vorbereiten und beschreiben**
+Daten als CSV-Datei in JASP öffnen, Skalenniveau prüfen. Lagemaße (Mittelwert, Median), Streuungsmaße (Standardabweichung, IQR) und Grafiken (Histogramm, Boxplot) über *Descriptives → Descriptive Statistics* mit der Gruppenvariable in *Split*.
+ 
+</div>
+<div style="border: 2px solid #c05621; border-radius: 8px; padding: 1rem 1.5rem; margin-bottom: 1rem;">
+**Skalen bilden**
+Invertierte Items umpolen (berechnete Spalte, z. B. `6 - M3`), interne Konsistenz mit Cronbachs Alpha prüfen (ab ,70 akzeptabel), dann den Mittelwert über die Items bilden.
+ 
+</div>
+<div style="border: 2px solid #805ad5; border-radius: 8px; padding: 1rem 1.5rem; margin-bottom: 1rem;">
+**Hypothesen testen**
+Tests prüfen, ob ein Ergebnis wahrscheinlich nicht zufällig ist (*p* < ,05), ergänzt durch die Effektstärke. Die Testauswahl richtet sich nach Fragestellung, Art und Anzahl der Stichproben und Skalenniveau der AV.
+ 
+</div>
+<div style="border: 2px solid #2f855a; border-radius: 8px; padding: 1rem 1.5rem; margin-bottom: 1rem;">
+**Voraussetzungen prüfen**
+Parametrische Tests setzen eine annähernd normalverteilte metrische AV voraus (Histogramm, Q-Q-Plot, Shapiro-Wilk). Ist das nicht erfüllt oder ist die AV ordinal, werden nichtparametrische Tests verwendet.
+ 
+</div>
+---
+ 
+## Ausblick
+ 
+<div style="border-left: 6px solid #4e66bd; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0; font-size: 1.05em;">
+Wir wissen jetzt, dass für unser Beispiel der <b>t-Test für unabhängige Stichproben</b> passt und dass seine Voraussetzung Normalverteilung erfüllt ist. Im nächsten Kurs <i>Unterschiede analysieren</i> führst du den t-Test in JASP durch, prüfst die Varianzhomogenität und interpretierst <i>p</i>-Wert und Effektstärke.
+</div>
+<div style="text-align: center; font-size: 1.2em; font-weight: bold; color: #4e66bd; margin-top: 1.2rem;">
+🎵 Hat Musik einen Einfluss auf die Ausdauerleistung? 🏃
+</div>
+---
+ 
 ## Literatur
  
 * Cohen, J. (1988). <i>Statistical power analysis for the behavioral sciences</i> (2nd ed.). Lawrence Erlbaum.
+* Cronbach, L. J. (1951). Coefficient alpha and the internal structure of tests. <i>Psychometrika, 16</i>(3), 297–334.
 * Döring, N. & Bortz, J. (2016). <i>Forschungsmethoden und Evaluation in den Sozial- und Humanwissenschaften</i> (5. Aufl.). Springer.
 * Eid, M., Gollwitzer, M. & Schmitt, M. (2017). <i>Statistik und Forschungsmethoden</i> (5. Aufl.). Beltz.
 * JASP Team (2024). <i>JASP</i> (Version 0.19) [Computer software]. https://jasp-stats.org/
- 
-
-
-
-
-
-
-
-
+* Moosbrugger, H. & Kelava, A. (Hrsg.). (2020). <i>Testtheorie und Fragebogenkonstruktion</i> (3. Aufl.). Springer. DOI: 10.1007/978-3-662-61532-4
+* Shapiro, S. S. & Wilk, M. B. (1965). An analysis of variance test for normality (complete samples). <i>Biometrika, 52</i>(3–4), 591–611.
