@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 <!--
 author: Swantje Brandt
 email: swantje.brandt@uni-flensburg.de
@@ -36,8 +36,9 @@ link:   https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 ## Überblick
  
 <div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 <b>Lehrbuch Hinweis:</b> In diesem Kurs lernst du, wie du Daten mit <b>Kennwerten und Grafiken beschreibst</b>, wie du diese Kennwerte <b>in JASP berechnest</b> und <b>welcher statistische Test</b> zu welcher Fragestellung passt. Als Beispiel dient wie im Grundlagenkurs der 12-Minuten-Lauf mit und ohne Musik.
+💡 In diesem Kurs lernst du, wie du Daten mit <b>Kennwerten und Grafiken beschreibst</b>, wie du diese Kennwerte <b>in JASP berechnest</b> und <b>welcher statistische Test</b> zu welcher Fragestellung passt. Als Beispiel dient wie im Grundlagenkurs der 12-Minuten-Lauf mit und ohne Musik.
 </div>
+
 <div style="height: 15px;"></div>
 <div style="display: flex; flex-direction: column; gap: 8px; margin: 12px 0;">
 <div style="display: flex; gap: 12px; align-items: flex-start; background: #eef2fb; border-left: 6px solid #4e66bd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
@@ -65,6 +66,10 @@ link:   https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
  
 ---
 ## Das Beispiel: Musik und Ausdauerleistung
+
+ 
+
+
  
 <div style="display: flex; flex-direction: column; gap: 8px; margin: 12px 0;">
 <div style="display: flex; gap: 12px; align-items: flex-start; background: #eef2fb; border-left: 6px solid #4e66bd; border-radius: 8px; padding: 10px 14px; color: #1f2933;">
