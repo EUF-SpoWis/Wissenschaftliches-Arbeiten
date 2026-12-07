@@ -33,6 +33,7 @@ link: https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
 💡 ...
+</div>
 
 ## Lesehinweise für den Kurs
  
@@ -97,7 +98,7 @@ Hinter den ausklappbaren Bereichen findest du Illustrationen, wie die qualitativ
 <!-- class="animate__animated animate__fadeIn" -->
 <div style="border:2px solid #4e66bd;border-radius:12px;padding:12px 18px;margin:12px 0;">
 <p><b>Vom Grundkurs zur Inhaltsanalyse</b></p>
-<p>Im Grundkurs 01_Grundlagen_qualitatives_Forschen hast du kennengelernt, was qualitatives Forschen ausmacht, wann man es einsetzen kann und welche Methoden der <b>Datenerhebung</b> es gibt, zum Beispiel Beobachtung und Interview.
+Im Grundkurs 01_Grundlagen_qualitatives_Forschen hast du kennengelernt, was qualitatives Forschen ausmacht, wann man es einsetzen kann und welche Methoden der <b>Datenerhebung</b> es gibt, zum Beispiel Beobachtung und Interview.
 <p>Ein erhobenes Interview ist aber noch kein Ergebnis. Der nächste Schritt im Forschungsprozess ist die <b>Datenaufbereitung</b> mit der anschließenden <b>Analyse und Interpretation</b>. Genau das durchlaufen wir in diesem Kurs exemplarisch mit der <b>qualitativen Inhaltsanalyse</b>.</p>
 <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;">
 <span style="border:1px solid #888;border-radius:10px;padding:4px 12px;opacity:0.7;">Datenerhebung <small>(Grundkurs)</small></span>
@@ -113,10 +114,10 @@ Hinter den ausklappbaren Bereichen findest du Illustrationen, wie die qualitativ
 ## Beispielinterview 
 
 <div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-**Im Grundkurs wurden im Rahmen eines hypothetischen qualitativen Forschungsprojekts, leitfadengestütze Interviews mit Kindern aus einem Volleyballverein geführt um die Folgende Forschungsfrage zu beantworten:**
+**Im Grundkurs wurden im Rahmen eines hypothetischen qualitativen Forschungsprojekts, leitfadengestütze Interviews mit Kindern aus einem Volleyballverein geführt um die folgende Forschungsfrage zu beantworten:**
 <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;">
 <span style="background:#4e66bd;color:#fff;border-radius:10px;padding:4px 12px;">Welche Bedingungen und Handlungen erleben Kinder im Training als motivationsfördernd?</span>
-<b>Dabei ist das folgende Interview entstanden, welches wir in diesem Kurs nun mit der qualitativen Inhaltsanalyse analysieren wollen. Das Interview begleitet uns den ganzen Kurs lang. Nimm dir kurz Zeit und mache dich schonmal grob mit den Daten vertraut.</b>
+<b>Dabei ist das folgende Interview entstanden, welches wir in diesem Kurs nun mit der qualitativen Inhaltsanalyse analysieren wollen. Das Interview begleitet uns den ganzen Kurs lang. Nimm dir kurz Zeit und mache dich einmal grob mit den Daten vertraut.</b>
 </div>
 </div>
 
@@ -475,8 +476,9 @@ init(40);
 
 
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 Nach der Durchführung von leitfadengestützten Interviews (oder anderen qualitativen Erhebungsmethoden) liegen umfangreiche Rohdaten vor (wie beispielsweise Audioaufnahmen, Feldprotokolle). Diese gilt es zunächst aufzubereiten, um diese für die Analyse vorzubereiten.
+💡 Nach der Durchführung von leitfadengestützten Interviews (oder anderen qualitativen Erhebungsmethoden) liegen umfangreiche Rohdaten vor (wie beispielsweise Audioaufnahmen, Feldprotokolle). Diese gilt es zunächst mittels Transkription aufzubereiten, um sie für die Analyse vorzubereiten.
 </div>
+<div style="height: 15px;"></div>
 
 **Warum ist die Transkription so entscheidend?**
 
@@ -707,7 +709,8 @@ Kategorien entstehen nicht einfach „aus dem Nichts“. In der qualitativen Inh
 #### Das Beispielinterview
 
 <div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-**Aufgabe:** Führe nun die initiierende Textarbeit hypothetisch aus und gehe mittels sequenziellen lesens durch das Transkript.**
+**Aufgabe:** Führe nun die initiierende Textarbeit hypothetisch aus und gehe mittels sequenziellen lesens durch das Transkript.
+<p>Lies dir ebenfalls die Beispielmemo unten durch!</p>
 </div>
 
 <div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem;">
@@ -1132,6 +1135,7 @@ Erfüllt das Codieren im Probelauf die Gütekriterien *nicht*, so kann dies beis
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
 💡 Mit unserem Kodierleitfaden können wir nun an unser Transkript gehen und die erste Basiscodierung durchführen
 </div>
+<div style="height: 15px;"></div>
 
 > [!TIP] 🔍  **Erster Durchgang**
 > **Der gesamte Text wird Zeile für Zeile durchgearbeitet.**
@@ -1150,7 +1154,7 @@ Erfüllt das Codieren im Probelauf die Gütekriterien *nicht*, so kann dies beis
 
 #### Das Beispielinterview
 
-<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">Du bekommst nun vier kurze Ausschnitte aus dem Interview vorgelegt. Die Ausschnitte sind bereits in **Kodiereinheiten** gegliedert (gestrichelt umrandet).
+<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">Du bekommst nun vier kurze Ausschnitte aus dem Interview vorgelegt. Die Ausschnitte sind bereits in **Codiereinheiten** gegliedert.
 <p>**Aufgabe:** Markiere diese Sinneinheiten farbig und ordne sie damit einer deduktiven Hauptkategorie zu.</p>
 </div>
 
