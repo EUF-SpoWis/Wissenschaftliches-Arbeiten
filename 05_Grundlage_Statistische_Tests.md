@@ -66,6 +66,7 @@ In den gelben Boxen findest du wie im Grundlagenkurs das Anwendungsbeispiel zum 
 👉 Ausklappbare Bereiche 👉<br>
 Hinter den ausklappbaren Bereichen findest du Vertiefungen, Rechenwege und Musterlösungen zum selbstständigen Erarbeiten.
 </div>
+
 ## Ablaufdiagramm
  
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
