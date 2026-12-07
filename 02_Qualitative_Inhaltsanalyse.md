@@ -28,6 +28,23 @@ link: https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 > **Überblick:** Dieses Skript führt in das kategorienbildende Verfahren der Qualitativen Inhaltsanalyse ein und gibt einen ersten Überblick über die Arbeitsschritte innerhalb eines solchen Forschungszyklus.
 
 ---
+
+## Inhalt des Kurses
+
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 ...
+
+## Lesehinweise für den Kurs
+ 
+<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 In diesen Boxen stehen Hinweise, um den Ablauf des Kurses besser zu verstehen. Sie tauchen auf, wenn du den Kurs in den Lehrbuchmodus stellst. Klicke dafür oben rechts auf das Sprechblasensymbol.
+</div>
+<div style="height: 15px;"></div>
+<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem;">
+⚙️ Ausklappbare Bereiche: **MAXQDA** ⚙️<br>
+Hinter den ausklappbaren Bereichen findest du Illustrationen, wie die qualitative Inhaltsanalyse mit der Software MAXQDA unterstützt werden kann.
+</div>
+
 ## Qualitativer Forschunsgprozess
 
 <!-- class="animate__animated animate__slideInLeft" --> 
@@ -78,10 +95,376 @@ link: https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 </style>
 
 <!-- class="animate__animated animate__fadeIn" -->
-<div style="border-left: 6px solid #4e66bd; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-Im Rahmen dieses Kurses werden die Schritte 2 und 3 des qualitativen Forschungsprozesses näher beleuchtet. Dies geschieht beispielhaft mit einem immer wiederkehrenden Bezug zu dem hypothetischen, qualitativen Forschungsprojetk aus dem Liascript-Kurs "01_Grundlagen_qualitatives_Forschen". In diesem Forschungsprojekt wurden leitfadengestützte Interviews mit Kindern aus einem Volleyballverein geführt um die folgende Forschungsfrage zu beantworten:
-*Welche Bedingungen und Handlungen erleben Kinder im Training als motivationsfördernd?*
+<div style="border:2px solid #4e66bd;border-radius:12px;padding:12px 18px;margin:12px 0;">
+<p><b>Vom Grundkurs zur Inhaltsanalyse</b></p>
+<p>Im Grundkurs 01_Grundlagen_qualitatives_Forschen hast du kennengelernt, was qualitatives Forschen ausmacht, wann man es einsetzen kann und welche Methoden der <b>Datenerhebung</b> es gibt, zum Beispiel Beobachtung und Interview.
+<p>Ein erhobenes Interview ist aber noch kein Ergebnis. Der nächste Schritt im Forschungsprozess ist die <b>Datenaufbereitung</b> mit der anschließenden <b>Analyse und Interpretation</b>. Genau das durchlaufen wir in diesem Kurs exemplarisch mit der <b>qualitativen Inhaltsanalyse</b>.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;">
+<span style="border:1px solid #888;border-radius:10px;padding:4px 12px;opacity:0.7;">Datenerhebung <small>(Grundkurs)</small></span>
+<span style="color:#4e66bd;font-size:1.4em;">➜</span>
+<span style="background:#4e66bd;color:#fff;border-radius:10px;padding:4px 12px;">Datenaufbereitung</span>
+<span style="color:#4e66bd;font-size:1.4em;">➜</span>
+<span style="background:#4e66bd;color:#fff;border-radius:10px;padding:4px 12px;">Analyse & Interpretation <small>(dieser Kurs)</small></span>
 </div>
+</div>
+
+---
+
+## Beispielinterview 
+
+<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
+**Im Grundkurs wurden im Rahmen eines hypothetischen qualitativen Forschungsprojekts, leitfadengestütze Interviews mit Kindern aus einem Volleyballverein geführt um die Folgende Forschungsfrage zu beantworten:**
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;">
+<span style="background:#4e66bd;color:#fff;border-radius:10px;padding:4px 12px;">Welche Bedingungen und Handlungen erleben Kinder im Training als motivationsfördernd?</span>
+<b>Dabei ist das folgende Interview entstanden, welches wir in diesem Kurs nun mit der qualitativen Inhaltsanalyse analysieren wollen. Das Interview begleitet uns den ganzen Kurs lang. Nimm dir kurz Zeit und mache dich schonmal grob mit den Daten vertraut.</b>
+</div>
+</div>
+
+<div id="tv-widget"></div>
+
+<script>
+// ============================================================
+// 1) DATEN: Metadaten und Transkript
+// ============================================================
+var META = [
+  ['Kind', '14 Jahre, Volleyball'],
+  ['Datum', '29.07.2026, 11:20'],
+  ['Dauer', '23:05 Minuten'],
+  ['Form', 'Nicht-standardisiertes Leitfadeninterview']
+];
+var FRAGE = 'Welche Bedingungen und Handlungen erleben Kinder im Training als motivationsfördernd?';
+
+// HIER das komplette Transkript einfügen (ersetzt den Beispieltext).
+// Format: Abschnittsüberschriften in eckigen Klammern, die mit
+// Einstiegsphase, Themenblock oder Ausklang beginnen.
+// Sprecherzeilen mit I: oder K:. Andere Zeilen in eckigen Klammern
+// werden als Regieanweisung dargestellt.
+var RAW = `
+[Einstiegsphase, Warm-up]
+
+I: Dann heiße ich dich hiermit nochmal ganz offiziell herzlich Willkommen. Vielen Dank, dass du dir die Zeit genommen hast, heute mit mir zu sprechen! Ich würde ja heute gerne etwas mehr über dein Volleyball-Training hier im <Vereinsname> erfahren. Magst du mir zuerst aber mal erzählen, wie du überhaupt zum Volleyball gekommen bist?
+K: Mhm. Also, meine Schwester hat das schon gespielt ähm (--) und dann bin ich einfach mal mitgegangen zum Training, und dann hat’s mir gefallen und ich bin geblieben.
+I: Ah, so ist das. Und wie lange spielst du schon Volleyball?
+K: Seit zwei Jahren ungefähr.
+I: Das ist ja schon eine lange Zeit. Was gefällt dir denn so daran?
+K: Am meisten mag ich’s, wenn wir richtige Spiele gegeneinander machen. Das äh (.) ist immer cool.
+I: Ja, das ist echt cool. Spielst du denn auch manchmal mit deiner Schwester zusammen?
+K: Ähm (--) nee, nicht wirklich. Also (--) ich meine, hier im Training nicht, weil sie ist ja in einer anderen Gruppe. Aber sonst spielen wir oft im Garten bei uns oder auch ähm (.) so im Urlaub am Strand auch. Hier beim richtigen Training macht es mir aber mehr Spaß, weil wir dann ja auch richtige Spiele machen können und nicht nur so hin und her wie zu zweit.
+I: Mhm, verstehe. Dann lass uns doch gerne mal genauer über dein Training im Verein sprechen, ja?
+K: Okay.
+I: Mich würde erstmal interessieren, wie so ein ganz normales Training bei euch abläuft. So von Anfang bis Ende.
+K: Mh (--) also wir machen immer erst Aufwärmen mit so Laufen und Dehnen und so. Und dann zeigt uns der Trainer meistens irgendeine neue Übung oder wir machen halt Übungen, die wir schon kennen. Dann am Ende äh (.) spielen wir meistens noch so richtig gegeneinander.
+
+[Themenblock 1: Autonomie]
+
+I: Ah okay. Also der Trainer zeigt euch Sachen? Ich kann mir das nicht ganz so gut vorstellen, wie das genau abläuft. Kannst du mir das vielleicht nochmal genauer erklären?
+K: Also meistens stehen wir nach dem Aufwärmen alle so in einem Kreis halt. Und ähm (.) der Trainer macht dann eine Ansage, welche Übung wir machen. Wenn wir die noch gar nicht kennen, dann macht er das einmal vor, wie das geht. Und dann machen wir das so nach, wie er das gemacht hat.
+I: Und wer entscheidet eigentlich, was ihr im Training macht? Dürft ihr euch auch mal was aussuchen?
+K: Meistens sagt der Trainer, was wir machen. Aber am Ende dürfen wir uns manchmal ein Spiel wünschen, und dann stimmen wir ab. Ich wünsch’ mir immer Zwei gegen Zwei, aber meistens gewinnt was anderes ((lacht)). Das ist schon deprimierend.
+I: ((lacht)) Ach wie schade. Und wie findest du das, dass der Trainer meistens bestimmt, was gemacht wird?
+K: Eigentlich okay. Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen, schon doof.
+I: Gab es denn schon mal Situationen, wo du dir etwas aussuchen durftest?
+K: Ja, bei manchen Übungen sagt der Trainer schon, dass wir uns da eine Variante aussuchen können. 
+I: Fällt dir da ein Beispiel zu ein? 
+K: Mh (--) weiß jetzt nicht genau. Also manchmal dürfen wir uns halt zum Beispiel aussuchen, ob wir lieber Pritschen oder Baggern. Oder (--) wenn wir eine Übung jetzt zu viert, fünft machen dann müssen wir ja meistens rotieren, die Rollen mal tauschen. Da dürfen wir auch ganz oft selber entscheiden, wann wir da wechseln. Genau (.) und manchmal sagt der Trainer dann schon so: „Nach fünf-mal wird gewechselt“, aber ehrlich gesagt (.) machen wir das dann oft einfach auch so wie wir wollen, wenn er gerade mal nicht aufpasst ((lacht)).
+I: Ah, verstehe ((lacht)). Ihr entscheidet das also lieber selber? 
+K: Genau, ja. Wenn wir da so die Wahl haben, so zwischen Pritschen und Baggern zum Beispiel auch, ähm (.) dann ist das alles ein bisschen entspannter. Ich kann dann halt das machen, was mir am meisten Spaß macht, also Pritsche ich dann oft. Manchmal habe ich aber auch mehr Lust auf Baggern, weil ich das noch üben will. 
+I: Mhm, okay. Und gibt es denn auch Übungen im Training, auf die du eher keine Lust hast?
+K: Ja, ähm (--) also manchmal hab’ ich nicht so viel Lust auf so Technikübungen.
+I: Aha, okay. Magst du mir erzählen, wann dir das besonders so geht?
+K: Mh (--) also wenn wir zum Beispiel Pritschen gegen die Wand machen sollen und der Trainer nur sagt: „Das machen wir jetzt zehn Minuten.“ Und man weiß gar nicht richtig, wofür das gut ist. Dann mach’ ich das halt, aber so richtig Lust hab’ ich dann nicht, weil ist ja auch langweilig irgendwann.
+I: Und gibt es auch Situationen, in denen der Trainer erklärt, wofür etwas gut ist?
+K: Ja, letztens, da hat er erklärt, warum wir beim Aufschlag die Füße so hinstellen müssen, wegen dem Gleichgewicht und so. Das hab’ ich dann gerne gemacht, weil ich verstanden habe, warum und es dann auch echt besser gemacht habe.
+
+[Themenblock 2: Kompetenzerleben]
+
+I: Okay. Du hast eben schon ein bisschen davon erzählt, dass ihr verschiedene Übungen macht. Magst du mir einmal genauer erzählen, was ihr da im Training so übt?
+K: Ja, also wir machen ganz viel Aufschlagen und Baggern und Pritschen halt. Und manchmal halt auch so Spiele oder ähm (.) Aufgaben, wo man dann quasi alles zusammen braucht.
+I: Mhm, okay. Und was davon machst du am liebsten?
+K: Ich glaube, ähm (--), also Baggern üben finde ich schon cool. Schon komisch eigentlich (--) weil, äh, ich bin ja gar nicht so gut da drin.
+I: Mhm. Gibt es denn andere Übungen, bei denen du denkst: Das kann ich richtig gut?
+K: Mh (.) beim Aufschlag glaub’ ich bin ich richtig gut, weil ich den schon oft geübt habe. Mit meinem Papa im Garten auch. Und ähm (.) also Baggern klappt schon auch immer besser, seit der Trainer mir das mit den Armen gezeigt hat.
+I: Habe ich das jetzt richtig verstanden, dass du beim Aufschlagen schon sehr gut bist, aber am liebsten magst du es, wenn ihr Baggern übt?
+K: Ja, genau. Das ist irgendwie schon so. Ich ähm (--) weiß auch gar nicht wieso. Also natürlich übe ich auch super gerne Aufschlagen, weil äh (.) ich das ja gut kann. Und (--) und Aufschlagen kann halt schon auch schnell mal langweilig sein, ehrlich gesagt. Beim Baggern muss ich mich aber immer so richtig konzentrieren und tausend Dinge gleichzeitig beachten. Ähm (--) das ist voll anstrengend, aber ich mag das Gefühl danach, wenn man die Übung gemacht hat und dann vielleicht halt auch was gelernt hat und besser geworden ist.
+I: Ah, ich verstehe! Das ist ja interessant. Wie lange macht ihr so eine Übung denn eigentlich so?
+K: Mh (---) weiß nicht, ist unterschiedlich. Wenn wir Technik machen (.) so fünf bis zehn Minuten vielleicht.
+I: Mhm. Geht dir das manchmal zu schnell oder zu langsam?
+K: Mh (--) manchmal ist es schon zu schnell. Äh, zum Beispiel (.) wenn wir so Reihen-Übungen machen und man direkt wieder dran ist.
+I: Kannst du mir das erklären? Ich weiß gar nicht, wie so eine Übung aussieht.
+K: Na ja, also wir stehen dann alle in einer Reihe an der Seite und einer nach dem anderen rennt nach vorne, baggert den Ball und stellt sich hinten wieder an. Aber ähm (--) weil die Schlange so kurz ist, ist man sofort wieder dran und hat gar keine Zeit zum Durchatmen! Da kommt man total aus der Puste und (.) und ich schaff’s dann gar nicht mehr, die Arme richtig durchzustrecken, wie das halt richtig ist.
+I: Achso ist das! Und was machst du dann, wenn dir das zu schnell geht?
+K: Keine Ahnung. Mache dann halt irgendwie trotzdem mit.
+I: Aha, okay. Machen dir diese Übungen dann Spaß?
+K: Naja (--) mh. Wenn das so schnell geht alles und ich nicht mitkomme, dann nervt das schon. Also ich fühle mich dann einfach schlecht, weil ich es nicht hinkriege, obwohl ich mich anstrenge. Und es stresst halt auch, wenn man so hektisch hin- und her rennen muss (--), also find’ ich.
+I: Mhm, verstehe. Und wenn ihr die Übungen macht, was macht dein Trainer dann in dieser Zeit?
+K: Der guckt uns immer genau zu und geht in der Halle rum. Wenn wir was falsch machen oder ähm (--) halt nicht so gut, dann hilft er uns.
+I: Kommt er dann manchmal auch zu dir und hilft dir?
+K: Ja, genau. Letzte Woche ähm (--) hat er mir sogar extra gezeigt, wie (.) also wie ich besser aufschlagen kann. Und er äh (.) hat sich dann so richtig Zeit dafür genommen, obwohl die anderen alle schon fertig waren.
+I: Habe ich das richtig verstanden, dass es dir wichtig war, dass der Trainer dir extra Zeit gegeben hat?
+K: Ja, schon, weil er mir dann genau gezeigt hat, was ich falsch mache. Danach habe ich die Übung halt auch echt besser gemacht so. Also mein Aufschlag hat sich so richtig dadurch verbessert, glaube ich. Das war so ein richtig cooles AHA-Erlebnis!
+I: Hat er dich dabei auch mal gelobt?
+K: Ja, er hat dann so ‚Genau so!‘ gesagt und den Daumen hochgehalten.
+I: Das freut mich! Und gibt der Trainer auch mal Rückmeldungen? Also, dass er sagt, wie’s gelaufen ist?
+K: Ja, schon. Meistens so ähm (.) kurz nach der Übung dann. Oder manchmal auch erst später.
+I: Was meinst du mit später?
+K: Ähm (---), naja wenn wir die Übung halt fertig haben. Da sammeln wir uns ja dann wieder im Kreis und äh (.) er sagt dann so allen zusammen, was gut war und was schlecht noch.
+I: Achso, verstehe. Was findest du denn besser? Wenn er das so danach sagt oder schon während ihr die Übung macht?
+K: Dabei.
+I: Wieso?
+K: Mh (--), weil ich das dann direkt besser machen kann, glaube ich.
+I: Mhm. Und wie ist das eigentlich, wenn mal was nicht so klappt im Training?
+K: Ähm, ja das ist manchmal blöd, (--) aber passiert halt.
+I: Sagt der Trainer dann was dazu, wenn ein Fehler passiert?
+K: Also meistens sagt er einfach, wie man’s besser machen kann. Nicht so, dass er schimpft oder so. Wenn es dann besser klappt, ist das ja auch voll gut.
+I: Ach so ist das, mhm, okay. Erzähl mir doch mal von einem Moment im Training, auf den du richtig stolz warst.
+K: Also letzte Woche ähm (.) da, also da hatten wir ein Turnier (.) und bei dem habe ich ein Ball gerettet so, der eigentlich schon viel zu weit weg war so. Da war ich richtig stolz auf mich, weil ich echt nicht gedacht hätte, dass ich den noch kriege.
+I: Das klingt toll! Woran liegt es denn, dass du so etwas jetzt hinkriegst?
+K: Ich glaube, weil ich so viel übe. Mit meinem Papa im Garten zum Beispiel. Am Anfang ist der Ball nie übers Netz gekommen, und jetzt kriege ich ihn fast immer drüber. Das merke ich schon, dass ich da besser werde.
+[K erzählt im Anschluss noch etwas länger und sehr detailliert weiter, wie sie mit ihrem Papa zuhause den Aufschlag übt. I lässt sie ausreden, statt sie zu unterbrechen, und leitet dann erst den nächsten Themenblock, etwas später als geplant, ein]
+K: ... und dann üben wir so lange, bis es klappt. Also das wollte ich nur kurz nochmal erzählen, ähm (--) danke. 
+
+[Themenblock 3: Soziale Eingebundenheit]
+
+I: Das ist spannend! Beim Training übst du ja aber nicht mit deinem Papa, oder? ((lacht))
+K: Nein, nein, mit meiner Gruppe ((lacht)).
+I: Ich würde sehr gerne noch etwas mehr über eure Gruppe erfahren. Stell dir mal vor, ein neues Kind würde zu euch ins Team kommen. Was würdest du ihm oder ihr über eure Gruppe erzählen?
+K: Dass es einfach das Beste ist, mit allen zusammen zu spielen!
+I: Aha, wieso ist das das Beste?
+K: Mhm (--) naja. Wir sind halt eine coole Gruppe. Also ich mag die meisten richtig gerne und wir machen auch manchmal sogar so auch was zusammen in der Freizeit. Das Training macht mit denen gleich zehn Mal mehr Spaß!
+I: Das ist ja schön. Seid ihr beim Training denn immer eine feste Gruppe, also immer die gleichen Leute?
+K: Ja, genau. Manchmal aber (--) ähm teilen wir uns die Halle ja, aber auch mit so anderen Gruppen aus unserem Verein. Die sind dann meistens älter als wir. Und am Ende spielen wir dann auch mal mit denen zusammen.
+I: Ah, okay. Und wie findest du das so?
+K: Ehrlich gesagt (--), weiß nicht so recht. Am Anfang war das schon einschüchternd, weil die sich alle schon länger kennen und ich da nicht so richtig dazugehört habe. Aber letztens, da haben wir so ein kleines Turnier gespielt mit denen beim Training. DAS hat richtig Spaß gemacht.
+I: Oh, wie cool. Wieso hat das so Spaß gemacht?
+K: Ähm (--) weiß nicht so recht. Vielleicht weil (---) wir da auch mal andere Teams hatten.
+I: Was heißt andere Teams?
+K: Halt nicht die aus dem Training. Wir haben da Teams gemischt mit den Älteren. Da habe ich dann mit ein paar aus meiner Mannschaft gespielt und auch mit ein paar Älteren. Die haben mich richtig mit einbezogen und mir die Bälle zugespielt, das war irgendwie schön.
+I: Mhm. Du hast vorhin schon von dem Turnier erzählt, bei dem du den Ball gerettet hast. Wie haben die anderen aus deiner Mannschaft da reagiert?
+K: Die ganze Mannschaft hat danach total gejubelt, das war richtig cool!
+I: Wie war das für dich, als die anderen so gejubelt haben?
+K: MEGA gut, also da fühlt man sich schon irgendwie wichtig (.) so für’s Team auch. Ich wollte direkt noch viel besser spielen!
+I: Ja, sehr cool. Und wie ist es sonst so mit den anderen im Team, also aus deiner Mannschaft; helft ihr euch da gegenseitig?
+K: Ja klar. Also wenn zum Beispiel, ähm (--) jemand was nicht so gut kann, zeigen die anderen das manchmal auch. Ich habe letztens da ’ner anderen meinen kleinen Trick für’s Baggern gezeigt. Hat danach auch besser geklappt!
+I: Oh wow. Wird dir auch manchmal geholfen von anderen?
+K: Ja, auch. Die eine kann das besser, der andere halt das. Wenn mir jemand ’nen Tipp gibt, dann bin ich immer voll dankbar.
+I: Und wenn du im Training mal etwas nicht verstehst, kannst du dann einfach fragen?
+K: Mh (--) ja schon, aber ich frag’ meistens erst die neben mir. Die erklärt mir das dann nochmal in Ruhe.
+I: Und wenn dir im Spiel mal ein Fehler passiert, wie reagieren die anderen dann?
+K: Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch und man fühlt sich viel besser danach. 
+I: Mhm, okay. Und wie läuft das, wenn ihr zu zweit oder in Teams übt? Wer ist da mit wem?
+K: Meistens suche ich mir <Name> aus, weil wir uns schon lange kennen und gut verstehen. Zu zweit macht das auch mehr Spaß als alleine, weil man sich gegenseitig helfen kann.
+I: Mhm, verstehe. Und wie ist die Stimmung bei euch in der Gruppe?
+K: Ja also (--) es ist halt schon alles eher so lustig und locker bei uns. Wäre auch voll blöd, wenn es so nur ernst wäre. Wir lachen ganz viel zusammen, auch mit dem Trainer. Der macht dann manchmal auch so Späße. Und wenn ich mal ’nen Ball verhaue, so richtig weit weg, dann äh (.) lache ich da ja auch drüber, und die anderen lachen mit, aber nicht gemein.
+I: Das ist wirklich lustig. Und wie findest du denn eigentlich deinen Trainer so?
+K: Er ist gut.
+I: Fällt dir eine konkrete Situation ein, in der du das gemerkt hast?
+K: Mh (---) ja. Also letztens hatte ich ein richtig schlechtes Spiel und war ziemlich niedergeschlagen. Da hat er mich nach dem Spiel kurz beiseitegenommen und gefragt, ob alles okay ist. Das war schon nett von ihm.
+
+[Ausklang & Abschluss]
+
+I: Ah okay, verstehe. Gut (--) danke, dass du mir so viele Sachen über dein Training erzählen konntest. Ich kann mir das jetzt schon viel besser vorstellen. Ich wollte dich noch eine letzte Sache fragen, wenn das okay ist?
+K: Mhm.
+I: Stell dir mal vor, du dürftest für einen Tag mal das Training selber zusammenstellen. Eins, in dem du dich so richtig gut und stark fühlst. Wie würde das aussehen?
+K: Oh (.) mh. Also (--) auf jeden Fall würden wir ganz viel Aufschlag machen, weil ich da ja gut bin und das Spaß macht. Aber auch nicht nur! Auch so (.) Sachen, die ich noch nicht so kann, aber nicht zu schwer. Also so, dass man’s schafft, wenn man sich ein bisschen anstrengt. Und der Trainer würde zwischendurch immer mal kurz zu einem hinkommen und was sagen, so wie: „Das war schon gut“ oder so und dann zeigen, was man noch besser machen kann. Und ähm (.) wir würden ganz am Anfang schon ein Spiel machen, bei dem wir die Teams aber selber bestimmen können. Und, dass man auch mal selber entscheiden darf, was man üben will. Und wenn wir dann spielen, dass die anderen halt auch so mitjubeln, wenn was klappt, so wie beim Turnier. Das ist schon richtig nice, wenn man merkt, dass die sich mitfreuen. Das wär’ dann so (--) ja, das wär’ mein perfektes Training, wo ich richtig Bock darauf hätte!
+I: Mhm, das klingt richtig gut. Du hast gesagt, du würdest merken, dass du etwas schaffst, wenn du dich ein bisschen anstrengst. Wie fühlt sich das für dich an?
+K: So (.) stolz, irgendwie. Und auch so, ich kann das jetzt. Dann will man gleich noch mehr machen.
+I: Danke dir, das war richtig schön zu hören. Gibt’s sonst noch was, das du mir erzählen möchtest?
+K: Nee, eigentlich nicht. Doch (.) vielleicht noch, dass das Training eigentlich echt gut ist so, ich geh da immer gern hin.
+I: Das freut mich. Dann danke ich dir ganz herzlich fürs Mitmachen <Name>.
+`;
+
+// ============================================================
+// 2) AB HIER: Programmlogik, normalerweise nichts ändern
+// ============================================================
+var BLOCKS = [];
+var cur = null;
+var nr = 0;
+var sel = -1;
+var onlyKid = false;
+var showNr = true;
+var q = '';
+// bewusst neutrale Farben: Blau, Orange und Grün bleiben den Codes vorbehalten
+var TINTS = ['#e4e4e4', '#d8dcf0', '#e6d8f0', '#d8ecec', '#e4e4e4'];
+
+function newBlock(title){
+  cur = {title: title, items: []};
+  BLOCKS.push(cur);
+}
+function parse(){
+  var lines = RAW.split('\n');
+  for(var i = 0; i < lines.length; i++){
+    var l = lines[i].trim();
+    if(!l) continue;
+    var m = l.match(/^\[(Einstiegsphase|Themenblock|Ausklang)[^\]]*\]$/);
+    if(m){ continue; } // Themenblock-Überschriften werden ignoriert
+    if(!cur) newBlock('Beginn');
+    var n = l.match(/^(S1|S2|I|K)\s*:\s*(.*)$/); // GEÄNDERT: erkennt S1/S2 und I/K
+    if(n){
+      nr++;
+      cur.items.push({typ: 'turn', s: (n[1] === 'S2' || n[1] === 'K') ? 'K' : 'I', text: n[2], nr: nr}); // GEÄNDERT
+    } else if(l.charAt(0) === '[' && l.charAt(l.length - 1) === ']'){
+      cur.items.push({typ: 'note', text: l.slice(1, -1)});
+    } else if(cur.items.length){
+      var last = cur.items[cur.items.length - 1];
+      if(last.typ === 'turn'){ last.text += ' ' + l; }
+    }
+  }
+}
+function esc(t){
+  return String(t).split('&').join('&amp;').split('<').join('&lt;').split('>').join('&gt;');
+}
+function hl(text, query){
+  if(!query) return esc(text);
+  var low = text.toLowerCase();
+  var ql = query.toLowerCase();
+  var out = '';
+  var i = 0;
+  var j = low.indexOf(ql, i);
+  while(j > -1){
+    out += esc(text.slice(i, j)) + '<mark>' + esc(text.slice(j, j + query.length)) + '</mark>';
+    i = j + query.length;
+    j = low.indexOf(ql, i);
+  }
+  return out + esc(text.slice(i));
+}
+function shortTitle(t){
+  var m = t.match(/^Themenblock\s*(\d+)\s*:\s*(.*)$/);
+  if(m) return m[1] + ' · ' + m[2];
+  if(t.indexOf('Einstieg') === 0) return 'Einstieg';
+  return t;
+}
+function turnCount(b){
+  var c = 0;
+  for(var i = 0; i < b.items.length; i++){ if(b.items[i].typ === 'turn') c++; }
+  return c;
+}
+function addCss(){
+  if(document.getElementById('tv-css')) return;
+  var s = document.createElement('style');
+  s.id = 'tv-css';
+  s.textContent =
+    '.tv-card{background:#fafafa;color:#222;border:1px solid #ccc;border-radius:8px;padding:14px;margin:12px 0;line-height:1.55}' +
+    '.tv-meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}' +
+    '.tv-meta div{background:#fff;border:1px solid #ddd;border-radius:6px;padding:6px 10px;font-size:0.9em}' +
+    '.tv-meta span{display:block;font-size:0.75em;color:#777;text-transform:uppercase}' +
+    '.tv-frage{font-size:0.9em;margin-bottom:12px;padding:8px 10px;border-left:4px solid #888;background:#f0f0f0}' +
+    '.tv-bar{display:flex;flex-wrap:wrap;gap:4px}' +
+    '.tv-seg{cursor:pointer;border-radius:6px;padding:6px 8px;font-size:0.85em;border:2px solid transparent;min-width:0}' +
+    '.tv-seg b{display:block}' +
+    '.tv-seg span{font-size:0.8em;color:#555}' +
+    '.tv-seg.active{border-color:#333}' +
+    '.tv-all{margin:8px 0;color:#222;border:1px solid #888;border-radius:6px;padding:4px 10px;cursor:pointer;background:#e8e8e8}' +
+    '.tv-all.active{font-weight:bold;box-shadow:0 0 0 2px #333}' +
+    '.tv-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:8px 0 12px 0;font-size:0.9em}' +
+    '.tv-tools input[type=search]{padding:4px 8px;border:1px solid #aaa;border-radius:6px;color:#222;background:#fff}' +
+    '.tv-bh{font-weight:bold;margin:16px 0 4px 0;padding:4px 8px;background:#e4e4e4;border-radius:4px}' +
+    '.tv-row{display:flex;gap:8px;margin:6px 0}' +
+    '.tv-nr{flex:0 0 2.2em;text-align:right;color:#888;font-size:0.8em;padding-top:8px}' +
+    '.tv-wrap{flex:1;display:flex}' +
+    '.tv-row.kid .tv-wrap{justify-content:flex-end}' +
+    '.tv-bub{max-width:88%;padding:8px 12px;border-radius:12px}' +
+    '.tv-row.int .tv-bub{background:#e9e9ee}' +
+    '.tv-row.kid .tv-bub{background:#fff;border:1px solid #bbb}' +
+    '.tv-who{font-size:0.7em;font-weight:bold;color:#666;margin-bottom:2px}' +
+    '.tv-note{margin:8px 0;padding:6px 10px;font-size:0.85em;font-style:italic;color:#555;background:#f3f3f3;border-radius:6px;text-align:center}' +
+    '.tv-card mark{background:#ffe066;color:#222}';
+  document.head.appendChild(s);
+}
+function head(){
+  var h = '<div class="tv-meta">';
+  for(var i = 0; i < META.length; i++){
+    h += '<div><span>' + esc(META[i][0]) + '</span>' + esc(META[i][1]) + '</div>';
+  }
+  h += '</div>';
+  h += '<div class="tv-frage"><b>Forschungsfrage:</b> ' + esc(FRAGE) + '</div>';
+  h += '<div class="tv-tools">' +
+       '<label><input type="checkbox" data-opt="nr" checked> Zeilennummern</label>' +
+       '<input type="search" id="tv-q" placeholder="Im Transkript suchen ...">' +
+       '</div>';
+  h += '<div id="tv-list"></div>';
+  return h;
+}
+function nav(){
+  var el = document.getElementById('tv-nav');
+  if(!el) return;
+  var h = '<div class="tv-bar">';
+  for(var b = 0; b < BLOCKS.length; b++){
+    var n = turnCount(BLOCKS[b]);
+    h += '<div class="tv-seg' + (sel === b ? ' active' : '') + '" data-sel="' + b +
+         '" style="flex:' + Math.max(n, 4) + ' 1 90px;background:' + TINTS[b % TINTS.length] + '">' +
+         '<b>' + esc(shortTitle(BLOCKS[b].title)) + '</b><span>' + n + ' Beiträge</span></div>';
+  }
+  h += '</div>';
+  h += '<button type="button" class="tv-all' + (sel === -1 ? ' active' : '') + '" data-sel="-1">Gesamtes Interview anzeigen</button>';
+  el.innerHTML = h;
+}
+function list(){
+  var el = document.getElementById('tv-list');
+  if(!el) return;
+  var ql = q.toLowerCase();
+  var out = '';
+  for(var b = 0; b < BLOCKS.length; b++){
+    if(sel !== -1 && sel !== b) continue;
+    var rows = '';
+    var items = BLOCKS[b].items;
+    for(var k = 0; k < items.length; k++){
+      var it = items[k];
+      if(it.typ === 'note'){
+        if(!q){ rows += '<div class="tv-note">' + esc(it.text) + '</div>'; }
+        continue;
+      }
+      if(onlyKid && it.s === 'I') continue; // GEÄNDERT
+      if(q && it.text.toLowerCase().indexOf(ql) < 0) continue;
+      var kid = (it.s === 'K'); // GEÄNDERT
+      rows += '<div class="tv-row ' + (kid ? 'kid' : 'int') + '">' +
+              (showNr ? '<span class="tv-nr">' + it.nr + '</span>' : '') +
+              '<div class="tv-wrap"><div class="tv-bub"><div class="tv-who">' +
+              (kid ? 'K · Kind' : 'I · Interviewerin') + '</div>' + hl(it.text, q) + '</div></div></div>'; // GEÄNDERT
+    }
+    if(rows){ out += rows; }
+  }
+  el.innerHTML = out || '<p>Keine Treffer.</p>';
+}
+function onClick(e){
+  var el = e.target.closest('[data-sel]');
+  if(!el) return;
+  sel = parseInt(el.getAttribute('data-sel'), 10);
+  nav();
+  list();
+}
+function onChange(e){
+  var o = e.target.getAttribute('data-opt');
+  if(o === 'nr'){ showNr = e.target.checked; }
+  if(o === 'kid'){ onlyKid = e.target.checked; }
+  list();
+}
+function onInput(e){
+  if(e.target.id === 'tv-q'){
+    q = e.target.value.trim();
+    list();
+  }
+}
+function init(tries){
+  var root = document.getElementById('tv-widget');
+  if(!root){
+    if(tries > 0){ setTimeout(function(){ init(tries - 1); }, 250); }
+    return;
+  }
+  if(root.getAttribute('data-ready')) return;
+  root.setAttribute('data-ready', '1');
+  parse();
+  addCss();
+  root.innerHTML = '<div class="tv-card">' + head() + '</div>';
+  nav();
+  list();
+  root.addEventListener('click', onClick);
+  root.addEventListener('change', onChange);
+  root.addEventListener('input', onInput);
+}
+init(40);
+</script>
+
+----
 
 ## Transkription
 <style>
@@ -90,9 +473,9 @@ Im Rahmen dieses Kurses werden die Schritte 2 und 3 des qualitativen Forschungsp
 }
 </style>
 
-<!-- class="animate__animated animate__fadeIn" -->
-<div style="border-left: 6px solid #4e66bd; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-Nach der Durchführung von leitfadengestützten Interviews (oder anderen qualitativen Erhebungsmethoden) liegen umfangreiche Rohdaten vor (wie beispielsweise Audioaufnahmen, Feldprotokolle). Diese gilt es zunächst aufzubereiten, um diese für die Analyse vorzubereiten.
+
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Nach der Durchführung von leitfadengestützten Interviews (oder anderen qualitativen Erhebungsmethoden) liegen umfangreiche Rohdaten vor (wie beispielsweise Audioaufnahmen, Feldprotokolle). Diese gilt es zunächst aufzubereiten, um diese für die Analyse vorzubereiten.
 </div>
 
 **Warum ist die Transkription so entscheidend?**
@@ -324,7 +707,7 @@ Kategorien entstehen nicht einfach „aus dem Nichts“. In der qualitativen Inh
 #### Das Beispielinterview
 
 <div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-**Dieses Interview begleitet dich nun durch den gesamten Forschungszyklus nach Kuckartz (2016). Führe nun die initiierende Textarbeit hypothetisch aus und gehe mittels sequenziellen lesens durch das Transkript.**
+**Aufgabe:** Führe nun die initiierende Textarbeit hypothetisch aus und gehe mittels sequenziellen lesens durch das Transkript.**
 </div>
 
 <div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem;">
@@ -781,7 +1164,7 @@ Erfüllt das Codieren im Probelauf die Gütekriterien *nicht*, so kann dies beis
 4. Klicke auf **Auswerten**, um die Musterlösung zu sehen.
 </div>
 
-
+<div style="height: 15px;"></div>
 <details>
 <summary><b>👉 Unser Codierleitfaden</b></summary>
 
@@ -1023,7 +1406,7 @@ init(40);
 Hier siehst du das gesamte Interview mit den Codierungen entlang der drei **Hauptkategorien**.
 <p>**Aufgabe:** Mache dich mit der Codierung vertraut und finde anschließend für jede Hauptkategorie eine passendes Ankerzitat</p>
 </div>
-
+<div style="height: 15px;"></div>
 <div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem;">
 So kannst du das Material erkunden:
 
@@ -1459,6 +1842,8 @@ init(40);
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
 💡 Überleitender Satz ...
 </div>
+
+<div style="height: 15px;"></div>
 
 > [!TIP] 🔍  **Blick ins Material**
 > Aus den gebündelten Textstellen einer Hauptkategorie werden nun **induktiv** (materialnah) Unterkategorien herausgearbeitet.
