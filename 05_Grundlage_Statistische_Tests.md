@@ -13,7 +13,7 @@ link:   https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 
 -->
 
-## Statistische Tests
+## Daten auswerten
 
 
 
@@ -22,11 +22,11 @@ link:   https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 | Parameter                | Kursinformationen |
 | ------------------------ | ----------------- |
 | **Veranstaltung:**       | Wissenschaftliches Arbeiten |
-| **Semester:**            | |
+| **Semester:**            | semesterübergreifend |
 | **Hochschule:**          | `Europa-Universität Flensburg` |
-| **Inhalte:**             | `Statistische Tests mit JASP: Zusammenhänge zwischen Variablen` |
+| **Inhalte:**             | `Daten auswerten mit JASP` |
 | **Link auf GitHub:**     | https://github.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/blob/main/05_Grundlage_Statistische_Tests.md |
-| **Autoren:**             | Tim Heemsoth & Swantje Brandt |
+| **Autoren:**             | Swantje Brandt & Tim Heemsoth |
 
 > (c) Alle Rechte vorbehalten.
 
@@ -42,13 +42,18 @@ link:   https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 <div style="height: 15px;"></div>
 
 <section>
-1. Grundlagen: Deskriptive und inferenzielle Statistik
-2. Auswertung Schritt für Schritt
-    3. **Daten vorbereiten**: die Software JASP
-    4. **Daten beschreiben**: Kennwerte und Grafiken
-    5. **Skalen bilden**: Reliabilität und Skalenmittelwerte
-    6. **Hypothesen testen**: Grundidee und Auswahl statistischer Tests
-    7. **Voraussetzungen prüfen**: Normalverteilung und nichtparametrische Alternativen
+- **Grundlagen**
+        - Deskriptive und inferenzielle Statistik
+- **Daten vorbereiten**
+        - Nutzung einer Datenauswertungssoftware
+- **Daten beschreiben**
+        - Kennwerte und Grafiken
+- **Skalen bilden**
+        - Reliabilität und Skalenmittelwerte
+- **Hypothesen testen**
+        - Grundidee und Auswahl statistischer Tests
+- **Voraussetzungen prüfen**
+        - Normalverteilung und nichtparametrische Alternativen
 </section>
 
 ## Lesehinweise für den Kurs
@@ -62,17 +67,24 @@ link:   https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 In den gelben Boxen findest du wie im Grundlagenkurs das Anwendungsbeispiel zum Einfluss von Musik auf die <b>Ausdauerleistung</b>. An ihm wird jeder Auswertungsschritt gezeigt.
 </div>
 <div style="height: 15px;"></div>
-<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem;">
-👉 Ausklappbare Bereiche 👉<br>
-Hinter den ausklappbaren Bereichen findest du Vertiefungen, Rechenwege und Musterlösungen zum selbstständigen Erarbeiten.
-</div>
+
+<details>
+<summary><b>👉 Ausklappbare Bereiche (klicken) </b></summary>
+
+ Hinter den ausklappbaren Bereichen findest du Vertiefungen, Rechenwege und Musterlösungen zum selbstständigen Erarbeiten.
+</details>
+
+
 
 ## Ablaufdiagramm
  
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
 💡 Hier siehst du die Schritte der Auswertung. Sie gehören zum Schritt „Auswerten & Interpretieren“ aus dem Forschungskreislauf des Grundlagenkurses. Diese Schritte gehen wir nun Stück für Stück durch.
 </div>
+
+
 <section>
+</div>
 <div lang="de" style="margin:1.5em 0; font-family:system-ui,-apple-system,'Segoe UI',sans-serif; color:#253446;">
 <div style="display:flex; align-items:stretch;">
 <div style="flex:1 1 0; min-width:0; border:2px solid #24558a; border-radius:12px; padding:12px 9px 14px; background:#eff3f7; min-height:200px; hyphens:auto; overflow-wrap:break-word;">
@@ -80,7 +92,7 @@ Hinter den ausklappbaren Bereichen findest du Vertiefungen, Rechenwege und Muste
 <div style="font-size:15px; line-height:1.25; font-weight:700; color:#24558a; margin:10px 0; min-height:38px;">Daten vorbereiten</div>
 <ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
 <li>Datendatei anlegen</li>
-<li style="margin-top:5px;">In JASP öffnen</li>
+<li style="margin-top:5px;">In Datenauswertungssoftware öffnen</li>
 <li style="margin-top:5px;">Skalenniveau prüfen</li>
 </ul>
 </div>
@@ -140,7 +152,7 @@ Hinter den ausklappbaren Bereichen findest du Vertiefungen, Rechenwege und Muste
 <div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
 <div style="font-size: 2em; text-align: center;">🎯</div>
 <div style="text-align: center; font-size: 1.1em;"><b>Fragestellung</b></div>
-<div style="font-size: 0.9em;">Laufen Sportstudierende <b>mit Musik</b> weiter als <b>ohne Musik</b>?</div>
+<div style="font-size: 0.9em;">Inwieweit laufen Sportstudierende <b>mit Musik</b> weiter als <b>ohne Musik</b>?</div>
 </div>
 <div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
 <div style="font-size: 2em; text-align: center;">👥</div>
@@ -193,8 +205,9 @@ Aus 20 einzelnen Zahlen lässt sich kaum ablesen, ob Musik einen Unterschied mac
 ## Grundlagen
  
 <div style="border: 2px solid #090ceb; border-radius: 12px; padding: 0.8rem 1.3rem;">
-<span style="font-size: 1.2em;">In den Grundlagen unterscheiden wir die zwei zentralen Bereiche der Statistik: die <b>beschreibende</b> und die <b>schließende</b> Statistik.</span>
+<span style="font-size: 1.2em;">In den Grundlagen unterscheiden wir die zwei zentralen Bereiche der Statistik: die <b>deskriptive (beschreibende)</b> und die <b>inferenz (schließende)</b> Statistik.</span>
 </div>
+
 ### Deskriptive vs. inferenzielle Statistik
  
 <section>
@@ -203,12 +216,12 @@ Aus 20 einzelnen Zahlen lässt sich kaum ablesen, ob Musik einen Unterschied mac
 </div>
 <div style="height: 15px;"></div>
 > [!TIP] 📊 Deskriptive Statistik (beschreibend)
-> Fasst die Daten der <b>Stichprobe</b> zusammen, mit Kennwerten (z. B. Mittelwert) und Grafiken (z. B. Boxplot).<br>
+> Fasst die Daten der <b>Stichprobe</b> beschreibend zusammen, mit Kennwerten (z. B. Mittelwert) und Grafiken (z. B. Boxplot).<br>
 > z. B. „Die Gruppe mit Musik lief im Mittel 2584 m, die Gruppe ohne Musik 2450 m.“
  
 > [!NOTE] 🔬 Inferenzielle Statistik (schließend)
-> Überprüft, ob sich Ergebnisse der Stichprobe auf die <b>Population</b> übertragen lassen, mit statistischen Tests, <i>p</i>-Werten und Effektstärken.<br>
-> z. B. „Ist der Unterschied von 134 m groß genug, um nicht nur zufällig zu sein?“
+> Überprüft, ob sich Ergebnisse der Stichprobe auf die <b>Population</b> übertragen lassen, mit statistischen Tests, <i>p</i>-Werten und Effektstärken und überprüft so ob ein deskriptiv vorhandener Unterschied mehr als Zufall ist.<br>
+> z. B. „Der Unterschied von 134 m ist statistisch signifikant (p = .007) und damit vermutlich nicht nur zufällig entstanden.“
  
 <div style="height: 10px;"></div>
 <div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
@@ -226,6 +239,8 @@ Aus 20 einzelnen Zahlen lässt sich kaum ablesen, ob Musik einen Unterschied mac
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
 💡 Kennwerte und Tests werden heute fast immer mit einer Software berechnet. Bevor es inhaltlich losgeht, bringen wir deshalb die Daten in die Software JASP.
 </div>
+
+</div>
 <div lang="de" style="margin:1.5em 0; font-family:system-ui,-apple-system,'Segoe UI',sans-serif; color:#253446;">
 <div style="display:flex; align-items:stretch;">
 <div style="flex:1 1 0; min-width:0; border:2px solid #24558a; border-radius:12px; padding:12px 9px 14px; background:#eff3f7; min-height:200px; hyphens:auto; overflow-wrap:break-word;">
@@ -233,7 +248,7 @@ Aus 20 einzelnen Zahlen lässt sich kaum ablesen, ob Musik einen Unterschied mac
 <div style="font-size:15px; line-height:1.25; font-weight:700; color:#24558a; margin:10px 0; min-height:38px;">Daten vorbereiten</div>
 <ul style="margin:0; padding-left:15px; font-size:13px; line-height:1.4;">
 <li>Datendatei anlegen</li>
-<li style="margin-top:5px;">In JASP öffnen</li>
+<li style="margin-top:5px;">In Datenauswertungssoftware öffnen</li>
 <li style="margin-top:5px;">Skalenniveau prüfen</li>
 </ul>
 </div>
@@ -280,9 +295,9 @@ Aus 20 einzelnen Zahlen lässt sich kaum ablesen, ob Musik einen Unterschied mac
 </div>
 </div>
 <p style="text-align:center; color:#617080; font-size:13px;">Auswerten & Interpretieren · Schritt für Schritt</p>
----
+
  
-### Die Software JASP
+### Die Software "Just Another Statistic Program" (JASP)
  
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
 💡 Hier lernst du JASP kennen und erfährst, in welcher Form die Daten vorliegen müssen.
@@ -296,13 +311,13 @@ Aus 20 einzelnen Zahlen lässt sich kaum ablesen, ob Musik einen Unterschied mac
 </div>
 <div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
 <div style="font-size: 2em; text-align: center;">📋</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Datenformat</b></div>
+<div style="text-align: center; font-size: 1.1em;"><b>Aussehen der Daten</b></div>
 <div style="font-size: 0.9em;"><b>Jede Zeile ist eine Person, jede Spalte eine Variable.</b> Die erste Zeile enthält die Variablennamen.</div>
 </div>
 <div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
 <div style="font-size: 2em; text-align: center;">📄</div>
-<div style="text-align: center; font-size: 1.1em;"><b>CSV-Datei</b></div>
-<div style="font-size: 0.9em;">Ein einfaches Dateiformat für Tabellen: Die Werte einer Zeile sind durch Kommas getrennt.</div>
+<div style="text-align: center; font-size: 1.1em;"><b>Dateiformat</b></div>
+<div style="font-size: 0.9em;">Das CSV -Dateiformat ist ein einfaches Dateiformat für Tabellen: Die Werte einer Zeile sind durch Kommas getrennt. Es ist aber auch möglich die Daten direkt in JASP einzugeben</div>
 </div>
 </div>
 !?[Allgemeine Einführung in JASP](https://youtu.be/2lGMEnK6f2A)
@@ -351,13 +366,41 @@ Person,Gruppe,Strecke,M1,M2,M3,M4
 <div style="height: 15px;"></div>
 <span style="font-size: 1.1em;"><b>Skalenniveau in JASP prüfen</b></span>
  
-JASP rät das Skalenniveau jeder Spalte. Das Symbol im Spaltenkopf zeigt es an. Ein Klick auf das Symbol ändert es.
+JASP schätzt das Skalenniveau jeder Spalte. Das Symbol im Spaltenkopf zeigt es an. Ein Klick auf das Symbol ändert es.
  
 | Symbol | JASP-Bezeichnung | Skalenniveau |
 | :-: | :-- | :-- |
 | 📏 Lineal | Scale | metrisch (intervall- oder verhältnisskaliert) |
 | 📶 Balken | Ordinal | ordinal |
 | ⚪ drei Kreise | Nominal | nominal |
+
+
+<details>
+<summary><b>👉 Vertiefung</b></summary>
+
+>[!TIP] Nominalskala
+> Die Werte sind **Namen oder Kategorien**. Man kann sie nur unterscheiden und zählen.
+> - Beispiel: Die Variable *Bedingung* hat die Ausprägungen „ohne tägliche Sportstunde" und mit täglicher Sportstunde“.
+> - Ein Zahlencode (0 = ohne, 1 = mit) ändert nichts daran: Die Zahlen sind nur Etiketten.
+
+>[!TIP] Ordinalskala
+> Die Werte lassen sich **ordnen**, aber die Abstände zwischen ihnen sind nicht gleich groß.
+> - Beispiel: Platz 1, 2 und 3 bei einem Lauf. Der Abstand von Platz 1 zu 2 kann 5 m betragen, der von Platz 2 zu 3 aber 80 m.
+> - Auch Antworten auf Ratingskalen (0 = trifft  nicht zu, ... 3 = trifft  zu) sind streng genommen ordinal. In der Praxis werden sie aber oft wie intervallskalierte Daten behandelt.
+
+>[!TIP] Intervallskala
+> Die Abstände zwischen den Werten sind **gleich groß**, der Nullpunkt ist aber willkürlich festgelegt.
+> - Beispiel: Von 20 °C zu 10 °C leigt ein Unterschied von 10 Grad vor, genauso von 30 °C zu 20 °C.
+> - Aber: 20 °C ist **nicht** „doppelt so warm“ wie 10 °C, denn 0 °C bedeutet nicht „keine Temperatur“.
+
+>[!TIP] Verhältnisskala
+> Es gibt einen **echten Nullpunkt**, deshalb sind auch Verhältnisse sinnvoll.
+> - Beispiel: 3000 m ist doppelt so weit wie 1500 m. 0 m bedeutet „keine Strecke gelaufen“.
+
+
+</details>
+
+
  
 <div style="height: 10px;"></div>
 <div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
@@ -448,7 +491,10 @@ JASP rät das Skalenniveau jeder Spalte. Das Symbol im Spaltenkopf zeigt es an. 
 | **Spannweite** | Differenz zwischen größtem und kleinstem Wert | Intervallskala | *R* |
 | **Standardabweichung** | Durchschnittliche Abweichung der Werte vom Mittelwert, in der Einheit der Daten | Intervallskala | *SD* |
 | **Quartile** *(neu)* | Teilen die sortierten Daten in vier gleich große Teile (25., 50., 75. Perzentil) | Ordinalskala | *Q1, Q2, Q3* |
-| **Interquartilsabstand** *(neu)* | Abstand zwischen Q1 und Q3, also der Bereich der mittleren 50 % | Ordinalskala | *IQR* |
+
+<div style="height: 10px;"></div>
+
+JASP VIDEO ERGÄNZEN
  
 <div style="height: 10px;"></div>
 <div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
@@ -458,13 +504,14 @@ JASP rät das Skalenniveau jeder Spalte. Das Symbol im Spaltenkopf zeigt es an. 
 <div style="height: 15px;"></div>
 <details>
 <summary><b>👉 Vertiefung: Mittelwert oder Median?</b></summary>
+
 >[!TIP] Mittelwert
-> Nutzt alle Werte und ist deshalb empfindlich gegenüber Ausreißern.
-> - Beispiel: Läuft eine Person der Gruppe ohne Musik wegen einer Verletzung nur 400 m, sinkt der Mittelwert stark.
+> Nutzt alle Werte und ist deshalb empfindlich gegenüber Ausreißern.<br>
+> Beispiel: Läuft eine Person der Gruppe ohne Musik wegen einer Verletzung nur 400 m, sinkt der Mittelwert stark.
  
 >[!TIP] Median
-> Hängt nur von der Reihenfolge der Werte ab und ist deshalb robust gegenüber Ausreißern.
-> - Beispiel: Der Median ändert sich durch den 400-m-Lauf kaum.
+> Hängt nur von der Reihenfolge der Werte ab und ist deshalb robust gegenüber Ausreißern.<br>
+> Beispiel: Der Median ändert sich durch den 400-m-Lauf kaum.
  
 >[!TIP] Faustregel
 > Liegen Mittelwert und Median nah beieinander, ist die Verteilung annähernd symmetrisch. Liegen sie weit auseinander, ist sie schief oder es gibt Ausreißer.
@@ -493,7 +540,7 @@ JASP rät das Skalenniveau jeder Spalte. Das Symbol im Spaltenkopf zeigt es an. 
 <div style="font-size: 2em; text-align: center;">📦</div>
 <div style="text-align: center; font-size: 1.1em;"><b>Boxplot</b></div>
 <div style="text-align: center; font-style: italic; color: #4a5568; margin: 6px 0 8px 0;">„Wie unterscheiden sich Gruppen?“</div>
-<div style="font-size: 0.9em;">Die Box umfasst die mittleren 50 % (IQR), der Strich in der Box ist der Median. Die Linien („Whisker“) reichen bis zu den übrigen Werten, Ausreißer erscheinen als einzelne Punkte.</div>
+<div style="font-size: 0.9em;">Die Box umfasst die mittleren 50 %, der Strich in der Box ist der Median. Die Linien („Whisker“) reichen bis zu den übrigen Werten, Ausreißer erscheinen als einzelne Punkte.</div>
 </div>
 </div>
 <div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
@@ -548,11 +595,12 @@ data-ylabel="Strecke (m)"
 > In der oberen Leiste: Descriptives ➜ Descriptive Statistics.
  
 >[!TIP] 🔗 2. Variablen zuweisen
-> Strecke in das Feld „Variables“ ziehen, Gruppe in das Feld „Split“. So werden alle Kennwerte getrennt für jede Gruppe berechnet.
+> *Strecke* in das Feld „Variables“ ziehen, Gruppe in das Feld „Split“. So werden alle Kennwerte getrennt für jede Gruppe berechnet.
  
 >[!TIP] 📈 3. Kennwerte und Grafiken wählen
-> Unter „Statistics“ Lage- und Streuungsmaße sowie Quartile anhaken, unter „Plots“ Distribution plots (Histogramme) und Boxplots.
+> Unter „Statistics“ **Quartile** anhaken, unter „Customizable Plots“ **Boxplots**, **Scatterplots** oder **Frequency plots** aus, je nachdem was du haben möchtest.
  
+<div>
 <details>
 <summary><b>👉 Klicke hier, um die JASP-Ausgabe zu sehen.</b></summary>
 <div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
@@ -574,15 +622,17 @@ data-ylabel="Strecke (m)"
 </div>
 <div style="font-size: 0.8em; opacity: 0.7; margin-bottom: 10px;">Fiktive Daten, nachgebaut im Stil der JASP-Ausgabe.</div>
 </details>
+</div>
+
 <div style="height: 10px;"></div>
 <div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
 🏃🏾‍♀️ <b>Wirkung von Musik auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
-<p style="margin: 0.5rem 0 0 0;"><b>Mittelwert:</b> Mit Musik wurde im Mittel <b>134 m weiter</b> gelaufen (<i>M</i> = 2584 m vs. <i>M</i> = 2450 m).</p><p style="margin: 0.5rem 0 0 0;"><b>Median:</b> Mittelwert und Median liegen in beiden Gruppen nah beieinander ➜ kein Hinweis auf eine schiefe Verteilung.</p><p style="margin: 0.5rem 0 0 0;"><b>Streuung:</b> Die Standardabweichungen sind ähnlich (<i>SD</i> = 102,55 m vs. <i>SD</i> = 94,75 m).</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Mittelwert:</b> Mit Musik wurde im Mittel <b>134 m weiter</b> gelaufen (<i>M</i> = 2584 m vs. <i>M</i> = 2450 m).</p><p style="margin: 0.5rem 0 0 0;"><b>Median:</b> Mittelwert und Median liegen in beiden Gruppen nah beieinander ➜ kein Hinweis auf eine schiefe Verteilung.</p><p style="margin: 0.5rem 0 0 0;"><b>Streuung:</b> Die Standardabweichungen sind ähnlich (<i>SD</i> = 102.55 m vs. <i>SD</i> = 94.75 m).</p>
 </div>
 <div style="height: 15px;"></div>
 <div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
 ✍️ <b>Musterbericht (APA):</b><br>
-<i>Die Teilnehmenden, die mit Musik liefen, legten im Cooper-Test im Mittel eine größere Strecke zurück (M = 2584 m, SD = 102,55) als die Teilnehmenden ohne Musik (M = 2450 m, SD = 94,75).</i>
+Die Teilnehmenden, die mit Musik liefen, legten im Cooper-Test im Mittel eine größere Strecke zurück (*M* = 2584 m, *SD* = 102.55) als die Teilnehmenden ohne Musik (*M* = 2450 m, *SD* = 94.75).
 </div>
 <div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
 📌 <b>Merke:</b> Ob der Unterschied von 134 m nur zufällig zustande gekommen ist, kann die deskriptive Statistik <b>nicht</b> beantworten. Dafür brauchen wir einen <b>statistischen Test</b> (Kapitel <i>Hypothesen testen</i>).
@@ -600,8 +650,8 @@ Beantworte die Fragen. Bei einigen Fragen hilft dir ein Hinweis, und nach dem Be
 <div style="height: 15px;"></div>
 **Frage 1:** Welche Aussage gehört zur <b>deskriptiven</b> Statistik?
  
-- [( )] Musik verbessert die Ausdauerleistung von Sportstudierenden signifikant (p < ,05).
-- [(X)] Die Standardabweichung der Gruppe ohne Musik beträgt 94,75 m.
+- [( )] Musik verbessert die Ausdauerleistung von Sportstudierenden signifikant (p < .05).
+- [(X)] Die Standardabweichung der Gruppe ohne Musik beträgt 94.75 m.
 - [( )] Der Unterschied zwischen den Gruppen lässt sich auf alle Sportstudierenden übertragen.
 [[?]] Beschreibt die Aussage nur die Stichprobe?
  
@@ -610,17 +660,8 @@ Beantworte die Fragen. Bei einigen Fragen hilft dir ein Hinweis, und nach dem Be
 Die Standardabweichung beschreibt nur die Streuung <b>in der vorliegenden Stichprobe</b>. Aussagen über Signifikanz oder die Übertragbarkeit gehören zur inferenziellen Statistik.
  
 </details>
-**Frage 2:** Was beschreibt der Interquartilsabstand (IQR)?
- 
-- [( )] Den Abstand zwischen größtem und kleinstem Wert
-- [(X)] Den Bereich, in dem die mittleren 50 % der Werte liegen
-- [( )] Die durchschnittliche Abweichung vom Mittelwert
-<details>
-<summary><b>👉 Erklärung</b></summary>
-Der IQR ist der Abstand zwischen dem 25. und dem 75. Perzentil. Der Abstand zwischen größtem und kleinstem Wert ist die Spannweite, die durchschnittliche Abweichung vom Mittelwert die Standardabweichung.
- 
-</details>
-**Frage 3:** In welches Feld ziehst du in JASP die Variable <b>Gruppe</b>, um die Kennwerte getrennt nach Gruppen zu erhalten?
+
+**Frage 2:** In welches Feld ziehst du in JASP die Variable <b>Gruppe</b>, um die Kennwerte getrennt nach Gruppen zu erhalten?
  
 - [( )] Variables
 - [(X)] Split
@@ -691,13 +732,37 @@ Der IQR ist der Abstand zwischen dem 25. und dem 75. Perzentil. Der Abstand zwis
 </div>
 </div>
 <p style="text-align:center; color:#617080; font-size:13px;">Auswerten & Interpretieren · Schritt für Schritt</p>
+
+### Umpolen vom Items
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Im Grundlagenkurs hast du Likert-Skalen und das Gütekriterium Reliabilität kennengelernt. Hier geht es darum, wie man die Reliabilität eines Fragebogens <b>berechnet</b>. Bevor wir uns darum kümmern müssen negativ gepolte Items umgepolt werden. 
+</div>
+
+<div style="height: 15px;"></div>
+
+Nach dem Cooper-Test beantworten alle 20 Personen vier Items von 1 (<i>trifft gar nicht zu</i>) bis 5 (<i>trifft voll zu</i>). Die Antworten stehen in den Spalten M1 bis M4 der Datei <code>ausdauer_musik.csv</code>.
+<div style="height: 15px;"></div>
+
+| Item | Aussage |
+| :-: | :-- |
+| M1 | Ich hatte Lust, weiterzulaufen. |
+| M2 | Das Laufen hat mir Spaß gemacht. |
+| M3 | **Ich wollte möglichst schnell aufhören. *umpolen*** |
+| M4 | Ich habe mich beim Laufen angestrengt, weil ich es wollte. |
+ 
+<div style="height: 15px;"></div>
+> [!WARNING] 🔄 Items umpolen
+> Negativ formulierte Items sollen verhindern, dass Personen einfach überall zustimmen. Ein hoher Wert bedeutet bei ihnen das Gegenteil. Sie müssen <b>vor</b> der Reliabilitätsanalyse umgepolt werden.<br>
+> Regel: <b>neuer Wert = kleinster + größter Skalenwert − Antwort</b>. Bei einer Skala von 1 bis 5 also: neuer Wert = 6 − Antwort (1 ➜ 5, 2 ➜ 4, 3 ➜ 3, 4 ➜ 2, 5 ➜ 1).
+ 
 ---
  
-### Reliabilität
+### Reliabilität von Fragebögen
  
 <section>
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 Im Grundlagenkurs hast du Likert-Skalen und das Gütekriterium Reliabilität kennengelernt. Hier geht es darum, wie man die Reliabilität eines Fragebogens <b>berechnet</b>. Dafür klären wir zuerst, was eine Skala ist und was interne Konsistenz bedeutet.
+💡  Nun klären wir was Reliabilität bei einem Fragebogen bedeutet.
 </div>
 <div style="height: 15px;"></div>
 <div style="border-left: 6px solid #11b11fff; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
@@ -730,20 +795,19 @@ Der IQR ist der Abstand zwischen dem 25. und dem 75. Perzentil. Der Abstand zwis
  
 <section>
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 Die interne Konsistenz wird meist mit einem einzigen Kennwert angegeben: Cronbachs Alpha. Hier erfährst du, wie man ihn liest.
+💡 Bei Fragebögen wird die Reliabilität meist über die interne Konsistenz geschätzt, und zwar mit Cronbachs Alpha. Hier erfährst du, wie man diesen Kennwert liest.
 </div>
 <div style="height: 15px;"></div>
 <div style="border-left: 6px solid #11b11fff; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
 <span style="font-size: 1.0em;"><b>Cronbachs Alpha (α)</b> ist der gebräuchlichste Kennwert für die interne Konsistenz. Er wird aus den Zusammenhängen zwischen allen Items berechnet und liegt zwischen 0 und 1: Je höher der Wert, desto einheitlicher messen die Items dasselbe Merkmal.</span>
 </div>
 
-
 | Cronbachs α | Einschätzung |
 | :-: | :-- |
-| unter ,70 | nicht ausreichend |
-| ab ,70 | akzeptabel |
-| ab ,80 | gut |
-| ab ,90 | sehr gut |
+| ≤ .70 | nicht ausreichend |
+| ≥ .70 | akzeptabel |
+| ≥ .80 | gut |
+| ≥ .90 | sehr gut |
  
 <div style="height: 10px;"></div>
 > [!TIP] 🔍 „If item dropped“
@@ -753,23 +817,21 @@ Der IQR ist der Abstand zwischen dem 25. und dem 75. Perzentil. Der Abstand zwis
 <div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
 📌 <b>Merke:</b> Cronbachs Alpha wird höher, je mehr Items eine Skala hat. Bei sehr kurzen Skalen (2–3 Items) sind niedrigere Werte deshalb häufiger.
 </div>
+
 <div style="height: 15px;"></div>
 <div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
 📚 Cronbach (1951); Moosbrugger & Kelava (2020)
 </div>
 </section>
----
- 
-### Invertierte Items und Skalenmittelwert
- 
+
+### Mittelwerte bildem
+
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 Bevor Alpha berechnet wird, müssen negativ gepolte Items umgepolt werden. Ist die Reliabilität ausreichend, werden die Items zu einem Wert zusammengefasst. Beides kennst du im Prinzip schon aus dem Grundlagenkurs.
+💡 Wenn der Cronbachs Alpha Wert gut ist, kann der Skalenmittelwert berechnet werden.
 </div>
-<div style="height: 15px;"></div>
-> [!WARNING] 🔄 Invertierte Items umpolen
-> Negativ formulierte Items sollen verhindern, dass Personen einfach überall zustimmen. Ein hoher Wert bedeutet bei ihnen das Gegenteil. Sie müssen <b>vor</b> der Reliabilitätsanalyse umgepolt werden.<br>
-> Regel: <b>neuer Wert = kleinster + größter Skalenwert − Antwort</b>. Bei einer Skala von 1 bis 5 also: neuer Wert = 6 − Antwort (1 ➜ 5, 2 ➜ 4, 3 ➜ 3, 4 ➜ 2, 5 ➜ 1).
  
+<div style="height: 10px;"></div>
+
 > [!TIP] ➗ Skalenmittelwert bilden
 > Für jede Person wird der Mittelwert über alle Items berechnet. Dieser Skalenmittelwert kann wie die Strecke beschrieben und in Tests verwendet werden.
  
@@ -787,19 +849,21 @@ Nach dem Cooper-Test beantworten alle 20 Personen vier Items von 1 (<i>trifft ga
 | M4 | Ich habe mich beim Laufen angestrengt, weil ich es wollte. |
  
 </div>
----
  
 ### Reliabilität in JASP
  
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 Jetzt führst du die drei Schritte mit den Fragebogendaten in JASP durch: umpolen, Reliabilität berechnen, Skalenmittelwert bilden. In JASP werden Werte nicht wie in SPSS einzeln umcodiert, sondern über eine Formel in einer neuen Spalte berechnet.
+💡 Jetzt führst du die drei Schritte mit den Fragebogendaten in JASP durch: umpolen, Reliabilität berechnen, Skalenmittelwert bilden. 
 </div>
 <div style="height: 15px;"></div>
+
 >[!TIP] 🔄 1. Item M3 umpolen
-> Im Datenfenster auf das <b>+</b> rechts neben der letzten Spalte klicken ➜ Namen `M3_neu` eingeben ➜ „R“ wählen ➜ Formel `6 - M3` eingeben ➜ „Compute column“.
+> Im Datenfenster auf das <b>+</b> rechts neben der letzten Spalte klicken ➜ Namen `M3_neu` eingeben ➜ „👆🏼“ wählen ➜ per drag-and-drop `6 - M3` eingeben ➜ „Compute column“. <br> *Solltest du hier Probleme haben stelle sicher, dass `M3` als `Scale` markiert ist.*
+
  
 >[!TIP] 🧪 2. Reliabilität berechnen
-> Reliability ➜ Unidimensional Reliability ➜ M1, M2, M3_neu und M4 in „Variables“ ziehen ➜ Cronbach’s α und unter „Individual Item Statistics“ „If item dropped“ anhaken.
+> Reliability ➜ Unidimensional Reliability ➜ M1, M2, M3_neu und M4 in „Variables“ ziehen <br> Wähle unter Analysis „Cronbach’s α" und unter Individual Item Statistics „ Cronbach’s α (If item dropped)“. <br> *Solltest du Reliability nicht finden, klicke auf das blaue Kreuz in der rechten Ecke und wähle dort `Reliability` an.*
+
  
 >[!TIP] ➗ 3. Skalenmittelwert bilden
 > Wie in Schritt 1 eine neue Spalte `Motivation` anlegen, Formel: `(M1 + M2 + M3_neu + M4) / 4`.
@@ -814,12 +878,12 @@ Nach dem Cooper-Test beantworten alle 20 Personen vier Items von 1 (<i>trifft ga
 <div style="height: 10px;"></div>
 <div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
 🏃🏾‍♀️ <b>Fragebogen zur Laufmotivation</b> 🏃🏾‍♀️<br>
-<p style="margin: 0.5rem 0 0 0;"><b>Cronbachs α = ,84</b> ➜ gute interne Konsistenz.</p><p style="margin: 0.5rem 0 0 0;"><b>Ohne Umpolen von M3:</b> α = ,48. Ein vergessenes Umpolen verfälscht das Ergebnis stark.</p><p style="margin: 0.5rem 0 0 0;"><b>If item dropped:</b> M1 ,69 · M2 ,78 · M3_neu ,86 · M4 ,80. Ohne M3_neu stiege α nur leicht an. Da ,84 bereits gut ist und das Item inhaltlich passt, bleibt es in der Skala.</p><p style="margin: 0.5rem 0 0 0;"><b>Skalenmittelwerte:</b> mit Musik <i>M</i> = 3,65 (<i>SD</i> = 0,67), ohne Musik <i>M</i> = 3,03 (<i>SD</i> = 0,87).</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Cronbachs α = .84</b> ➜ gute interne Konsistenz.</p><p style="margin: 0.5rem 0 0 0;"><b>Ohne Umpolen von M3:</b> α = .48. Ein vergessenes Umpolen verfälscht das Ergebnis stark.</p><p style="margin: 0.5rem 0 0 0;"><b>If item dropped:</b> <br> M1 = .69 <br> M2 = .78 <br> M3_neu = .86 <br> M4 = .80 <br> Ohne M3_neu stiege α nur leicht an. Da .84 bereits gut ist und das Item inhaltlich passt, bleibt es in der Skala.</p><p style="margin: 0.5rem 0 0 0;"><b>Skalenmittelwerte:</b> mit Musik <i>M</i> = 3.65 (<i>SD</i> = 0.67), ohne Musik <i>M</i> = 3.03 (<i>SD</i> = 0.87).</p>
 </div>
 <div style="height: 15px;"></div>
 <div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
 ✍️ <b>Musterbericht (APA):</b><br>
-<i>Die interne Konsistenz der Skala Laufmotivation (4 Items, Item 3 umgepolt) war gut (Cronbachs α = ,84). Teilnehmende mit Musik berichteten im Mittel eine höhere Laufmotivation (M = 3,65, SD = 0,67) als Teilnehmende ohne Musik (M = 3,03, SD = 0,87).</i>
+**Methode** Die interne Konsistenz der Skala Laufmotivation (4 Items, Item 3 umgepolt) war gut (Cronbachs α = .84). <br> **Ergebnisse** Teilnehmende mit Musik berichteten im Mittel eine höhere Laufmotivation (*M* = 3.65, *SD* = 0.67) als Teilnehmende ohne Musik (*M* = 3.03, *SD* = 0.87).</i>
 </div>
 <div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
 📚 JASP Team (2024)
@@ -831,16 +895,16 @@ Nach dem Cooper-Test beantworten alle 20 Personen vier Items von 1 (<i>trifft ga
 Beantworte die Fragen. Bei einigen Fragen hilft dir ein Hinweis, und nach dem Beantworten bekommst du eine kurze Erklärung.
  
 <div style="height: 15px;"></div>
-**Frage 1:** Die Reliabilitätsanalyse der Motivationsskala ergibt nach dem Umpolen von M3 α = ,84. Wie ist dieser Wert einzuschätzen?
+**Frage 1:** Die Reliabilitätsanalyse der Motivationsskala ergibt nach dem Umpolen von M3 α = .84. Wie ist dieser Wert einzuschätzen?
  
 - [( )] nicht akzeptabel
 - [( )] gerade noch akzeptabel
 - [(X)] gut
-[[?]] Faustregel: ,70 / ,80 / ,90
+[[?]] Faustregel: .70 / .80 / .90
  
 <details>
 <summary><b>👉 Erklärung</b></summary>
-Werte ab ,80 gelten als gut. Die Items erfassen weitgehend dasselbe Merkmal, ein Skalenmittelwert kann gebildet werden.
+Werte ab .80 gelten als gut. Die Items erfassen weitgehend dasselbe Merkmal, ein Skalenmittelwert kann gebildet werden.
  
 </details>
 **Frage 2:** Was passiert, wenn das invertierte Item <b>nicht</b> umgepolt wird?
@@ -850,20 +914,19 @@ Werte ab ,80 gelten als gut. Die Items erfassen weitgehend dasselbe Merkmal, ein
 - [( )] Nichts, JASP polt invertierte Items automatisch um.
 <details>
 <summary><b>👉 Erklärung</b></summary>
-Ein nicht umgepoltes Item hängt negativ mit den übrigen Items zusammen und senkt die interne Konsistenz (im Beispiel von ,84 auf ,48). JASP erkennt invertierte Items nicht automatisch.
+Ein nicht umgepoltes Item hängt negativ mit den übrigen Items zusammen und senkt die interne Konsistenz (im Beispiel von .84 auf .48). JASP erkennt invertierte Items nicht automatisch.
  
 </details>
-**Frage 3:** In einer Skala mit α = ,72 zeigt „If item dropped“ für Item 5 den Wert ,85. Was bedeutet das?
+**Frage 3:** In einer Skala mit α = .72 zeigt „If item dropped“ für Item 5 den Wert ,85. Was bedeutet das?
  
 - [( )] Item 5 ist das wichtigste Item der Skala.
 - [(X)] Item 5 passt schlecht zu den übrigen Items.
 - [( )] Die Skala ist ohne Item 5 weniger reliabel.
 <details>
 <summary><b>👉 Erklärung</b></summary>
-Ohne Item 5 stiege α deutlich von ,72 auf ,85. Das Item misst offenbar etwas anderes als die übrigen Items und sollte inhaltlich geprüft werden.
+Ohne Item 5 stiege α deutlich von .72 auf .85. Das Item misst offenbar etwas anderes als die übrigen Items und sollte inhaltlich geprüft werden.
  
 </details>
----
  
 ## Hypothesen testen
  
@@ -924,7 +987,7 @@ Ohne Item 5 stiege α deutlich von ,72 auf ,85. Das Item misst offenbar etwas an
 </div>
 </div>
 <p style="text-align:center; color:#617080; font-size:13px;">Auswerten & Interpretieren · Schritt für Schritt</p>
----
+
  
 ### Wozu statistische Tests?
  
@@ -962,7 +1025,71 @@ Ohne Item 5 stiege α deutlich von ,72 auf ,85. Das Item misst offenbar etwas an
 📚 Eid, Gollwitzer & Schmitt (2017)
 </div>
 </section>
+
 ---
+
+### Alpha- und Beta-Fehler
+
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Ein Test entscheidet auf Grundlage einer Stichprobe, ob die H0 verworfen wird. Diese Entscheidung kann falsch sein. Hier lernst du die zwei möglichen Fehler kennen.
+</div>
+
+<div style="height: 15px;"></div>
+
+<div style="border-left: 6px solid #11b11fff; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0; line-height: 2;">
+<span style="font-size: 1.0em;">Bei der Entscheidung für oder gegen eine Hypothese können zwei Arten von Fehlern auftreten:<br>
+<b>α-Fehler:</b> Die H0 wird verworfen, obwohl sie in Wirklichkeit gilt. Man findet einen Effekt, den es nicht gibt.<br>
+<b>β-Fehler:</b> Die H0 wird beibehalten, obwohl in Wirklichkeit die H1 gilt. Man übersieht einen Effekt, den es gibt.</span>
+</div>
+
+<!-- data-type="none" -->
+| Entscheidung des Tests | In Wirklichkeit gilt H0 | In Wirklichkeit gilt H1 |
+| :-- | :-: | :-: |
+| **H0 beibehalten** | ✅ richtige Entscheidung | ❌ **β-Fehler** |
+| **H0 verwerfen** | ❌ **α-Fehler** | ✅ richtige Entscheidung |
+
+{{1}}
+*****
+
+<div style="height: 15px;"></div>
+
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Wirkung von Musik auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>H0:</b> Mit und ohne Musik laufen Sportstudierende im Mittel gleich weit.</p><p style="margin: 0.5rem 0 0 0;"><b>α-Fehler:</b> Wir schließen, dass Musik die Ausdauerleistung verbessert, obwohl sie in Wirklichkeit keine Wirkung hat. Trainer:innen setzen dann auf Musik, ohne dass es etwas bringt.</p><p style="margin: 0.5rem 0 0 0;"><b>β-Fehler:</b> Musik verbessert die Ausdauerleistung tatsächlich, aber unser Test findet keinen signifikanten Unterschied, zum Beispiel weil die Stichprobe zu klein war.</p>
+</div>
+
+*****
+
+{{2}}
+*****
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 15px; margin: 20px 0;">
+
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">🎚️</div>
+<div style="text-align: center; font-size: 1.1em;"><b>α-Fehler begrenzen</b></div>
+<div style="font-size: 0.9em;">Vor der Auswertung wird das <b>Signifikanzniveau</b> festgelegt, meist α = .05. Damit nimmt man ein Risiko von höchstens 5 % in Kauf, einen Effekt zu finden, den es nicht gibt.</div>
+</div>
+
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">💪</div>
+<div style="text-align: center; font-size: 1.1em;"><b>β-Fehler verringern</b></div>
+<div style="font-size: 0.9em;">Die Wahrscheinlichkeit, einen echten Effekt zu finden, heißt <b>Teststärke</b> (Power = 1 − β). Angestrebt werden meist mindestens .80. Die Teststärke steigt vor allem mit der <b>Stichprobengröße</b>.</div>
+</div>
+
+</div>
+
+<div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
+📌 <b>Merke:</b> Beide Fehler hängen zusammen. Wird α strenger gewählt (z. B. .01), sinkt das Risiko für einen α-Fehler, aber bei gleicher Stichprobe steigt das Risiko für einen β-Fehler.
+</div>
+
+*****
+
+<div style="height: 15px;"></div>
+
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Cohen (1988); Eid, Gollwitzer & Schmitt (2017)
+</div>
  
 ### p-Wert und Effektstärke
  
@@ -978,8 +1105,8 @@ Ohne Item 5 stiege α deutlich von ,72 auf ,85. Das Item misst offenbar etwas an
 <div style="text-align: center; font-style: italic; color: #4a5568; margin: 6px 0 8px 0;">„Ist der Effekt wahrscheinlich nicht zufällig?“</div>
 <div style="font-size: 0.9em;">Wahrscheinlichkeit für ein Ergebnis wie das gefundene (oder ein extremeres), <b>wenn die H0 stimmt</b>. Vorher wird ein Signifikanzniveau festgelegt, meist α = ,05.</div>
 <ul style="font-size: 0.85em; margin: 8px 0 0 0; padding-left: 18px;">
-<li><i>p</i> ≤ ,05 ➜ signifikant, H0 verwerfen</li>
-<li><i>p</i> ≥ ,05 ➜ nicht signifikant, H0 beibehalten</li>
+<li><i>p</i> ≤ .05 ➜ signifikant, H0 verwerfen</li>
+<li><i>p</i> ≥ .05 ➜ nicht signifikant, H0 beibehalten</li>
 </ul>
 </div>
 <div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
@@ -988,9 +1115,9 @@ Ohne Item 5 stiege α deutlich von ,72 auf ,85. Das Item misst offenbar etwas an
 <div style="text-align: center; font-style: italic; color: #4a5568; margin: 6px 0 8px 0;">„Wie groß ist der Effekt?“</div>
 <div style="font-size: 0.9em;">Beschreibt die Größe eines Effekts unabhängig von der Stichprobengröße, z. B. Cohens <i>d</i> für Mittelwertsunterschiede.</div>
 <ul style="font-size: 0.85em; margin: 8px 0 0 0; padding-left: 18px;">
-<li>ab 0,2 klein</li>
-<li>ab 0,5 mittel</li>
-<li>ab 0,8 groß</li>
+<li> ≥ .2 klein</li>
+<li> ≥ .5 mittel</li>
+<li> ≥ .8 groß</li>
 </ul>
 </div>
 </div>
@@ -1001,12 +1128,13 @@ Ohne Item 5 stiege α deutlich von ,72 auf ,85. Das Item misst offenbar etwas an
 <details>
 <summary><b>👉 Vertiefung: Was der p-Wert nicht bedeutet</b></summary>
 
+
 | Aussage | Richtig? |
 | --- | --- |
-| <i>p</i> = ,03 heißt: Ein solches Ergebnis wäre bei gültiger H0 unwahrscheinlich. | ✓ |
-| <i>p</i> = ,03 heißt: Die H0 ist mit 3 % Wahrscheinlichkeit wahr. | ✗ |
-| <i>p</i> = ,03 heißt: Der Effekt ist groß. | ✗ |
-| <i>p</i> = ,40 heißt: Es gibt sicher keinen Effekt. | ✗ |
+| <i>p</i> = .03 heißt: Ein solches Ergebnis wäre bei gültiger H0 unwahrscheinlich. | ✓ |
+| <i>p</i> = .03 heißt: Die H0 ist mit 3 % Wahrscheinlichkeit wahr. | ✗ |
+| <i>p</i> = .03 heißt: Der Effekt ist groß. | ✗ |
+| <i>p</i> = .40 heißt: Es gibt sicher keinen Effekt. | ✗ |
 
  
 Ein nicht signifikantes Ergebnis bedeutet nur, dass die Daten nicht ausreichen, um die H0 zu verwerfen. Wie vor Gericht: Ein Freispruch aus Mangel an Beweisen ist kein Beweis der Unschuld.
@@ -1023,24 +1151,37 @@ Ein nicht signifikantes Ergebnis bedeutet nur, dass die Daten nicht ausreichen, 
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
 💡 Es gibt viele verschiedene Tests. Welcher passt, ergibt sich aus der Antwort auf drei Fragen. Zunächst lernst du die klassischen (parametrischen) Tests kennen. Was zu tun ist, wenn deren Voraussetzungen nicht erfüllt sind, folgt im nächsten Kapitel.
 </div>
+
 <div style="height: 15px;"></div>
+
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin: 20px 0;">
+
 <div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
 <div style="font-size: 2em; text-align: center;">🎯</div>
 <div style="text-align: center; font-size: 1.1em;"><b>1. Unterschied oder Zusammenhang?</b></div>
-<div style="font-size: 0.9em;"><b>Unterschied:</b> Unterscheiden sich Gruppen oder Messzeitpunkte?<br><b>Zusammenhang:</b> Hängen zwei Variablen zusammen?</div>
+<div style="font-size: 0.9em;"><b>Unterschied:</b> Unterscheiden sich Gruppen oder Messzeitpunkte?<br><b>Zusammenhang:</b> Hängen Variablen zusammen?</div>
 </div>
+
+<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
+<div style="font-size: 2em; text-align: center;">🔢</div>
+<div style="text-align: center; font-size: 1.1em;"><b>2. Wie viele?</b></div>
+<div style="font-size: 0.9em;"><b>Bei Unterschieden:</b> zwei oder mehr als zwei Gruppen bzw. Messungen?<br><b>Bei Zusammenhängen:</b> zwei Variablen oder Vorhersage aus mehreren Variablen?</div>
+</div>
+
 <div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
 <div style="font-size: 2em; text-align: center;">👥</div>
-<div style="text-align: center; font-size: 1.1em;"><b>2. Wie wurden die Daten erhoben?</b></div>
-<div style="font-size: 0.9em;"><b>Unabhängig:</b> verschiedene Personen in den Gruppen<br><b>Abhängig:</b> dieselben Personen mehrfach gemessen<br><b>Anzahl:</b> zwei oder mehr als zwei?</div>
+<div style="text-align: center; font-size: 1.1em;"><b>3. Unabhängig oder abhängig?</b></div>
+<div style="font-size: 0.9em;"><b>Unabhängig:</b> verschiedene Personen in den Gruppen<br><b>Abhängig:</b> dieselben Personen mehrfach gemessen</div>
 </div>
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">📏</div>
-<div style="text-align: center; font-size: 1.1em;"><b>3. Welches Skalenniveau hat die AV?</b></div>
-<div style="font-size: 0.9em;"><b>Metrisch:</b> z. B. Strecke in Metern<br><b>Ordinal:</b> z. B. Platzierungen<br><b>Nominal:</b> z. B. bestanden ja / nein</div>
+
 </div>
+
+<div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
+📌 <b>Merke:</b> Der Entscheidungsbaum gilt für eine <b>metrische AV</b> (z. B. Strecke in Metern). Ist die AV ordinal (z. B. Platzierungen) oder nominal (z. B. bestanden ja / nein), gibt es andere Tests. Sie folgen im Kapitel <i>Voraussetzungen prüfen</i>.
 </div>
+
+<div style="height: 15px;"></div>
+
 <span style="font-size: 1.1em;"><b>Entscheidungsbaum für klassische Tests (metrische AV)</b></span>
  
 ``` ascii
@@ -1071,13 +1212,12 @@ Ein nicht signifikantes Ergebnis bedeutet nur, dass die Daten nicht ausreichen, 
 <div style="height: 10px;"></div>
 <div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
 🏃🏾‍♀️ <b>Wirkung von Musik auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
-<p style="margin: 0.5rem 0 0 0;"><b>1.</b> Unterschied: Laufen Personen mit Musik weiter?</p><p style="margin: 0.5rem 0 0 0;"><b>2.</b> Zwei unabhängige Gruppen (verschiedene Personen).</p><p style="margin: 0.5rem 0 0 0;"><b>3.</b> Strecke in Metern ➜ metrisch.</p><p style="margin: 0.5rem 0 0 0;">➜ <b>t-Test für unabhängige Stichproben</b></p>
+<p style="margin: 0.5rem 0 0 0;"><b>1.</b> Unterschied: Laufen Personen mit Musik weiter?</p><p style="margin: 0.5rem 0 0 0;"><b>2.</b> Zwei Messungen (einmal **mit** und einmal **ohne** Musik)</p><p style="margin: 0.5rem 0 0 0;"><b>3.</b> Unabhängig (verschiedene Personen).</p><p style="margin: 0.5rem 0 0 0;">➜ <b>t-Test für unabhängige Stichproben</b></p>
 </div>
 <div style="height: 15px;"></div>
 <div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
 📚 Döring & Bortz (2016); Eid, Gollwitzer & Schmitt (2017)
 </div>
----
  
 #### Anwendung Testauswahl
  
@@ -1086,9 +1226,9 @@ Ein nicht signifikantes Ergebnis bedeutet nur, dass die Daten nicht ausreichen, 
  
 | 🏃🏾‍♀️ Frage | Antwort |
 | :--- | :--- |
-| 1. Unterschied oder Zusammenhang? | <textarea rows="1" style="width:100%;"></textarea> |
-| 2. Wie wurden die Daten erhoben? | <textarea rows="1" style="width:100%;"></textarea> |
-| 3. Skalenniveau der AV? | <textarea rows="1" style="width:100%;"></textarea> |
+| 1. Soll ein Unterschied oder ein Zusammenhang herausgefunden werden? | <textarea rows="1" style="width:100%;"></textarea> |
+| 2. Wie viele Messungen gab es? | <textarea rows="1" style="width:100%;"></textarea> |
+| 3. Waren diese Messungen abhängig (gleiche Personen) oder unabhängig (unterschiedliche Personen)? | <textarea rows="1" style="width:100%;"></textarea> |
 | Passender Test | <textarea rows="1" style="width:100%;"></textarea> |
  
 <details>
@@ -1109,7 +1249,7 @@ Ein nicht signifikantes Ergebnis bedeutet nur, dass die Daten nicht ausreichen, 
 Beantworte die Fragen. Bei einigen Fragen hilft dir ein Hinweis, und nach dem Beantworten bekommst du eine kurze Erklärung.
  
 <div style="height: 15px;"></div>
-**Frage 1:** Ein Test ergibt <i>p</i> = ,03 (Signifikanzniveau ,05). Was bedeutet das?
+**Frage 1:** Ein Test ergibt <i>p</i> = .03 (Signifikanzniveau .05). Was bedeutet das?
  
 - [( )] Die H0 ist mit 3 % Wahrscheinlichkeit wahr.
 - [(X)] Ein solches Ergebnis wäre unwahrscheinlich, wenn die H0 stimmt. Die H0 wird verworfen.
@@ -1223,7 +1363,7 @@ Zusammenhang zwischen zwei metrischen, normalverteilten Variablen ➜ Pearson-Ko
 <div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
 <div style="font-size: 2em; text-align: center;">🧪</div>
 <div style="text-align: center; font-size: 1.1em;"><b>Statistisch: Shapiro-Wilk-Test</b></div>
-<div style="font-size: 0.9em;"><b>H0:</b> Die Daten sind normalverteilt.<br><i>p</i> ≤ ,05 ➜ signifikante Abweichung ➜ nichtparametrischen Test erwägen<br><i>p</i> ≥ ,05 ➜ keine signifikante Abweichung ➜ parametrischer Test möglich</div>
+<div style="font-size: 0.9em;"><b>H0:</b> Die Daten sind normalverteilt.<br><i>p</i> ≤ ,05 ➜ signifikante Abweichung ➜ H0 wird verworfen. ➜ nichtparametrischen Test erwägen<br><i>p</i> ≥ ,05 ➜ keine signifikante Abweichung ➜ H0 wird angenommen. ➜ parametrischer Test möglich</div>
 </div>
 </div>
 <div style="padding: 8px 10px; background: #1f2933; color: #ffffff; border-radius: 8px; font-size: 0.8em;">🖥️ <b>JASP:</b> Descriptives ➜ Descriptive Statistics ➜ Statistics: Shapiro-Wilk test, Plots: Q-Q plots<br>Alternativ im t-Test bzw. in der ANOVA unter „Assumption Checks“ ➜ Normality</div>
@@ -1261,7 +1401,12 @@ Ohne Musik <i>W</i> = 0,99, <i>p</i> = ,998; mit Musik <i>W</i> = 0,97, <i>p</i>
 > [!WARNING] ⚖️ Vor- und Nachteile
 > <b>+</b> robust gegenüber Ausreißern und schiefen Verteilungen<br>
 > <b>−</b> geringere Teststärke: Sind die Voraussetzungen für einen parametrischen Test erfüllt, findet dieser einen tatsächlichen Effekt eher.
- 
+
+
+<div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
+📌 <b>Merke:</b> In der Wissenschaft werden bei **ordinalen Daten** häufog trotzdem klassiche (parametrische) Tests durchgeführt, sollten sie nochmal verteilt sein.
+</div>
+ <div style="height: 15px;"></div>
 <div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
 📚 Eid, Gollwitzer & Schmitt (2017)
 </div>
@@ -1309,7 +1454,7 @@ Zwei unabhängige Gruppen, metrische AV, in beiden Gruppen normalverteilt ➜ <b
 Beantworte die Fragen. Bei einigen Fragen hilft dir ein Hinweis, und nach dem Beantworten bekommst du eine kurze Erklärung.
  
 <div style="height: 15px;"></div>
-**Frage 1:** Der Shapiro-Wilk-Test ergibt in einer Gruppe <i>p</i> = ,012. Was bedeutet das?
+**Frage 1:** Der Shapiro-Wilk-Test ergibt in einer Gruppe <i>p</i> = .012. Was bedeutet das?
  
 - [( )] Die Daten sind normalverteilt.
 - [(X)] Die Daten weichen signifikant von der Normalverteilung ab.
@@ -1318,7 +1463,7 @@ Beantworte die Fragen. Bei einigen Fragen hilft dir ein Hinweis, und nach dem Be
  
 <details>
 <summary><b>👉 Erklärung</b></summary>
-Die H0 des Shapiro-Wilk-Tests lautet „Die Daten sind normalverteilt“. Bei <i>p</i> &lt; ,05 wird sie verworfen. Prüfe zusätzlich den Q-Q-Plot und erwäge einen nichtparametrischen Test.
+Die H0 des Shapiro-Wilk-Tests lautet „Die Daten sind normalverteilt“. Bei <i>p</i> ≤ .05 wird sie verworfen. Prüfe zusätzlich den Q-Q-Plot und erwäge einen nichtparametrischen Test.
  
 </details>
 **Frage 2:** Drei Gruppen laufen <b>ohne Musik, mit langsamer und mit schneller Musik</b>. Die Daten sind <b>nicht</b> normalverteilt. Welcher Test passt?
