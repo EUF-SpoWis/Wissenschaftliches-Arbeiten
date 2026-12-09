@@ -1166,7 +1166,6 @@ init(40);
 
 - **Reinboth, Duda & Ntoumanis (2004):** Bei jugendlichen Teamsportlern sagten die wahrgenommene Autonomieunterstützung, der Mastery-Fokus und die soziale Unterstützung durch den Trainer jeweils die Befriedigung von Autonomie, Kompetenz und Eingebundenheit voraus. Die Kompetenzbefriedigung war der wichtigste Prädiktor für das Wohlbefinden.<br><small>Reinboth, M., Duda, J. L., & Ntoumanis, N. (2004). Dimensions of coaching behavior, need satisfaction, and the psychological and physical welfare of young athletes. Motivation and Emotion, 28(3), 297–313.</small></li>
 - **Gagné, Ryan & Bargmann (2003):** Autonomieunterstützung und Bedürfnisbefriedigung bei Turnerinnen.<br><small>Gagné, M., Ryan, R. M., & Bargmann, K. (2003). Autonomy support and need satisfaction in the motivation and well-being of gymnasts. Journal of Applied Sport Psychology, 15, 372–390.</small></li>
-</ul>
 </details>
 
 <details><summary>🔎 Weitere Ansätze zu Sport und Motivation</summary>
@@ -1175,10 +1174,12 @@ init(40);
 - **Leistungszieltheorie** (Nicholls, 1984): unterscheidet Leistungsorientierung von Aufgabenorientierung. Beispiel für unsere Situation: Ist das Trainingsklima eher aufgaben- oder leistungsorientiert?
 - **Attributionstheorie** (Heider, 1958; Kelley, 1973; Weiner et al., 1971): Umgang mit Erfolg und Misserfolg, Fokus auf Einstellungen der Person.
 <p>➔ Je nach Forschungsfrage und Kontext kann man auf ganz verschiedene Theorien zurückgreifen.</p>
+</details>
+
 
 #### Der Codierleitfaden
 
-<div style="border-left: 6px solid #f2f6fb; background: rgba(17, 46, 177, 0.62); border-radius: 8px; padding: 0.7rem 1.2rem;">
+<div style="border-left: 6px solid #2329d5a0; background: rgb(244, 249, 255); border-radius: 8px; padding: 0.7rem 1.2rem;">
 💡 Aus der Theorie und dem Interviewleitfaden konnten **drei deduktive Hauptkategorien** herausgestellt werden.<p>Bevor wir damit codieren können, brauchen wir allerdings noch:</p>
 </div>
 
@@ -1194,6 +1195,7 @@ init(40);
 <table style="width:100%;border-collapse:collapse;margin:12px 0;"> <tr> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:18%;">Kategorie</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Definition</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Codierregel</th> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#a6cee3;color:#222;"><b>K1 Autonomie</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, das eigene Handeln selbst zu bestimmen und frei zu wählen, statt sich von außen gesteuert zu fühlen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wer im Training über Inhalte und Abläufe entscheidet: ob es auswählen oder mitbestimmen darf und ob etwas frei gewählt oder vorgegeben wird.</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#fdbf6f;color:#222;"><b>K2 Kompetenzerleben</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich als fähig und wirksam zu erleben, Anforderungen zu bewältigen und Fortschritte zu machen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wie gut es etwas kann oder schafft und was dabei hilft oder hindert: ob Anforderungen zu leicht, zu schwer oder passend sind, wie Rückmeldungen ausfallen (positiv wie negativ) und ob Erfolge und Fortschritte spürbar werden.</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#b2df8a;color:#222;"><b>K3 Soziale Eingebundenheit</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich anderen zugehörig, angenommen und verbunden zu fühlen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wie es zu anderen im Training steht (Team, Trainer): ob es dazugehört, wie die Stimmung ist, ob es Unterstützung und Anerkennung bekommt oder ausgegrenzt wird.</td> </tr> </table> 
 
 <div style="border:2px solid #4e66bd;border-radius:12px;padding:0.6rem 1.3rem;margin:0.8rem 0;">**Allgemeine Regel:** Codiert werden positive wie negative Aussagen, also die Erfüllung und die Einschränkung des Bedürfnisses. </div>
+<div style="height: 15px;"></div>
 
 <details><summary>⚙️ MAXQDA: Code-System-Memo</summary> <div style="background: #ebf4ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**Auch in MAXQDA kann man die Codierregeln abspeichern. Vor allem für die Zusammenarbeit im Team kann das sehr hilfreich sein. Mit Alt + Umschalten + M annst du die Codesystem-Memo öffnen und dort deinen Codierleitfaden hinterlegen!**
 </div>
