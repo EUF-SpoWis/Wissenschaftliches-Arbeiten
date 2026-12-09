@@ -57,7 +57,7 @@ link: https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 </div>
 <div style="height: 15px;"></div>
 <details>
-<summary><b>⚙️ Ausklappbare Bereiche: **MAXQDA** (Klicken)</b></summary>
+<summary><b> Ausklappbare Bereiche: **MAXQDA** ⚙️ (Klicken)</b></summary>
 
 Hinter den ausklappbaren Bereichen findest du Illustrationen, wie die qualitative Inhaltsanalyse mit der Software MAXQDA unterstützt werden kann.
 </details>
@@ -133,7 +133,7 @@ Im Grundkurs 01_Grundlagen_qualitatives_Forschen hast du kennengelernt, was qual
 **Im Grundkurs wurden im Rahmen eines hypothetischen qualitativen Forschungsprojekts, leitfadengestütze Interviews mit Kindern aus einem Volleyballverein geführt um die folgende Forschungsfrage zu beantworten:**
 <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;">
 <span style="background:#4e66bd;color:#fff;border-radius:10px;padding:4px 12px;">Welche Bedingungen und Handlungen erleben Kinder im Training als motivationsfördernd?</span>
-<b>Dabei ist das folgende Interview entstanden, welches wir in diesem Kurs nun mit der qualitativen Inhaltsanalyse analysieren wollen. Das Interview begleitet uns den ganzen Kurs lang. Nimm dir kurz Zeit und mache dich einmal grob mit den Daten vertraut.</b>
+<p>Dabei ist das folgende Interview entstanden, welches wir in diesem Kurs nun mit der qualitativen Inhaltsanalyse analysieren wollen. Das Interview begleitet uns den ganzen Kurs lang. Nimm dir kurz Zeit und mache dich einmal grob mit den Daten vertraut.</p>
 </div>
 </div>
 
@@ -1081,6 +1081,7 @@ init(40);
 </script>
 
 <details><summary>⚙️ **Beispielmemo**</summary> 
+
 <div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**Beim Lesen des Folgenden Textausschnitts**</div>
 <div style="border:1px dashed #4e66bd;border-radius:8px;padding:8px 14px;margin:8px 0;"><p style="margin:2px 0;"><small>Z. 17</small> <i>I: Und wie findest du das, dass der Trainer meistens bestimmt, was gemacht wird?</i></p> <p style="margin:2px 0;"><small>Z. 18</small> K: Eigentlich okay. Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen, schon doof.</p></div>
 <div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">➔ **sind dir erste Interpretationsideen in den Kopf gekommen. Um diese nicht zu vergessen, hast du folgende Memo erstellt:**</div>
@@ -1126,9 +1127,8 @@ init(40);
 <div style="border-left:5px solid #4e66bd;padding:6px 16px;margin:12px 0;">
 <p style="margin:0 0 4px 0;">**Kerngedanke der SBT**</p>
 <p style="margin:0;"><i>„Selbstbestimmung ermöglicht intrinsische Motivation, Wohlbefinden und persönliche Entwicklung“</i> <span style="opacity:0.7;font-size:0.85em;">(Schüler, 2020, S. 167)</span></p>
-</div>
-
 ➜ Die gesamte Theorie besteht aus fünf Teiltheorien. Wir nutzen die, die sich auf die **Grundbedürfnisse** bezieht:
+</div>
 
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin:12px 0;">
 <div style="flex:1 1 200px;background:#a6cee3;color:#222;border-radius:12px;padding:12px 16px;">
@@ -1159,34 +1159,36 @@ init(40);
 </div>
 
 <div style="border-left:6px solid #4e66bd;background:rgba(78,102,189,0.10);border-radius:0 12px 12px 0;padding:0.8rem 1.3rem;margin:1rem 0;">
-➜ **Diese drei Grundbedürfnisse dienen uns nun als Hauptkategorien.**
+➜ Wir konnten in der Theorie also feststellen, dass die Erfüllung bzw. Nicht-Erfüllung einen Einfluss auf die Motivation im Sport haben kann. **Diese drei Grundbedürfnisse dienen uns daher nun als Hauptkategorien, anlang derer wir unsere Codierung aufbauen.**
 </div>
 
-#### Der Codierleitfaden
-
-<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 Aus der Theorie und dem Interviewleitfaden konnten **drei deduktive Hauptkategorien** herausgestellt werden.<p>Bevor wir damit codieren können, brauchen wir allerdings noch:
-</div>
-
-<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 0.8rem 0;">
-- Klare **Kategoriendefinitionen**, welche die inhaltlichen Zuordnungen einer Kategorie zu den Textstellen regeln.
-- Klare **Codierregeln**, durch die eine genaue Abgrenzung zu anderen Kategorien gezogen wird.
-<p> Denn ➔ *„Der Anspruch von Transparenz und Nachvollziehbarkeit sowie das Prinzip, dass alle Daten von allen an der Durchführung der Analyse Beteiligten in derselben Art und Weise bearbeitet werden, verlangt danach, Regeln des Codierens festzulegen."*<div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Kuckartz & Rädiker, 2026, S. 55)</div> </p>
-</div>
-
-<div style="border-left:6px solid rgba(17,46,177,0.62);background:rgba(78,102,189,0.08);border-radius:0 12px 12px 0;padding:1rem 1.4rem;margin:1rem 0;">
-<p style="margin:0 0 8px 0;">Dafür gibt es den **Codierleitfaden**. Aber: Was gehört alles in die Hauptkategorien?</p>
-<p style="margin:0;">Auch das wird aus dem theoretischen Hintergrund abgeleitet. Für jedes Bedürfnis fragen wir: <b>Wann ist es erfüllt, wann ist es eingeschränkt?</b> Aussagen zu beidem werden codiert, denn beides zeigt, was für die Motivation förderlich ist und was nicht. Diese Facetten sind in die Codierregeln eingeflossen.</p>
-</div>
-
-<details><summary>📚 Beispielstudien aus dem Sport</summary>
+<details><summary>📚 Unterstützende Beispielstudien</summary>
 
 - **Reinboth, Duda & Ntoumanis (2004):** Bei jugendlichen Teamsportlern sagten die wahrgenommene Autonomieunterstützung, der Mastery-Fokus und die soziale Unterstützung durch den Trainer jeweils die Befriedigung von Autonomie, Kompetenz und Eingebundenheit voraus. Die Kompetenzbefriedigung war der wichtigste Prädiktor für das Wohlbefinden.<br><small>Reinboth, M., Duda, J. L., & Ntoumanis, N. (2004). Dimensions of coaching behavior, need satisfaction, and the psychological and physical welfare of young athletes. Motivation and Emotion, 28(3), 297–313.</small></li>
 - **Gagné, Ryan & Bargmann (2003):** Autonomieunterstützung und Bedürfnisbefriedigung bei Turnerinnen.<br><small>Gagné, M., Ryan, R. M., & Bargmann, K. (2003). Autonomy support and need satisfaction in the motivation and well-being of gymnasts. Journal of Applied Sport Psychology, 15, 372–390.</small></li>
 </ul>
 </details>
 
-<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">**Ergebnis: Der Codierleitfaden der Hauptkategorien**
+<details><summary>🔎 Weitere Ansätze zu Sport und Motivation</summary>
+
+- **Flow-Erleben** (Csikszentmihalyi, 1990)
+- **Leistungszieltheorie** (Nicholls, 1984): unterscheidet Leistungsorientierung von Aufgabenorientierung. Beispiel für unsere Situation: Ist das Trainingsklima eher aufgaben- oder leistungsorientiert?
+- **Attributionstheorie** (Heider, 1958; Kelley, 1973; Weiner et al., 1971): Umgang mit Erfolg und Misserfolg, Fokus auf Einstellungen der Person.
+<p>➔ Je nach Forschungsfrage und Kontext kann man auf ganz verschiedene Theorien zurückgreifen.</p>
+
+#### Der Codierleitfaden
+
+<div style="border-left: 6px solid #f2f6fb; background: rgba(17, 46, 177, 0.62); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Aus der Theorie und dem Interviewleitfaden konnten **drei deduktive Hauptkategorien** herausgestellt werden.<p>Bevor wir damit codieren können, brauchen wir allerdings noch:</p>
+</div>
+
+<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 0.8rem 0;">
+- Klare **Kategoriendefinitionen**, welche die inhaltlichen Zuordnungen einer Kategorie zu den Textstellen regeln.
+- Klare **Codierregeln**, durch die eine genaue Abgrenzung zu anderen Kategorien gezogen wird.
+<p> **➔ Dafür gibt es den Codierleitfaden!**</p>
+</div>
+
+<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">**Der Codierleitfaden der Hauptkategorien für unserer Forschung**
 </div>
 
 <table style="width:100%;border-collapse:collapse;margin:12px 0;"> <tr> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:18%;">Kategorie</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Definition</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Codierregel</th> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#a6cee3;color:#222;"><b>K1 Autonomie</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, das eigene Handeln selbst zu bestimmen und frei zu wählen, statt sich von außen gesteuert zu fühlen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wer im Training über Inhalte und Abläufe entscheidet: ob es auswählen oder mitbestimmen darf und ob etwas frei gewählt oder vorgegeben wird.</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#fdbf6f;color:#222;"><b>K2 Kompetenzerleben</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich als fähig und wirksam zu erleben, Anforderungen zu bewältigen und Fortschritte zu machen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wie gut es etwas kann oder schafft und was dabei hilft oder hindert: ob Anforderungen zu leicht, zu schwer oder passend sind, wie Rückmeldungen ausfallen (positiv wie negativ) und ob Erfolge und Fortschritte spürbar werden.</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#b2df8a;color:#222;"><b>K3 Soziale Eingebundenheit</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich anderen zugehörig, angenommen und verbunden zu fühlen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wie es zu anderen im Training steht (Team, Trainer): ob es dazugehört, wie die Stimmung ist, ob es Unterstützung und Anerkennung bekommt oder ausgegrenzt wird.</td> </tr> </table> 
@@ -1206,15 +1208,6 @@ init(40);
 
 <div style="border:2px solid #4e66bd;border-radius:12px;padding:12px 18px;margin:16px 0;"> <p><b>Umfang der Codierung: Die Kodiereinheit</b></p> In der Regel gilt: <i>„Lieber zu viel als zu wenig Text codieren"</i> <span style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Kuckartz & Rädiker, 2026, S. 55)</span> <p>Das heißt: Zusammenhängende Aussagen, sogenannte <b>Sinneinheiten</b>, sollten gemeinsam codiert werden, sodass sie auch später, außerhalb ihres Kontexts, noch verständlich sind.</p> <div style="border:1px dashed #4e66bd;border-radius:8px;padding:8px 14px;margin:8px 0;"> <p><b>Beispiel</b></p> <p style="margin:2px 0;"><small>Z. 61</small> <i>I: Achso, verstehe. Was findest du denn besser? Wenn er das so danach sagt oder schon während ihr die Übung macht?</i></p> <p style="margin:2px 0;"><small>Z. 62</small> K: Dabei.</p> <p style="margin:2px 0;"><small>Z. 63</small> <i>I: Wieso?</i></p> <p style="margin:2px 0;"><small>Z. 64</small> K: Mh (--), weil ich das dann direkt besser machen kann, glaube ich.</p> </div> <p>➔ Die Aussagen „Dabei" (Z. 62) und „[…] weil ich das dann direkt besser machen kann, glaube ich" (Z. 64) sind alleinstehend wenig aufschlussreich. Erst mit den Fragen der Interviewerin wird ihnen Kontext verliehen, weshalb hier die <b>Frage unbedingt mitcodiert</b> werden muss.</p> </div>
 
-<details><summary>🔎 Weitere Ansätze zu Sport und Motivation</summary>
-<ul>
-<li><b>Flow-Erleben</b></li>
-<li><b>Leistungszieltheorie</b> (Nicholls, 1984): unterscheidet Leistungsorientierung von Aufgabenorientierung. Beispiel für unsere Situation: Ist das Trainingsklima eher aufgaben- oder leistungsorientiert?</li>
-<li><b>Attributionstheorie</b> (Heider, 1958; Kelley, 1973; Weiner et al., 1971): Umgang mit Erfolg und Misserfolg, Fokus auf Einstellungen der Person.</li>
-<li><b>Abele & Brehm (1990):</b> zehn Kategorien von Beweggründen und Anreizen für sportliche Aktivität.</li>
-</ul>
-<p>Je nach Forschungsfrage und Kontext kann man auf ganz verschiedene Theorien zurückgreifen.</p>
-</details>
 
 #### Pilotierung
 
@@ -1277,9 +1270,9 @@ Erfüllt das Codieren im Probelauf die Gütekriterien *nicht*, so kann dies beis
 
 | Kategorie | Definition | Codierregel |
 | ----------| --------------------------------------------|------------ |
-| **K1 Autonomie** | Das Bedürfnis, das eigene Handeln selbst zu bestimmen und frei zu wählen, statt sich von außen gesteuert zu fühlen. | Kodiere alle Aussagen, in denen das Kind beschreibt, wer im Training über Inhalte und Abläufe entscheidet: ob es auswählen oder mitbestimmen darf oder nicht. |
-| **K2 Kompetenzerleben** | Das Bedürfnis, sich als fähig und wirksam zu erleben, Anforderungen zu bewältigen und Fortschritte zu machen. | Kodiere alle Aussagen, in denen das Kind beschreibt, wie gut es etwas kann oder schafft, und was dabei hilft oder hindert (Anforderungen, Rückmeldungen, Erfolge, Fortschritte). |
-| **K3 Soziale Eingebundenheit** | Das Bedürfnis, sich anderen zugehörig, angenommen und verbunden zu fühlen. | Kodiere alle Aussagen, in denen das Kind beschreibt, wie es zu anderen im Training steht (Team, Trainer): Zugehörigkeit, Stimmung, Unterstützung, Anerkennung. |
+| **K1 Autonomie** | Das Bedürfnis, das eigene Handeln selbst zu bestimmen und frei zu wählen, statt sich von außen gesteuert zu fühlen. | Codiere alle Aussagen, in denen das Kind beschreibt, wer im Training über Inhalte und Abläufe entscheidet: ob es auswählen oder mitbestimmen darf und ob etwas frei gewählt oder vorgegeben wird. |
+| **K2 Kompetenzerleben** | Das Bedürfnis, sich als fähig und wirksam zu erleben, Anforderungen zu bewältigen und Fortschritte zu machen. | Codiere alle Aussagen, in denen das Kind beschreibt, wie gut es etwas kann oder schafft und was dabei hilft oder hindert: ob Anforderungen zu leicht, zu schwer oder passend sind, wie Rückmeldungen ausfallen (positiv wie negativ) und ob Erfolge und Fortschritte spürbar werden. |
+| **K3 Soziale Eingebundenheit** | Das Bedürfnis, sich anderen zugehörig, angenommen und verbunden zu fühlen. | Codiere alle Aussagen, in denen das Kind beschreibt, wie es zu anderen im Training steht (Team, Trainer): ob es dazugehört, wie die Stimmung ist, ob es Unterstützung und Anerkennung bekommt oder ausgegrenzt wird. |
 </details>
 
 <div id="qd-widget"></div>
