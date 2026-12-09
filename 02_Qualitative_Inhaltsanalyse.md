@@ -35,16 +35,32 @@ link: https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 💡 ...
 </div>
 
+<section>
+- **Qualitativer Forschungsprozess**
+        - ....
+- **Transkription**
+        - ....
+- **Qualitative Inhaltsanalyse**
+        - ....
+- **Forschungszyklus**
+        - ....
+- **Weitere Auswertungsschritte**
+        - .....
+- **Check-up**
+        - ....
+</section>
+
 ## Lesehinweise für den Kurs
  
 <div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
 💡 In diesen Boxen stehen Hinweise, um den Ablauf des Kurses besser zu verstehen. Sie tauchen auf, wenn du den Kurs in den Lehrbuchmodus stellst. Klicke dafür oben rechts auf das Sprechblasensymbol.
 </div>
 <div style="height: 15px;"></div>
-<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem;">
-⚙️ Ausklappbare Bereiche: **MAXQDA** ⚙️<br>
+<details>
+<summary><b>⚙️ Ausklappbare Bereiche: **MAXQDA** (Klicken)</b></summary>
+
 Hinter den ausklappbaren Bereichen findest du Illustrationen, wie die qualitative Inhaltsanalyse mit der Software MAXQDA unterstützt werden kann.
-</div>
+</details>
 
 ## Qualitativer Forschunsgprozess
 
@@ -1076,9 +1092,132 @@ init(40);
 
 ---
 
-### Schritt 2: Entwickeln von thematischen Hauptkategorien
+### Schritt 2: Entwickeln deduktiver Hauptkategorien
 
-- **Herkunft der Hauptkategorien:** Der Großteil der Hauptkategorien wird in der Regel **deduktiv** (theoriegeleitet) direkt aus dem theoretischen Hintegrund abgeleitet.
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Nach der ersten initiierten Textarbeit erfolgt der zweite Schritt: die Entwicklung thematischer Hauptkategorien.
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:stretch;margin:12px 0;">
+<div style="flex:1 1 260px;border:2px solid #4e66bd;border-radius:12px;padding:12px 18px;">
+<p style="margin:0 0 6px 0;"><b>📌 Was sind Hauptkategorien?</b></p>
+<p style="margin:0;">Die thematischen Oberbegriffe, mit denen wir das Material ordnen. Sie bilden das Grundgerüst, an dem entlang codiert wird.</p>
+</div>
+<div style="flex:1 1 260px;border:2px solid #4e66bd;border-radius:12px;padding:12px 18px;">
+<p style="margin:0 0 6px 0;"><b>🧭 Woher kommen sie?</b></p>
+<p style="margin:0;">Der Großteil wird in der Regel <b>deduktiv</b> (theoriegeleitet) direkt aus dem theoretischen Hintergrund abgeleitet.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;">
+<span style="background:#4e66bd;color:#fff;border-radius:10px;padding:2px 12px;">Theorie</span>
+<span style="color:#4e66bd;font-size:1.3em;">➜</span>
+<span style="background:#4e66bd;color:#fff;border-radius:10px;padding:2px 12px;">Hauptkategorien</span>
+</div>
+</div>
+</div>
+<div style="height: 15px;"></div>
+
+<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f78b4; border-radius: 12px; padding: 0.4rem 1rem;">**Unser theoretischer Hintergrund: die Selbstbestimmungstheorie von Deci & Ryan (1993)** </span>
+<div style="height: 15px;"></div>
+
+<div style="border-left:6px solid #e0a030;background:rgba(224,160,48,0.12);border-radius:0 12px 12px 0;padding:0.8rem 1.3rem;margin:1rem 0;">
+<p style="margin:0 0 6px 0;"><b>⚠️ Hypothetische Forschung</b></p>
+<p style="margin:0;">Unsere Beispielforschung dient der Veranschaulichung. Deshalb beziehen wir uns theoretisch nur auf die Grundbedürfnisse. Das ist nur ein Bruchteil der Selbstbestimmungstheorie, und diese ist wiederum nur eine von vielen Theorien zu Motivation im Sport. In einer realen Forschung wäre der theoretische Rahmen deutlich ausführlicher und würde verschiedene Theorien und Studien einbeziehen.</p>
+</div>
+
+<div style="border-left:5px solid #4e66bd;padding:6px 16px;margin:12px 0;">
+<p style="margin:0 0 4px 0;">**Kerngedanke der SBT**</p>
+<p style="margin:0;"><i>„Selbstbestimmung ermöglicht intrinsische Motivation, Wohlbefinden und persönliche Entwicklung“</i> <span style="opacity:0.7;font-size:0.85em;">(Schüler, 2020, S. 167)</span></p>
+</div>
+
+➜ Die gesamte Theorie besteht aus fünf Teiltheorien. Wir nutzen die, die sich auf die **Grundbedürfnisse** bezieht:
+
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin:12px 0;">
+<div style="flex:1 1 200px;background:#a6cee3;color:#222;border-radius:12px;padding:12px 16px;">
+<p style="margin:0 0 6px 0;"><b>Autonomie</b></p>
+<p style="margin:0;font-size:0.9em;">„[...] meint das Bedürfnis, sich selbst als Verursacher des eigenen Handelns und nicht als von äußeren Zwängen gedrängt erleben zu wollen.““</p>
+</div>
+<div style="flex:1 1 200px;background:#fdbf6f;color:#222;border-radius:12px;padding:12px 16px;">
+<p style="margin:0 0 6px 0;"><b>Kompetenzerleben</b></p>
+<p style="margin:0;font-size:0.9em;">„[...] ist das Bedürfnis nach Effizient. Menschen wollen sich als kompetent bei der Verfolgung ihrer Ziele erleben.“</p>
+</div>
+<div style="flex:1 1 200px;background:#b2df8a;color:#222;border-radius:12px;padding:12px 16px;">
+<p style="margin:0 0 6px 0;"><b>Soziale Eingebundenheit</b></p>
+<p style="margin:0;font-size:0.9em;">„[...] meint ein Gefühl der Zugehörigkeit zu wichtigen anderen Personen oder Gruppen (z.B. Freunde, Familie, Team im Sport).“</p>
+</div>
+</div>
+<p style="text-align:right;margin:0;opacity:0.7;font-size:0.85em;">(Schüler, 2020, S. 172)</p>
+
+<div style="border-left:5px solid #4e66bd;padding:6px 16px;margin:12px 0;">
+<p style="margin:0;"><i>„Die soziale Umgebung fördert somit das Auftreten intrinsischer Motivation insoweit, als sie die Bedürfnisse nach Kompetenz und Autonomie unterstützt.“</i> <span style="opacity:0.7;font-size:0.85em;">(Deci & Ryan, 1993, S. 230)</span></p>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0;">
+<span style="border:2px solid #4e66bd;border-radius:10px;padding:4px 12px;">Soziale Umgebung</span>
+<span style="color:#4e66bd;font-size:1.4em;">➜</span>
+<span style="border:2px solid #4e66bd;border-radius:10px;padding:4px 12px;">Bedürfnisbefriedigung</span>
+<span style="color:#4e66bd;font-size:1.4em;">➜</span>
+<span style="border:2px solid #4e66bd;border-radius:10px;padding:4px 12px;">intrinsische Motivation & Wohlbefinden</span>
+</div>
+
+<div style="border-left:6px solid #4e66bd;background:rgba(78,102,189,0.10);border-radius:0 12px 12px 0;padding:0.8rem 1.3rem;margin:1rem 0;">
+➜ **Diese drei Grundbedürfnisse dienen uns nun als Hauptkategorien.**
+</div>
+
+#### Der Codierleitfaden
+
+<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Aus der Theorie und dem Interviewleitfaden konnten **drei deduktive Hauptkategorien** herausgestellt werden.<p>Bevor wir damit codieren können, brauchen wir allerdings noch:
+</div>
+
+<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 0.8rem 0;">
+- Klare **Kategoriendefinitionen**, welche die inhaltlichen Zuordnungen einer Kategorie zu den Textstellen regeln.
+- Klare **Codierregeln**, durch die eine genaue Abgrenzung zu anderen Kategorien gezogen wird.
+<p> Denn ➔ *„Der Anspruch von Transparenz und Nachvollziehbarkeit sowie das Prinzip, dass alle Daten von allen an der Durchführung der Analyse Beteiligten in derselben Art und Weise bearbeitet werden, verlangt danach, Regeln des Codierens festzulegen."*<div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Kuckartz & Rädiker, 2026, S. 55)</div> </p>
+</div>
+
+<div style="border-left:6px solid rgba(17,46,177,0.62);background:rgba(78,102,189,0.08);border-radius:0 12px 12px 0;padding:1rem 1.4rem;margin:1rem 0;">
+<p style="margin:0 0 8px 0;">Dafür gibt es den **Codierleitfaden**. Aber: Was gehört alles in die Hauptkategorien?</p>
+<p style="margin:0;">Auch das wird aus dem theoretischen Hintergrund abgeleitet. Für jedes Bedürfnis fragen wir: <b>Wann ist es erfüllt, wann ist es eingeschränkt?</b> Aussagen zu beidem werden codiert, denn beides zeigt, was für die Motivation förderlich ist und was nicht. Diese Facetten sind in die Codierregeln eingeflossen.</p>
+</div>
+
+<details><summary>📚 Beispielstudien aus dem Sport</summary>
+
+- **Reinboth, Duda & Ntoumanis (2004):** Bei jugendlichen Teamsportlern sagten die wahrgenommene Autonomieunterstützung, der Mastery-Fokus und die soziale Unterstützung durch den Trainer jeweils die Befriedigung von Autonomie, Kompetenz und Eingebundenheit voraus. Die Kompetenzbefriedigung war der wichtigste Prädiktor für das Wohlbefinden.<br><small>Reinboth, M., Duda, J. L., & Ntoumanis, N. (2004). Dimensions of coaching behavior, need satisfaction, and the psychological and physical welfare of young athletes. Motivation and Emotion, 28(3), 297–313.</small></li>
+- **Gagné, Ryan & Bargmann (2003):** Autonomieunterstützung und Bedürfnisbefriedigung bei Turnerinnen.<br><small>Gagné, M., Ryan, R. M., & Bargmann, K. (2003). Autonomy support and need satisfaction in the motivation and well-being of gymnasts. Journal of Applied Sport Psychology, 15, 372–390.</small></li>
+</ul>
+</details>
+
+<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">**Ergebnis: Der Codierleitfaden der Hauptkategorien**
+</div>
+
+<table style="width:100%;border-collapse:collapse;margin:12px 0;"> <tr> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:18%;">Kategorie</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Definition</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Codierregel</th> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#a6cee3;color:#222;"><b>K1 Autonomie</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, das eigene Handeln selbst zu bestimmen und frei zu wählen, statt sich von außen gesteuert zu fühlen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wer im Training über Inhalte und Abläufe entscheidet: ob es auswählen oder mitbestimmen darf und ob etwas frei gewählt oder vorgegeben wird.</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#fdbf6f;color:#222;"><b>K2 Kompetenzerleben</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich als fähig und wirksam zu erleben, Anforderungen zu bewältigen und Fortschritte zu machen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wie gut es etwas kann oder schafft und was dabei hilft oder hindert: ob Anforderungen zu leicht, zu schwer oder passend sind, wie Rückmeldungen ausfallen (positiv wie negativ) und ob Erfolge und Fortschritte spürbar werden.</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#b2df8a;color:#222;"><b>K3 Soziale Eingebundenheit</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich anderen zugehörig, angenommen und verbunden zu fühlen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wie es zu anderen im Training steht (Team, Trainer): ob es dazugehört, wie die Stimmung ist, ob es Unterstützung und Anerkennung bekommt oder ausgegrenzt wird.</td> </tr> </table> 
+
+<div style="border:2px solid #4e66bd;border-radius:12px;padding:0.6rem 1.3rem;margin:0.8rem 0;">**Allgemeine Regel:** Codiert werden positive wie negative Aussagen, also die Erfüllung und die Einschränkung des Bedürfnisses. </div>
+
+<details><summary>⚙️ MAXQDA: Code-System-Memo</summary> <div style="background: #ebf4ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**Auch in MAXQDA kann man die Codierregeln abspeichern. Vor allem für die Zusammenarbeit im Team kann das sehr hilfreich sein. Mit Alt + Umschalten + M annst du die Codesystem-Memo öffnen und dort deinen Codierleitfaden hinterlegen!**
+</div>
+<div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><img src="images\Codesystem-Memo.png"></div>
+<div style="background: #ebf4ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">
+</div> </details> 
+<div style="height: 15px;"></div>
+
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Zusätzlich zu den Definitionen und Regeln der Kategorien brauchen auch die eher technischen Aspekte gewisse Regeln.
+</div>
+
+<div style="border:2px solid #4e66bd;border-radius:12px;padding:12px 18px;margin:16px 0;"> <p><b>Umfang der Codierung: Die Kodiereinheit</b></p> In der Regel gilt: <i>„Lieber zu viel als zu wenig Text codieren"</i> <span style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Kuckartz & Rädiker, 2026, S. 55)</span> <p>Das heißt: Zusammenhängende Aussagen, sogenannte <b>Sinneinheiten</b>, sollten gemeinsam codiert werden, sodass sie auch später, außerhalb ihres Kontexts, noch verständlich sind.</p> <div style="border:1px dashed #4e66bd;border-radius:8px;padding:8px 14px;margin:8px 0;"> <p><b>Beispiel</b></p> <p style="margin:2px 0;"><small>Z. 61</small> <i>I: Achso, verstehe. Was findest du denn besser? Wenn er das so danach sagt oder schon während ihr die Übung macht?</i></p> <p style="margin:2px 0;"><small>Z. 62</small> K: Dabei.</p> <p style="margin:2px 0;"><small>Z. 63</small> <i>I: Wieso?</i></p> <p style="margin:2px 0;"><small>Z. 64</small> K: Mh (--), weil ich das dann direkt besser machen kann, glaube ich.</p> </div> <p>➔ Die Aussagen „Dabei" (Z. 62) und „[…] weil ich das dann direkt besser machen kann, glaube ich" (Z. 64) sind alleinstehend wenig aufschlussreich. Erst mit den Fragen der Interviewerin wird ihnen Kontext verliehen, weshalb hier die <b>Frage unbedingt mitcodiert</b> werden muss.</p> </div>
+
+<details><summary>🔎 Weitere Ansätze zu Sport und Motivation</summary>
+<ul>
+<li><b>Flow-Erleben</b></li>
+<li><b>Leistungszieltheorie</b> (Nicholls, 1984): unterscheidet Leistungsorientierung von Aufgabenorientierung. Beispiel für unsere Situation: Ist das Trainingsklima eher aufgaben- oder leistungsorientiert?</li>
+<li><b>Attributionstheorie</b> (Heider, 1958; Kelley, 1973; Weiner et al., 1971): Umgang mit Erfolg und Misserfolg, Fokus auf Einstellungen der Person.</li>
+<li><b>Abele & Brehm (1990):</b> zehn Kategorien von Beweggründen und Anreizen für sportliche Aktivität.</li>
+</ul>
+<p>Je nach Forschungsfrage und Kontext kann man auf ganz verschiedene Theorien zurückgreifen.</p>
+</details>
+
+#### Pilotierung
+
 - **Probelauf (Pilotierung):** Dieses **deduktive** Kategoriensystems wird zunächst an ca. 10–25 % des Datenmaterials getestet. Hierbei wird auf folgende **Güte und Qualitätkriterien für Hauptkategorien** geachtet:
 > * **Forschungsfragenbezug:** Enge Anbindung an das wissenschaftliche Erkenntnisinteresse.
 > * **Erschöpfung:** Für jeden bedeutsamen Aspekt im Text existiert eine Kategorie.
@@ -1092,43 +1231,7 @@ Erfüllt das Codieren im Probelauf die Gütekriterien *nicht*, so kann dies beis
 <!-- class="animate__animated animate__fadeInUp" -->
 > **Kurz gesagt:** 
 > In Schritt 1 werden die **deduktiven Hauptkategorien** an einem **Teil der Daten** geprüft. In diesem Schritt kann sich bereits zeigen, dass *deduktive* Hauptkategorien vielleicht *nicht* in den Daten stecken oder *weitere* *induktive* Hauptkategorien in den Daten stecken.
- 
 
-**Hier müsste dann noch die Entwicklung der deduktiven Hauptkategorien als Beispielhandlung dargestellt werden (***keine interaktive Übung an dieser Stelle***)**.
-
----
-
-### Schritt 2.5
-((Hier muss noch geklärt werden, wo genau das hinkommen soll, daher erstmal Schritt 2.5...))
-
-<section>
-#### Aus der Theorie und dem Interviewleitfaden konnten **drei deduktive Hauptkategorien** herausgestellt werden.<p>Bevor wir damit codieren können, brauchen wir allerdings noch:</p>
-</section>
-
-<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 0.8rem 0;">
-- Klare **Kategoriendefinitionen**, welche die inhaltlichen Zuordnungen einer Kategorie zu den Textstellen regeln.
-- Klare **Codierregeln**, durch die eine genaue Abgrenzung zu anderen Kategorien gezogen wird.
-<p> Denn ➔ *„Der Anspruch von Transparenz und Nachvollziehbarkeit sowie das Prinzip, dass alle Daten von allen an der Durchführung der Analyse Beteiligten in derselben Art und Weise bearbeitet werden, verlangt danach, Regeln des Codierens festzulegen."*<div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Kuckartz & Rädiker, 2026, S. 55)</div> </p>
-</div>
-
-<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">Dafür gibt es den **Codierleitfaden**
-<p>Folgender Codierleitfaden wurde für unsere Hauptkategorien entworfen:</p>
-</div>
-
-<table style="width:100%;border-collapse:collapse;margin:12px 0;"> <tr> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:18%;">Kategorie</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Definition</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Codierregel</th> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#a6cee3;color:#222;"><b>K1 Autonomie</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, das eigene Handeln selbst zu bestimmen und frei zu wählen, statt sich von außen gesteuert zu fühlen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wer im Training über Inhalte und Abläufe entscheidet: ob es auswählen oder mitbestimmen darf oder nicht.</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#fdbf6f;color:#222;"><b>K2 Kompetenzerleben</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich als fähig und wirksam zu erleben, Anforderungen zu bewältigen und Fortschritte zu machen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wie gut es etwas kann oder schafft, und was dabei hilft oder hindert (Anforderungen, Rückmeldungen, Erfolge, Fortschritte).</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#b2df8a;color:#222;"><b>K3 Soziale Eingebundenheit</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich anderen zugehörig, angenommen und verbunden zu fühlen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wie es zu anderen im Training steht (Team, Trainer): Zugehörigkeit, Stimmung, Unterstützung, Anerkennung.</td> </tr> </table> 
-
-<details><summary>⚙️ MAXQDA: Codesystem-Memo</summary> <div style="background: #ebf4ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**Auch in MAXQDA kann man die Codierregeln abspeichern. Vor allem für die Zusammenarbeit im Team kann das sehr hilfreich sein. Mit Alt + Umschalten + M kannst du die Codesystem-Memo öffnen und dort deinen Codierleitfaden hinterlegen!**
-</div>
-<div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><img src="https://raw.githubusercontent.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/main/img/Codesystem-Memo.png"></div> </details>
-
-
---{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 Zusätzlich zu den Definitionen und Regeln der Kategorien brauchen auch die eher technischen Aspekte gewisse Regeln.
-</div>
-
-<div style="border:2px solid #4e66bd;border-radius:12px;padding:12px 18px;margin:16px 0;"> <p><b>Umfang der Codierung: Die Kodiereinheit</b></p> In der Regel gilt: <i>„Lieber zu viel als zu wenig Text codieren"</i> <span style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Kuckartz & Rädiker, 2026, S. 55)</span> <p>Das heißt: Zusammenhängende Aussagen, sogenannte <b>Sinneinheiten</b>, sollten gemeinsam codiert werden, sodass sie auch später, außerhalb ihres Kontexts, noch verständlich sind.</p> <div style="border:1px dashed #4e66bd;border-radius:8px;padding:8px 14px;margin:8px 0;"> <p><b>Beispiel</b></p> <p style="margin:2px 0;"><small>Z. 61</small> <i>I: Achso, verstehe. Was findest du denn besser? Wenn er das so danach sagt oder schon während ihr die Übung macht?</i></p> <p style="margin:2px 0;"><small>Z. 62</small> K: Dabei.</p> <p style="margin:2px 0;"><small>Z. 63</small> <i>I: Wieso?</i></p> <p style="margin:2px 0;"><small>Z. 64</small> K: Mh (--), weil ich das dann direkt besser machen kann, glaube ich.</p> </div> <p>➔ Die Aussagen „Dabei" (Z. 62) und „[…] weil ich das dann direkt besser machen kann, glaube ich" (Z. 64) sind alleinstehend wenig aufschlussreich. Erst mit den Fragen der Interviewerin wird ihnen Kontext verliehen, weshalb hier die <b>Frage unbedingt mitcodiert</b> werden muss.</p> </div>
-
----
 
 ### Schritt 3: Codieren des gesamten Materials mit Hauptkategorien
 
