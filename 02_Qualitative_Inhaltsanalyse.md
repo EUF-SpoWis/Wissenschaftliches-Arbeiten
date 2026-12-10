@@ -716,11 +716,13 @@ Kategorien entstehen nicht einfach „aus dem Nichts“. In der qualitativen Inh
 
 ### Schritt 1: Initiierende Textarbeit
 
-- **Aktivität:** Ein intensives, sequenzielles Lesen des Transkripts unter gelegentlichem Reinhören in die Original-Audioaufnahme.
-- **Handeln im Text:**
-  - Wichtige Textpassagen markieren.
-  - Erste Auffälligkeiten als **Memos** festhalten.
-  - Fallzusammenfassungen (Postscripts) schreiben.
+> [!TIP] 🔍  **Aktivität:** 
+>Ein intensives, sequenzielles Lesen des Transkripts unter gelegentlichem Reinhören in die Original-Audioaufnahme.
+
+> [!NOTE] 🏷️ **Handeln im Text:** 
+>  - Wichtige Textpassagen markieren.
+> - Erste Auffälligkeiten als **Memos** festhalten.
+> - Fallzusammenfassungen (Postscripts) schreiben.
 
 #### Das Beispielinterview
 
@@ -808,8 +810,6 @@ I: Mhm. Geht dir das manchmal zu schnell oder zu langsam?
 K: Mh (--) manchmal ist es schon zu schnell. Äh, zum Beispiel (.) wenn wir so Reihen-Übungen machen und man direkt wieder dran ist.
 I: Kannst du mir das erklären? Ich weiß gar nicht, wie so eine Übung aussieht.
 K: Na ja, also wir stehen dann alle in einer Reihe an der Seite und einer nach dem anderen rennt nach vorne, baggert den Ball und stellt sich hinten wieder an. Aber ähm (--) weil die Schlange so kurz ist, ist man sofort wieder dran und hat gar keine Zeit zum Durchatmen! Da kommt man total aus der Puste und (.) und ich schaff’s dann gar nicht mehr, die Arme richtig durchzustrecken, wie das halt richtig ist.
-I: Achso ist das! Und was machst du dann, wenn dir das zu schnell geht?
-K: Keine Ahnung. Mache dann halt irgendwie trotzdem mit.
 I: Aha, okay. Machen dir diese Übungen dann Spaß?
 K: Naja (--) mh. Wenn das so schnell geht alles und ich nicht mitkomme, dann nervt das schon. Also ich fühle mich dann einfach schlecht, weil ich es nicht hinkriege, obwohl ich mich anstrenge. Und es stresst halt auch, wenn man so hektisch hin- und her rennen muss (--), also find’ ich.
 I: Mhm, verstehe. Und wenn ihr die Übungen macht, was macht dein Trainer dann in dieser Zeit?
@@ -828,21 +828,12 @@ I: Achso, verstehe. Was findest du denn besser? Wenn er das so danach sagt oder 
 K: Dabei.
 I: Wieso?
 K: Mh (--), weil ich das dann direkt besser machen kann, glaube ich.
-I: Mhm. Und wie ist das eigentlich, wenn mal was nicht so klappt im Training?
-K: Ähm, ja das ist manchmal blöd, (--) aber passiert halt.
-I: Sagt der Trainer dann was dazu, wenn ein Fehler passiert?
-K: Also meistens sagt er einfach, wie man’s besser machen kann. Nicht so, dass er schimpft oder so. Wenn es dann besser klappt, ist das ja auch voll gut.
-I: Ach so ist das, mhm, okay. Erzähl mir doch mal von einem Moment im Training, auf den du richtig stolz warst.
+I: Ah, verstehe! Erzähl mir doch mal von einem Moment im Training, auf den du richtig stolz warst.
 K: Also letzte Woche ähm (.) da, also da hatten wir ein Turnier (.) und bei dem habe ich ein Ball gerettet so, der eigentlich schon viel zu weit weg war so. Da war ich richtig stolz auf mich, weil ich echt nicht gedacht hätte, dass ich den noch kriege.
-I: Das klingt toll! Woran liegt es denn, dass du so etwas jetzt hinkriegst?
-K: Ich glaube, weil ich so viel übe. Mit meinem Papa im Garten zum Beispiel. Am Anfang ist der Ball nie übers Netz gekommen, und jetzt kriege ich ihn fast immer drüber. Das merke ich schon, dass ich da besser werde.
-[K erzählt im Anschluss noch etwas länger und sehr detailliert weiter, wie sie mit ihrem Papa zuhause den Aufschlag übt. I lässt sie ausreden, statt sie zu unterbrechen, und leitet dann erst den nächsten Themenblock, etwas später als geplant, ein]
-K: ... und dann üben wir so lange, bis es klappt. Also das wollte ich nur kurz nochmal erzählen, ähm (--) danke. 
+I: Das klingt toll! 
 
 [Themenblock 3: Soziale Eingebundenheit]
 
-I: Das ist spannend! Beim Training übst du ja aber nicht mit deinem Papa, oder? ((lacht))
-K: Nein, nein, mit meiner Gruppe ((lacht)).
 I: Ich würde sehr gerne noch etwas mehr über eure Gruppe erfahren. Stell dir mal vor, ein neues Kind würde zu euch ins Team kommen. Was würdest du ihm oder ihr über eure Gruppe erzählen?
 K: Dass es einfach das Beste ist, mit allen zusammen zu spielen!
 I: Aha, wieso ist das das Beste?
@@ -852,19 +843,13 @@ K: Ja, genau. Manchmal aber (--) ähm teilen wir uns die Halle ja, aber auch mit
 I: Ah, okay. Und wie findest du das so?
 K: Ehrlich gesagt (--), weiß nicht so recht. Am Anfang war das schon einschüchternd, weil die sich alle schon länger kennen und ich da nicht so richtig dazugehört habe. Aber letztens, da haben wir so ein kleines Turnier gespielt mit denen beim Training. DAS hat richtig Spaß gemacht.
 I: Oh, wie cool. Wieso hat das so Spaß gemacht?
-K: Ähm (--) weiß nicht so recht. Vielleicht weil (---) wir da auch mal andere Teams hatten.
-I: Was heißt andere Teams?
-K: Halt nicht die aus dem Training. Wir haben da Teams gemischt mit den Älteren. Da habe ich dann mit ein paar aus meiner Mannschaft gespielt und auch mit ein paar Älteren. Die haben mich richtig mit einbezogen und mir die Bälle zugespielt, das war irgendwie schön.
+K: Wir haben da Teams gemischt mit den Älteren. Da habe ich dann mit ein paar aus meiner Mannschaft gespielt und auch mit ein paar Älteren. Die haben mich richtig mit einbezogen und mir die Bälle zugespielt, das war irgendwie schön.
 I: Mhm. Du hast vorhin schon von dem Turnier erzählt, bei dem du den Ball gerettet hast. Wie haben die anderen aus deiner Mannschaft da reagiert?
 K: Die ganze Mannschaft hat danach total gejubelt, das war richtig cool!
 I: Wie war das für dich, als die anderen so gejubelt haben?
 K: MEGA gut, also da fühlt man sich schon irgendwie wichtig (.) so für’s Team auch. Ich wollte direkt noch viel besser spielen!
 I: Ja, sehr cool. Und wie ist es sonst so mit den anderen im Team, also aus deiner Mannschaft; helft ihr euch da gegenseitig?
 K: Ja klar. Also wenn zum Beispiel, ähm (--) jemand was nicht so gut kann, zeigen die anderen das manchmal auch. Ich habe letztens da ’ner anderen meinen kleinen Trick für’s Baggern gezeigt. Hat danach auch besser geklappt!
-I: Oh wow. Wird dir auch manchmal geholfen von anderen?
-K: Ja, auch. Die eine kann das besser, der andere halt das. Wenn mir jemand ’nen Tipp gibt, dann bin ich immer voll dankbar.
-I: Und wenn du im Training mal etwas nicht verstehst, kannst du dann einfach fragen?
-K: Mh (--) ja schon, aber ich frag’ meistens erst die neben mir. Die erklärt mir das dann nochmal in Ruhe.
 I: Und wenn dir im Spiel mal ein Fehler passiert, wie reagieren die anderen dann?
 K: Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch und man fühlt sich viel besser danach. 
 I: Mhm, okay. Und wie läuft das, wenn ihr zu zweit oder in Teams übt? Wer ist da mit wem?
@@ -1116,28 +1101,48 @@ init(40);
 </div>
 <div style="height: 15px;"></div>
 
-<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f78b4; border-radius: 12px; padding: 0.4rem 1rem;">**Unser theoretischer Hintergrund: die Selbstbestimmungstheorie von Deci & Ryan (1993)** </span>
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Um nun deduktive Hauptkategorien für unsere Forschungsfrage abzuleiten, greifen wir auf die Selbstbestimmungstheorie nach Deci und Ryan zurück. Unter den verschiedenen Motivationstheorien im Sport passt sie besonders gut zu unserem Erkenntnisinteresse, weil sie Motivation direkt über die Erfüllung grundlegender Bedürfnisse sowie die konkreten Handlungen und Rahmenbedingungen im Trainingsumfeld erklärt.
+</div>
 <div style="height: 15px;"></div>
 
+<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f78b4; border-radius: 12px; padding: 0.4rem 1rem;">**Unser theoretischer Hintergrund: die Selbstbestimmungstheorie (SBT) von Deci & Ryan (1993)** 
+<p style="opacity:0.7;font-size:0.85em;">Forschungsfrage: Welche Bedingungen und Handlungen erleben Kinder im Training als motivationsfördernd?</p>
+</span>
+
 <div style="border-left:6px solid #e0a030;background:rgba(224,160,48,0.12);border-radius:0 12px 12px 0;padding:0.8rem 1.3rem;margin:1rem 0;">
-<p style="margin:0 0 6px 0;"><b>⚠️ Hypothetische Forschung</b></p>
-<p style="margin:0;">Unsere Beispielforschung dient der Veranschaulichung. Deshalb beziehen wir uns theoretisch nur auf die Grundbedürfnisse. Das ist nur ein Bruchteil der Selbstbestimmungstheorie, und diese ist wiederum nur eine von vielen Theorien zu Motivation im Sport. In einer realen Forschung wäre der theoretische Rahmen deutlich ausführlicher und würde verschiedene Theorien und Studien einbeziehen.</p>
+<p style="margin:0 0 6px 0;"><b>⚠️ Hinweis zum theoretischen Rahmen</b></p>
+<p style="margin:0;">Unsere Beispielforschung dient der Veranschaulichung. Wir beziehen uns im Folgenden auf die Grundbedürfnisse, welche lediglich eine von fünf Teiltheorien der SBT abbilden. Diese ist wiederum nur eine von vielen Theorien zu Motivation im Sport. In einer realen Forschung wäre der theoretische Rahmen deutlich ausführlicher und würde verschiedene Theorien und Studien einbeziehen!</p>
+
+<details><summary>📚 Weitere Teiltheorien der SBT</summary>
+- Kognitive Bewertungstheorie
+- Theorie der organismischen Integration (inkl.Selbstkonkordanzmodell)
+- Hierarchisches Modell intrinsischer Motivation <p style="text-align:right;margin:0;opacity:0.7;font-size:0.85em;">(Zum Nachlesen: Schüler, 2020, S. 168ff.)</p>
+</details>
+
+<details><summary>🔎 Weitere Ansätze zu Sport und Motivation</summary>
+
+- **Flow-Erleben** (Csikszentmihalyi, 1990)
+- **Leistungszieltheorie** (Nicholls, 1984): unterscheidet Leistungsorientierung von Aufgabenorientierung. Beispiel für unsere Situation: Ist das Trainingsklima eher aufgaben- oder leistungsorientiert?
+- **Attributionstheorie** (Heider, 1958; Kelley, 1973; Weiner et al., 1971): Umgang mit Erfolg und Misserfolg, Fokus auf Einstellungen der Person. <p >➔ Je nach Forschungsfrage und Kontext kann man auf ganz verschiedene Theorien zurückgreifen.</p>
+</details>
+
 </div>
 
-<div style="border-left:5px solid #4e66bd;padding:6px 16px;margin:12px 0;">
+<div style="border-left:6px solid #4e66bd;background:rgba(78,102,189,0.10);border-radius:0 12px 12px 0;padding:0.8rem 1.3rem;margin:1rem 0;">
 <p style="margin:0 0 4px 0;">**Kerngedanke der SBT**</p>
 <p style="margin:0;"><i>„Selbstbestimmung ermöglicht intrinsische Motivation, Wohlbefinden und persönliche Entwicklung“</i> <span style="opacity:0.7;font-size:0.85em;">(Schüler, 2020, S. 167)</span></p>
-➜ Die gesamte Theorie besteht aus fünf Teiltheorien. Wir nutzen die, die sich auf die **Grundbedürfnisse** bezieht:
+➜ Die fünf Grundbedürfnisse, die Selbstbestimmung beeinflussen können: 
 </div>
 
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin:12px 0;">
 <div style="flex:1 1 200px;background:#a6cee3;color:#222;border-radius:12px;padding:12px 16px;">
 <p style="margin:0 0 6px 0;"><b>Autonomie</b></p>
-<p style="margin:0;font-size:0.9em;">„[...] meint das Bedürfnis, sich selbst als Verursacher des eigenen Handelns und nicht als von äußeren Zwängen gedrängt erleben zu wollen.““</p>
+<p style="margin:0;font-size:0.9em;">„Besseres Zitat finden“</p>
 </div>
 <div style="flex:1 1 200px;background:#fdbf6f;color:#222;border-radius:12px;padding:12px 16px;">
 <p style="margin:0 0 6px 0;"><b>Kompetenzerleben</b></p>
-<p style="margin:0;font-size:0.9em;">„[...] ist das Bedürfnis nach Effizient. Menschen wollen sich als kompetent bei der Verfolgung ihrer Ziele erleben.“</p>
+<p style="margin:0;font-size:0.9em;">„Besseres Zitat finden“</p>
 </div>
 <div style="flex:1 1 200px;background:#b2df8a;color:#222;border-radius:12px;padding:12px 16px;">
 <p style="margin:0 0 6px 0;"><b>Soziale Eingebundenheit</b></p>
@@ -1146,36 +1151,9 @@ init(40);
 </div>
 <p style="text-align:right;margin:0;opacity:0.7;font-size:0.85em;">(Schüler, 2020, S. 172)</p>
 
-<div style="border-left:5px solid #4e66bd;padding:6px 16px;margin:12px 0;">
-<p style="margin:0;"><i>„Die soziale Umgebung fördert somit das Auftreten intrinsischer Motivation insoweit, als sie die Bedürfnisse nach Kompetenz und Autonomie unterstützt.“</i> <span style="opacity:0.7;font-size:0.85em;">(Deci & Ryan, 1993, S. 230)</span></p>
-</div>
-
-<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0;">
-<span style="border:2px solid #4e66bd;border-radius:10px;padding:4px 12px;">Soziale Umgebung</span>
-<span style="color:#4e66bd;font-size:1.4em;">➜</span>
-<span style="border:2px solid #4e66bd;border-radius:10px;padding:4px 12px;">Bedürfnisbefriedigung</span>
-<span style="color:#4e66bd;font-size:1.4em;">➜</span>
-<span style="border:2px solid #4e66bd;border-radius:10px;padding:4px 12px;">intrinsische Motivation & Wohlbefinden</span>
-</div>
-
 <div style="border-left:6px solid #4e66bd;background:rgba(78,102,189,0.10);border-radius:0 12px 12px 0;padding:0.8rem 1.3rem;margin:1rem 0;">
-➜ Wir konnten in der Theorie also feststellen, dass die Erfüllung bzw. Nicht-Erfüllung einen Einfluss auf die Motivation im Sport haben kann. **Diese drei Grundbedürfnisse dienen uns daher nun als Hauptkategorien, anlang derer wir unsere Codierung aufbauen.**
+➜ Durch unsere theoretische Vorabreit haben wir herausgefunden, dass die Erfüllung bzw. Nicht-Erfüllung dieser Grundbedürnisse einen Einfluss auf die Motivation im Sport haben kann. **Diese drei Grundbedürfnisse dienen uns daher nun als Hauptkategorien, anlang derer wir unsere Codierung aufbauen.**
 </div>
-
-<details><summary>📚 Unterstützende Beispielstudien</summary>
-
-- **Reinboth, Duda & Ntoumanis (2004):** Bei jugendlichen Teamsportlern sagten die wahrgenommene Autonomieunterstützung, der Mastery-Fokus und die soziale Unterstützung durch den Trainer jeweils die Befriedigung von Autonomie, Kompetenz und Eingebundenheit voraus. Die Kompetenzbefriedigung war der wichtigste Prädiktor für das Wohlbefinden.<br><small>Reinboth, M., Duda, J. L., & Ntoumanis, N. (2004). Dimensions of coaching behavior, need satisfaction, and the psychological and physical welfare of young athletes. Motivation and Emotion, 28(3), 297–313.</small></li>
-- **Gagné, Ryan & Bargmann (2003):** Autonomieunterstützung und Bedürfnisbefriedigung bei Turnerinnen.<br><small>Gagné, M., Ryan, R. M., & Bargmann, K. (2003). Autonomy support and need satisfaction in the motivation and well-being of gymnasts. Journal of Applied Sport Psychology, 15, 372–390.</small></li>
-</details>
-
-<details><summary>🔎 Weitere Ansätze zu Sport und Motivation</summary>
-
-- **Flow-Erleben** (Csikszentmihalyi, 1990)
-- **Leistungszieltheorie** (Nicholls, 1984): unterscheidet Leistungsorientierung von Aufgabenorientierung. Beispiel für unsere Situation: Ist das Trainingsklima eher aufgaben- oder leistungsorientiert?
-- **Attributionstheorie** (Heider, 1958; Kelley, 1973; Weiner et al., 1971): Umgang mit Erfolg und Misserfolg, Fokus auf Einstellungen der Person.
-<p>➔ Je nach Forschungsfrage und Kontext kann man auf ganz verschiedene Theorien zurückgreifen.</p>
-</details>
-
 
 #### Der Codierleitfaden
 
