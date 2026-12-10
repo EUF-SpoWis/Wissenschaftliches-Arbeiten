@@ -209,8 +209,6 @@ I: Mhm. Geht dir das manchmal zu schnell oder zu langsam?
 K: Mh (--) manchmal ist es schon zu schnell. Äh, zum Beispiel (.) wenn wir so Reihen-Übungen machen und man direkt wieder dran ist.
 I: Kannst du mir das erklären? Ich weiß gar nicht, wie so eine Übung aussieht.
 K: Na ja, also wir stehen dann alle in einer Reihe an der Seite und einer nach dem anderen rennt nach vorne, baggert den Ball und stellt sich hinten wieder an. Aber ähm (--) weil die Schlange so kurz ist, ist man sofort wieder dran und hat gar keine Zeit zum Durchatmen! Da kommt man total aus der Puste und (.) und ich schaff’s dann gar nicht mehr, die Arme richtig durchzustrecken, wie das halt richtig ist.
-I: Achso ist das! Und was machst du dann, wenn dir das zu schnell geht?
-K: Keine Ahnung. Mache dann halt irgendwie trotzdem mit.
 I: Aha, okay. Machen dir diese Übungen dann Spaß?
 K: Naja (--) mh. Wenn das so schnell geht alles und ich nicht mitkomme, dann nervt das schon. Also ich fühle mich dann einfach schlecht, weil ich es nicht hinkriege, obwohl ich mich anstrenge. Und es stresst halt auch, wenn man so hektisch hin- und her rennen muss (--), also find’ ich.
 I: Mhm, verstehe. Und wenn ihr die Übungen macht, was macht dein Trainer dann in dieser Zeit?
@@ -229,21 +227,12 @@ I: Achso, verstehe. Was findest du denn besser? Wenn er das so danach sagt oder 
 K: Dabei.
 I: Wieso?
 K: Mh (--), weil ich das dann direkt besser machen kann, glaube ich.
-I: Mhm. Und wie ist das eigentlich, wenn mal was nicht so klappt im Training?
-K: Ähm, ja das ist manchmal blöd, (--) aber passiert halt.
-I: Sagt der Trainer dann was dazu, wenn ein Fehler passiert?
-K: Also meistens sagt er einfach, wie man’s besser machen kann. Nicht so, dass er schimpft oder so. Wenn es dann besser klappt, ist das ja auch voll gut.
-I: Ach so ist das, mhm, okay. Erzähl mir doch mal von einem Moment im Training, auf den du richtig stolz warst.
+I: Aha, verstehe! Erzähl mir doch mal von einem Moment im Training, auf den du richtig stolz warst.
 K: Also letzte Woche ähm (.) da, also da hatten wir ein Turnier (.) und bei dem habe ich ein Ball gerettet so, der eigentlich schon viel zu weit weg war so. Da war ich richtig stolz auf mich, weil ich echt nicht gedacht hätte, dass ich den noch kriege.
-I: Das klingt toll! Woran liegt es denn, dass du so etwas jetzt hinkriegst?
-K: Ich glaube, weil ich so viel übe. Mit meinem Papa im Garten zum Beispiel. Am Anfang ist der Ball nie übers Netz gekommen, und jetzt kriege ich ihn fast immer drüber. Das merke ich schon, dass ich da besser werde.
-[K erzählt im Anschluss noch etwas länger und sehr detailliert weiter, wie sie mit ihrem Papa zuhause den Aufschlag übt. I lässt sie ausreden, statt sie zu unterbrechen, und leitet dann erst den nächsten Themenblock, etwas später als geplant, ein]
-K: ... und dann üben wir so lange, bis es klappt. Also das wollte ich nur kurz nochmal erzählen, ähm (--) danke. 
+I: Das klingt toll! 
 
 [Themenblock 3: Soziale Eingebundenheit]
 
-I: Das ist spannend! Beim Training übst du ja aber nicht mit deinem Papa, oder? ((lacht))
-K: Nein, nein, mit meiner Gruppe ((lacht)).
 I: Ich würde sehr gerne noch etwas mehr über eure Gruppe erfahren. Stell dir mal vor, ein neues Kind würde zu euch ins Team kommen. Was würdest du ihm oder ihr über eure Gruppe erzählen?
 K: Dass es einfach das Beste ist, mit allen zusammen zu spielen!
 I: Aha, wieso ist das das Beste?
@@ -253,19 +242,13 @@ K: Ja, genau. Manchmal aber (--) ähm teilen wir uns die Halle ja, aber auch mit
 I: Ah, okay. Und wie findest du das so?
 K: Ehrlich gesagt (--), weiß nicht so recht. Am Anfang war das schon einschüchternd, weil die sich alle schon länger kennen und ich da nicht so richtig dazugehört habe. Aber letztens, da haben wir so ein kleines Turnier gespielt mit denen beim Training. DAS hat richtig Spaß gemacht.
 I: Oh, wie cool. Wieso hat das so Spaß gemacht?
-K: Ähm (--) weiß nicht so recht. Vielleicht weil (---) wir da auch mal andere Teams hatten.
-I: Was heißt andere Teams?
-K: Halt nicht die aus dem Training. Wir haben da Teams gemischt mit den Älteren. Da habe ich dann mit ein paar aus meiner Mannschaft gespielt und auch mit ein paar Älteren. Die haben mich richtig mit einbezogen und mir die Bälle zugespielt, das war irgendwie schön.
+K: Wir haben da Teams gemischt mit den Älteren. Da habe ich dann mit ein paar aus meiner Mannschaft gespielt und auch mit ein paar Älteren. Die haben mich richtig mit einbezogen und mir die Bälle zugespielt, das war irgendwie schön.
 I: Mhm. Du hast vorhin schon von dem Turnier erzählt, bei dem du den Ball gerettet hast. Wie haben die anderen aus deiner Mannschaft da reagiert?
 K: Die ganze Mannschaft hat danach total gejubelt, das war richtig cool!
 I: Wie war das für dich, als die anderen so gejubelt haben?
 K: MEGA gut, also da fühlt man sich schon irgendwie wichtig (.) so für’s Team auch. Ich wollte direkt noch viel besser spielen!
 I: Ja, sehr cool. Und wie ist es sonst so mit den anderen im Team, also aus deiner Mannschaft; helft ihr euch da gegenseitig?
 K: Ja klar. Also wenn zum Beispiel, ähm (--) jemand was nicht so gut kann, zeigen die anderen das manchmal auch. Ich habe letztens da ’ner anderen meinen kleinen Trick für’s Baggern gezeigt. Hat danach auch besser geklappt!
-I: Oh wow. Wird dir auch manchmal geholfen von anderen?
-K: Ja, auch. Die eine kann das besser, der andere halt das. Wenn mir jemand ’nen Tipp gibt, dann bin ich immer voll dankbar.
-I: Und wenn du im Training mal etwas nicht verstehst, kannst du dann einfach fragen?
-K: Mh (--) ja schon, aber ich frag’ meistens erst die neben mir. Die erklärt mir das dann nochmal in Ruhe.
 I: Und wenn dir im Spiel mal ein Fehler passiert, wie reagieren die anderen dann?
 K: Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch und man fühlt sich viel besser danach. 
 I: Mhm, okay. Und wie läuft das, wenn ihr zu zweit oder in Teams übt? Wer ist da mit wem?
@@ -716,10 +699,10 @@ Kategorien entstehen nicht einfach „aus dem Nichts“. In der qualitativen Inh
 
 ### Schritt 1: Initiierende Textarbeit
 
-> [!TIP] 🔍  **Aktivität:** 
+> [!TIP]   📖   **Aktivität:** 
 >Ein intensives, sequenzielles Lesen des Transkripts unter gelegentlichem Reinhören in die Original-Audioaufnahme.
 
-> [!NOTE] 🏷️ **Handeln im Text:** 
+> [!NOTE]  ✍🏻  **Handeln im Text:** 
 >  - Wichtige Textpassagen markieren.
 > - Erste Auffälligkeiten als **Memos** festhalten.
 > - Fallzusammenfassungen (Postscripts) schreiben.
@@ -1157,29 +1140,28 @@ init(40);
 
 #### Der Codierleitfaden
 
+<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 0.8rem 0;">
 <div style="border-left: 6px solid #2329d5a0; background: rgb(244, 249, 255); border-radius: 8px; padding: 0.7rem 1.2rem;">
 💡 Aus der Theorie und dem Interviewleitfaden konnten **drei deduktive Hauptkategorien** herausgestellt werden.<p>Bevor wir damit codieren können, brauchen wir allerdings noch:</p>
 </div>
 
-<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 0.8rem 0;">
 - Klare **Kategoriendefinitionen**, welche die inhaltlichen Zuordnungen einer Kategorie zu den Textstellen regeln.
 - Klare **Codierregeln**, durch die eine genaue Abgrenzung zu anderen Kategorien gezogen wird.
 <p> **➔ Dafür gibt es den Codierleitfaden!**</p>
 </div>
 
-<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">**Der Codierleitfaden der Hauptkategorien für unserer Forschung**
+<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">**Der Codierleitfaden der Hauptkategorien für unserer Forschung:**
 </div>
 
 <table style="width:100%;border-collapse:collapse;margin:12px 0;"> <tr> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:18%;">Kategorie</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Definition</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Codierregel</th> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#a6cee3;color:#222;"><b>K1 Autonomie</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, das eigene Handeln selbst zu bestimmen und frei zu wählen, statt sich von außen gesteuert zu fühlen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wer im Training über Inhalte und Abläufe entscheidet: ob es auswählen oder mitbestimmen darf und ob etwas frei gewählt oder vorgegeben wird.</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#fdbf6f;color:#222;"><b>K2 Kompetenzerleben</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich als fähig und wirksam zu erleben, Anforderungen zu bewältigen und Fortschritte zu machen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wie gut es etwas kann oder schafft und was dabei hilft oder hindert: ob Anforderungen zu leicht, zu schwer oder passend sind, wie Rückmeldungen ausfallen (positiv wie negativ) und ob Erfolge und Fortschritte spürbar werden.</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#b2df8a;color:#222;"><b>K3 Soziale Eingebundenheit</b></td> <td style="border:1px solid #4e66bd;padding:8px;">Das Bedürfnis, sich anderen zugehörig, angenommen und verbunden zu fühlen.<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Quelle)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wie es zu anderen im Training steht (Team, Trainer): ob es dazugehört, wie die Stimmung ist, ob es Unterstützung und Anerkennung bekommt oder ausgegrenzt wird.</td> </tr> </table> 
 
-<div style="border:2px solid #4e66bd;border-radius:12px;padding:0.6rem 1.3rem;margin:0.8rem 0;">**Allgemeine Regel:** Codiert werden positive wie negative Aussagen, also die Erfüllung und die Einschränkung des Bedürfnisses. </div>
+<div style="border:2px solid #4e66bd;border-radius:12px;padding:0.6rem 1.3rem;margin:0.8rem 0;">**❗️ Allgemeine Regel:** Codiert werden positive wie negative Aussagen, also die Erfüllung und die Einschränkung des Bedürfnisses. </div>
 <div style="height: 15px;"></div>
 
 <details><summary>⚙️ MAXQDA: Code-System-Memo</summary> <div style="background: #ebf4ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**Auch in MAXQDA kann man die Codierregeln abspeichern. Vor allem für die Zusammenarbeit im Team kann das sehr hilfreich sein. Mit Alt + Umschalten + M annst du die Codesystem-Memo öffnen und dort deinen Codierleitfaden hinterlegen!**
 </div>
-<div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><img src="images\Codesystem-Memo.png"></div>
-<div style="background: #ebf4ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">
-</div> </details> 
+<div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><img src="img\Codesystem-Memo.png"></div>
+</details> 
 <div style="height: 15px;"></div>
 
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
@@ -1470,10 +1452,10 @@ init(40);
 
 ### Schritt 4: Bündelung der codierten Textstellen
 
-> [!TIP] **Systematisierung** 
+> [!TIP] ♻️ **Systematisierung** 
 >Alle Textstellen verschiedener Interviews, die mit derselben Hauptkategorie versehen wurden, werden zusammengestellt.
 
->[!NOTE] **Ziel**
+>[!NOTE] 🎯 **Ziel**
 >Man erhält eine sortierte Übersicht aller Aussagen zu einem spezifischen Themenkomplex.
 
 <details><summary>⚙️ MAXQDA</summary> <div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**In MAXQDA kannst du dir die Kategorien / Codierungen einfach per Doppelklick gebündelt anzeigen lassen:**
@@ -1565,8 +1547,6 @@ I: Mhm. Geht dir das manchmal zu schnell oder zu langsam? O
 K: Mh (--) manchmal ist es schon zu schnell. Äh, zum Beispiel (.) wenn wir so Reihen-Übungen machen und man direkt wieder dran ist. O
 I: Kannst du mir das erklären? Ich weiß gar nicht, wie so eine Übung aussieht. O
 K: Na ja, also wir stehen dann alle in einer Reihe an der Seite und einer nach dem anderen rennt nach vorne, baggert den Ball und stellt sich hinten wieder an. Aber ähm (--) weil die Schlange so kurz ist, ist man sofort wieder dran und hat gar keine Zeit zum Durchatmen! Da kommt man total aus der Puste und (.) und ich schaff’s dann gar nicht mehr, die Arme richtig durchzustrecken, wie das halt richtig ist. O
-I: Achso ist das! Und was machst du dann, wenn dir das zu schnell geht? O
-K: Keine Ahnung. Mache dann halt irgendwie trotzdem mit. O
 I: Aha, okay. Machen dir diese Übungen dann Spaß? O
 K: Naja (--) mh. Wenn das so schnell geht alles und ich nicht mitkomme, dann nervt das schon. Also ich fühle mich dann einfach schlecht, weil ich es nicht hinkriege, obwohl ich mich anstrenge. Und es stresst halt auch, wenn man so hektisch hin- und her rennen muss (--), also find’ ich. O
 I: Mhm, verstehe. Und wenn ihr die Übungen macht, was macht dein Trainer dann in dieser Zeit? O
@@ -1585,19 +1565,10 @@ I: Achso, verstehe. Was findest du denn besser? Wenn er das so danach sagt oder 
 K: Dabei. O
 I: Wieso? O
 K: Mh (--), weil ich das dann direkt besser machen kann, glaube ich. O
-I: Mhm. Und wie ist das eigentlich, wenn mal was nicht so klappt im Training? O
-K: Ähm, ja das ist manchmal blöd, (--) aber passiert halt. O
-I: Sagt der Trainer dann was dazu, wenn ein Fehler passiert? O
-K: Also meistens sagt er einfach, wie man’s besser machen kann. Nicht so, dass er schimpft oder so. Wenn es dann besser klappt, ist das ja auch voll gut. O
-I: Ach so ist das, mhm, okay. Erzähl mir doch mal von einem Moment im Training, auf den du richtig stolz warst. O
+I: Ah, verstehe! Erzähl mir doch mal von einem Moment im Training, auf den du richtig stolz warst. O
 K: Also letzte Woche ähm (.) da, also da hatten wir ein Turnier (.) und bei dem habe ich ein Ball gerettet so, der eigentlich schon viel zu weit weg war so. Da war ich richtig stolz auf mich, weil ich echt nicht gedacht hätte, dass ich den noch kriege. O
-I: Das klingt toll! Woran liegt es denn, dass du so etwas jetzt hinkriegst? O
-K: Ich glaube, weil ich so viel übe. Mit meinem Papa im Garten zum Beispiel. Am Anfang ist der Ball nie übers Netz gekommen, und jetzt kriege ich ihn fast immer drüber. Das merke ich schon, dass ich da besser werde. O
-[K erzählt im Anschluss noch etwas länger und sehr detailliert weiter, wie sie mit ihrem Papa zuhause den Aufschlag übt. I lässt sie ausreden, statt sie zu unterbrechen, und leitet dann erst den nächsten Themenblock, etwas später als geplant, ein]
-K: ... und dann üben wir so lange, bis es klappt. Also das wollte ich nur kurz nochmal erzählen, ähm (--) danke. O
+I: Das klingt toll! 
 
-I: Das ist spannend! Beim Training übst du ja aber nicht mit deinem Papa, oder? ((lacht))
-K: Nein, nein, mit meiner Gruppe ((lacht)).
 I: Ich würde sehr gerne noch etwas mehr über eure Gruppe erfahren. Stell dir mal vor, ein neues Kind würde zu euch ins Team kommen. Was würdest du ihm oder ihr über eure Gruppe erzählen? G
 K: Dass es einfach das Beste ist, mit allen zusammen zu spielen! G
 I: Aha, wieso ist das das Beste? G
@@ -1607,19 +1578,13 @@ K: Ja, genau. Manchmal aber (--) ähm teilen wir uns die Halle ja, aber auch mit
 I: Ah, okay. Und wie findest du das so? G
 K: Ehrlich gesagt (--), weiß nicht so recht. Am Anfang war das schon einschüchternd, weil die sich alle schon länger kennen und ich da nicht so richtig dazugehört habe. Aber letztens, da haben wir so ein kleines Turnier gespielt mit denen beim Training. DAS hat richtig Spaß gemacht. G
 I: Oh, wie cool. Wieso hat das so Spaß gemacht? G
-K: Ähm (--) weiß nicht so recht. Vielleicht weil (---) wir da auch mal andere Teams hatten. G
-I: Was heißt andere Teams? G
-K: Halt nicht die aus dem Training. Wir haben da Teams gemischt mit den Älteren. Da habe ich dann mit ein paar aus meiner Mannschaft gespielt und auch mit ein paar Älteren. Die haben mich richtig mit einbezogen und mir die Bälle zugespielt, das war irgendwie schön. G
+K: Wir haben da Teams gemischt mit den Älteren. Da habe ich dann mit ein paar aus meiner Mannschaft gespielt und auch mit ein paar Älteren. Die haben mich richtig mit einbezogen und mir die Bälle zugespielt, das war irgendwie schön. G
 I: Mhm. Du hast vorhin schon von dem Turnier erzählt, bei dem du den Ball gerettet hast. Wie haben die anderen aus deiner Mannschaft da reagiert? G
 K: Die ganze Mannschaft hat danach total gejubelt, das war richtig cool! G
 I: Wie war das für dich, als die anderen so gejubelt haben? G
 K: MEGA gut, also da fühlt man sich schon irgendwie wichtig (.) so für’s Team auch. Ich wollte direkt noch viel besser spielen! G
 I: Ja, sehr cool. Und wie ist es sonst so mit den anderen im Team, also aus deiner Mannschaft; helft ihr euch da gegenseitig? G
 K: Ja klar. Also wenn zum Beispiel, ähm (--) jemand was nicht so gut kann, zeigen die anderen das manchmal auch. Ich habe letztens da ’ner anderen meinen kleinen Trick für’s Baggern gezeigt. Hat danach auch besser geklappt! G
-I: Oh wow. Wird dir auch manchmal geholfen von anderen? G
-K: Ja, auch. Die eine kann das besser, der andere halt das. Wenn mir jemand ’nen Tipp gibt, dann bin ich immer voll dankbar. G
-I: Und wenn du im Training mal etwas nicht verstehst, kannst du dann einfach fragen? G
-K: Mh (--) ja schon, aber ich frag’ meistens erst die neben mir. Die erklärt mir das dann nochmal in Ruhe. G
 I: Und wenn dir im Spiel mal ein Fehler passiert, wie reagieren die anderen dann? G
 K: Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch und man fühlt sich viel besser danach. G
 I: Mhm, okay. Und wie läuft das, wenn ihr zu zweit oder in Teams übt? Wer ist da mit wem? G
