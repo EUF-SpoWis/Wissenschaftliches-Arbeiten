@@ -1266,18 +1266,18 @@ Erfüllt das Codieren im Probelauf die Gütekriterien *nicht*, so kann dies beis
 ### Schritt 3: Codieren des gesamten Materials mit Hauptkategorien
 
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 Mit unserem Kodierleitfaden können wir nun an unser Transkript gehen und die erste Basiscodierung durchführen
+💡 Mit unseren gebildeten Hauptkategorien (inkl. unserem Kodierleitfaden) können wir nun an das Datenmaterial gehen und das gesamte Datenmaterial mit unseren Hauptkategorien aus Schritt 2 codieren.
 </div>
 <div style="height: 15px;"></div>
 
-> [!TIP] 🔍  **Erster Durchgang**
-> **Der gesamte Text wird Zeile für Zeile durchgearbeitet.**
+> [!TIP] 🔍  **Erster Durchgang des gesamten Datenmaterials**
+> **Das gesamte Datenmaterial Kodiereinheit für Kodiereinheit durchgearbeitet.**
 
 > [!NOTE] 🏷️ **Zuordnung**
 > **Relevante Stellen (Kodiereinheiten) werden den passenden Hauptkategorien zugewiesen.**<br>
-> <span style="background:#a6cee3;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Autonomie</span><span style="background:#fdbf6f;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Kompetenzerleben</span><span style="background:#b2df8a;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Soziale Eingebundenheit</span>
+> <span style="background:#a6cee3;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Autonomieerleben</span><span style="background:#fdbf6f;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Kompetenzerleben</span><span style="background:#b2df8a;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Erleben sozialer Eingebundenheit</span>
 
-<details><summary>⚙️ MAXQDA</summary> <div style="background: #ebf4ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**In MAXQDA kann eine erste Kodierung beispielsweise so aussehen:**
+<details><summary>⚙️ MAXQDA</summary> <div style="background: #ebf4ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**In MAXQDA kann eine Kodierung beispielsweise so aussehen:**
 </div>
 <div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><img src="https://raw.githubusercontent.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/main/img/CodierungHK.png"></div>
 <div style="background: #ebf4ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">
