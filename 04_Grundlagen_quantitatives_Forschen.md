@@ -2827,4 +2827,3 @@ Als nächstes wollen wir herausfinden, wie wir die Daten nicht nur <b>deskriptiv
 * Stevens, S. S. (1946). On the theory of scales of measurement. <i>Science, 103</i>(2684), 677–680. DOI: 10.1126/science.103.2684.677
 * Terry, P. C., Karageorghis, C. I., Curran, M. L., Martin, O. V. & Parsons-Smith, R. L. (2020). Effects of music in exercise and sport: A meta-analytic review. <i>Psychological Bulletin, 146</i>(2), 91–117. DOI:/10.1037/bul0000216
 
-
