@@ -600,7 +600,6 @@ Eine **Kategorie** ist das Ergebnis der Zuordnung bzw. Klassifizierung von Texts
   </blockquote>
 </div>
 
----
 
 ### Deduktive vs. induktive Kategorienbildung
 
@@ -629,14 +628,49 @@ Kategorien entstehen nicht einfach „aus dem Nichts“. In der qualitativen Inh
 > **Induktiv** = materialgeleitet *aus den Daten heraus entwickeln*. 
 > In der Praxis greifen beide Strategien oft ineinander, sodass eine ***deduktiv-induktive Kategorienbildung*** stattfindet.
 
+### Der Kodierleitfaden
+
+<!-- class="animate__animated animate__fadeIn" -->
+Während das **Kategoriensystem** die Gesamtstruktur der Kategorien abbildet, legt der **Kodierleitfaden** fest, wie jede einzelne Kategorie im Material anzuwenden ist. Er macht die Auswertung für andere nachvollziehbar und maximiert die Trennschärfe von Kategorien beim Codieren (Kuckartz, 2018; Kuckartz & Rädiker, 2022).
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 15px; margin: 20px 0;">
+
+  <div class="animate__animated animate__fadeInLeft" style="background: #f8fafc; border: 1px solid #cbd5e1; padding: 15px; border-radius: 10px;">
+    <strong style="display: block; margin-bottom: 6px; color: #2b6cb0;">📝 Inhaltliche Kategorienbeschreibung</strong>
+    <span style="font-size: 0.9em; color: #334155;">Umschreibt inhaltlich, was unter der Kategorie verstanden wird und welche Textstellen bzw. Sinneinheiten dazugehören (bei deduktiven Kategorien mit theoretischer Anbindung).</span>
+  </div>
+
+  <div class="animate__animated animate__fadeInLeft" style="animation-delay: 0.3s; background: #f8fafc; border: 1px solid #cbd5e1; padding: 15px; border-radius: 10px;">
+    <strong style="display: block; margin-bottom: 6px; color: #2b6cb0;">⚖️ Kodierregel</strong>
+    <span style="font-size: 0.9em; color: #334155;">"*Kategorie xy* wird codiert, wenn..."</span>
+  </div>
+
+  <div class="animate__animated animate__fadeInLeft" style="animation-delay: 0.6s; background: #f8fafc; border: 1px solid #cbd5e1; padding: 15px; border-radius: 10px;">
+    <strong style="display: block; margin-bottom: 6px; color: #2b6cb0;">📌 Ankerbeispiele</strong>
+    <span style="font-size: 0.9em; color: #334155;">Typische, besonders treffende Originalstellen aus dem Material, die veranschaulichen, wie eine Kategorie konkret aussieht.</span>
+  </div>
+
+  <div class="animate__animated animate__fadeInLeft" style="animation-delay: 0.9s; background: #f8fafc; border: 1px solid #cbd5e1; padding: 15px; border-radius: 10px;">
+    <strong style="display: block; margin-bottom: 6px; color: #2b6cb0;">❌ Abgrenzung zu anderen Kategorien (optional)</strong>
+    <span style="font-size: 0.9em; color: #334155;">"Die *Kategorie xy* wird nicht codiert, wenn ... sondern in dem Fall wird *Kategorie yz* verwendet."</span>
+  </div>
+
+</div>
+
+<!-- class="animate__animated animate__fadeInUp" -->
+> **Praxistipp für Studium & Forschung:** Gerade bei induktiv entwickelten Subkategorien und im zweiten Codierdurchlauf hilft ein gepflegter Kodierleitfaden dabei, Entscheidungen konsistent zu halten und dient später im Methodenteil oder Anhang als transparenter Beleg für das Vorgehen.
+
 ### Methodische Begriffe
 
 | Begriff | Definition & Bedeutung im Forschungsprozess |
 | :--- | :--- |
 | **Kategorie** | Ergebnis der Klassifizierung von Einheiten (Aussagen, Handlungen, Ideen). Kann sich auf *Fakten*, *Themen*, *Evaluationen* oder *Analysen* beziehen. |
-| **Kategoriensystem** | Gesamtheit aller definierten Kategorien, geordnet als hierarchischer Baum, Liste oder Netzwerk. [coding frame]|
+| **Kategoriensystem** | Gesamtheit aller definierten Kategorien, geordnet als hierarchischer Baum, Liste oder Netzwerk [coding frame]. |
+| **Deduktiv** | Theorie-, fragestellungs- oder leitfadengeleitete Ableitung von Kategorien *vorab* (a priori), abhängig von dem theoretischen Hintegrund und unabhängig vom konkreten Textmaterial. |
+| **Induktiv** | Materialgeleitete Entwicklung von Kategorien *aus den Daten heraus* während der Auseinandersetzung mit dem Material, unabhängig vom theoretischen Hintergrund und abhängig vom Datenmaterial. |
 | **Codieren** | Der Prozess des Analysierens, Benennens, Zuordnens und theoretischen Einordnens von Textstellen. |
-| **Kodiereinheit** | Ein konkretes Textsegment, das codiert wird. Muss so gewählt sein, dass es auch ausserhalb des Kontextes verständlich bleibt. |
+| **Kodiereinheit** | Ein konkretes Textsegment, das codiert wird. Muss so gewählt sein, dass es auch außerhalb des Kontextes verständlich bleibt. |
+| **Kodierleitfaden** | Systematische Dokumentation der Kategorien (z. B. mit inhaltlicher Beschreibung, Ankerbeispielen und ggf. Kodierregeln), um das Codieren nachvollziehbar und regelgeleitet zu steuern. |
 | **Memo** | Schriftliches Festhalten von Gedanken, Ideen, Vermutungen und Interpretationsansätzen während der Analyse (wie digitale Post-its). |
 
 ---
