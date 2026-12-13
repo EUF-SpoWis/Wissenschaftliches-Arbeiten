@@ -201,7 +201,7 @@ Kategorien entstehen nicht einfach „aus dem Nichts“. In der qualitativen Inh
 
 ---
 
-## Der Forschungszyklus nach Kuckartz (2016)
+## Der Forschungszyklus nach Kuckartz (2018)
 
 <div lang="de" style="margin: 1.5em 0; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; color: #253446;">
   <svg viewBox="0 0 820 620" width="100%" style="max-width: 820px; height: auto; display: block; margin: 0 auto;" role="img" aria-label="7-stufiger Forschungszyklus nach Kuckartz im Kreis mit gestricheltem Pfeil von Schritt 7 zu Schritt 1">
@@ -220,7 +220,7 @@ Kategorien entstehen nicht einfach „aus dem Nichts“. In der qualitativen Inh
     <!-- Zentrum -->
     <circle cx="410" cy="310" r="78" fill="#f0f7ff" stroke="#90cdf4" stroke-width="2" />
     <text x="410" y="303" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a5f">Forschungszyklus</text>
-    <text x="410" y="323" text-anchor="middle" font-size="12" fill="#3b6998">Kuckartz (2016)</text>
+    <text x="410" y="323" text-anchor="middle" font-size="12" fill="#3b6998">Kuckartz (2018)</text>
 
     <!-- Schritt 01 (oben) -->
     <g transform="translate(320, 42)">
