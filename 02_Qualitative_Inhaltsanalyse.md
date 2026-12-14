@@ -37,17 +37,26 @@ link: https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 
 <section>
 - **Qualitativer Forschungsprozess**
-        - ....
 - **Transkription**
-        - ....
-- **Qualitative Inhaltsanalyse**
-        - ....
-- **Forschungszyklus**
-        - ....
+        - Transkriptionsregeln
+        - KI-gestützte Transkription
+- **Grundlagen der Qualitativen Inhaltsanalyse**
+        - Kerneigenschaften des Verfahrens
+        - Kategorien
+        - Deduktive vs. induktive Kategorienbildung
+        - Der Kodierleitfaden
+        - Methodische Begriffe
+- **Forschungszyklus nach Kuckartz (2018)**
+        - 1. Initiierende Textarbeit
+        - 2. Entwickeln thematischer Hauptkategorien
+        - 3. Codieren des gesamten Materials mit Hauptkategorien
+        - 4. Bündelung der codierten Textstellen
+        - 5. Induktives Bestimmen von Subkategorien am Material
+        - 6. Zweites Codieren des kompletten Materials
+        - 7. Kategorienbasierte Auswertung & Interpretation
 - **Weitere Auswertungsschritte**
-        - .....
 - **Check-up**
-        - ....
+- **Literatur**
 </section>
 
 ## Lesehinweise für den Kurs
@@ -2338,6 +2347,8 @@ In welchem Schritt des Forschungszyklus nach Kuckartz werden die **Subkategorien
 </section>
 
 ## Literatur
+
+wird nächste Woche noch final befüllt:)
 
 Dresing, T., & Pehl, T. (2024) Praxisbuch Interview, Transkription & Analyse. Anleitungen und Regelsysteme für qualitativ Forschende. 9. Auflage. Marburg: Eigenverlag.
 
