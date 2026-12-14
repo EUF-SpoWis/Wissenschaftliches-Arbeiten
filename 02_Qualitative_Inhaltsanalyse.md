@@ -1541,7 +1541,6 @@ init(40);
 
 <div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
 Hier siehst du das gesamte Interview mit den Codierungen entlang der drei **Hauptkategorien**.
-<p>**Aufgabe:** Mache dich mit der Codierung vertraut und finde anschließend für jede Hauptkategorie eine passendes Ankerzitat</p>
 </div>
 <div style="height: 15px;"></div>
 <div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem;">
@@ -1936,27 +1935,6 @@ function init(tries){
 init(40);
 </script>
 
-<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">**✏️Trage hier deine Ankerzitate ein. Vergiss nicht die Zeilenangabe!**
-</div>
-
-| Kategorie | Ankerzitat |
-| :--- |:--- |
-| **K1 Autonomie** | <textarea rows="2" style="width:100%;"></textarea> |
-| **K2 Kompetenzerleben** | <textarea rows="3" style="width:100%;"></textarea> |
-| **K3 Soziale Eingebundenheit** | <textarea rows="4" style="width:100%;"></textarea> |
-
-<details>
-<summary><b>👉 Muster-Vorschlag</b></summary>
-
-| Kategorie | Ankerzitat |
-| :--- |:--- |
-| **K1 Autonomie** | "Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag'. Da kann man dann nichts machen, schon doof." (Z. 18) |
-| **K2 Kompetenzerleben** | "Wenn das so schnell geht alles und ich nicht mitkomme, dann nervt das schon. Also ich fühle mich dann einfach schlecht, weil ich es nicht hinkriege, obwohl ich mich anstrenge. Und es stresst halt auch, wenn man so hektisch hin- und her rennen muss (--), also find’ ich." (Z. 46)|
-| **K3 Soziale Eingebundenheit** | "Wir sind halt eine coole Gruppe. Also ich mag die meisten richtig gerne und wir machen auch manchmal sogar so auch was zusammen in der Freizeit. Das Training macht mit denen gleich zehn Mal mehr Spaß!" (Z. 69) |
-
-</details>
-
-
 ### Schritt 5: Induktives Bestimmen von Subkategorien am Material
 
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
@@ -2010,7 +1988,7 @@ init(40);
 <span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f78b4; border-radius: 12px; padding: 0.4rem 1rem;">**K1.2 Fremdbestimmung und fehlender Einfluss** </span>
 <div style="height: 15px;"></div>
 
-- **Codierregel**: Fremdbestimmung und fehlender Einfluss sind Momente sowie Strukturen im Training sowie in dessen Kontext, in denen und bei denen die teilnehmenden Kinder nicht selbst mitgestalten können. Für sie werden sowohl individuelle oder strukturelle Entscheidungen von anderen (z.B. den Trainierenden) getroffen.
+- **Definition**: Fremdbestimmung und fehlender Einfluss sind Momente sowie Strukturen im Training sowie in dessen Kontext, in denen und bei denen die teilnehmenden Kinder nicht selbst mitgestalten können. Für sie werden sowohl individuelle oder strukturelle Entscheidungen von anderen (z.B. den Trainierenden) getroffen.
 - **Codierregel**: Codiere alle Aussagen, in denen das Kind beschreibt, dass andere über Inhalte und Abläufe bestimmen, ohne dass es mitentscheiden kann, oder in denen es sich mehr Mitsprache wünscht.
 - **Ankerzitat:** *"Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen, schon doof."* (Z. 18)
 
@@ -2068,12 +2046,12 @@ Das Thema **„Sinn und Begründung"** kommt nur in dieser einen Stelle vor. Fü
 
 <details><summary>✍🏻 **Im Codierleitfaden**</summary>
 
-| Subkategorie | Codierregel | Ankerbeispiel |
-|---|---|---|
-| **K1.1 Wahl- und Mitbestimmungsmöglichkeiten** | Codiere alle Aussagen, in denen das Kind beschreibt, dass es etwas auswählen, abstimmen oder selbst entscheiden darf. | Wenn wir da so die Wahl haben, so zwischen Pritschen und Baggern zum Beispiel auch, ähm (.) dann ist das alles ein bisschen entspannter. Ich kann dann halt das machen, was mir am meisten Spaß macht, also Pritsche ich dann oft. (Z. 24) | 
-| **K1.2 Fremdbestimmung und fehlender Einfluss** | Codiere alle Aussagen, in denen das Kind beschreibt, dass andere über Inhalte und Abläufe bestimmen, ohne dass es mitentscheiden kann, oder in denen es sich mehr Mitsprache wünscht. | "Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘. Da kann man dann nichts machen, schon doof. (Z. 18) |
-| **K2.1 Passung der Anforderungen** | Codiere alle Aussagen, in denen das Kind beschreibt, dass Schwierigkeit, Tempo oder Umfang einer Übung zu schwer, zu leicht oder genau passend sind. | "Wenn das so schnell geht alles und ich nicht mitkomme, dann nervt das schon. Also ich fühle mich dann einfach schlecht, weil ich es nicht hinkriege, obwohl ich mich anstrenge. Und es stresst halt auch, wenn man so hektisch hin- und her rennen muss (--), also find’ ich." (Z. 46) |
-| **K2.2 Rückmeldung** | Codiere alle Aussagen, in denen das Kind beschreibt, wie der Trainer Leistung, Fehler oder Technik lobt, korrigiert, kommentiert oder erklärt. | "Ja, letztens, da hat er erklärt, warum wir beim Aufschlag die Füße so hinstellen müssen, wegen dem Gleichgewicht und so. Das hab’ ich dann gerne gemacht, weil ich verstanden habe, warum und es dann auch echt besser gemacht habe." (Z. 30) |
+| Subkategorie | Definition | Codierregel | Ankerbeispiel |
+|---|---|---|---|
+| **K1.1 Wahl- und Mitbestimmungsmöglichkeiten** | Wahl- und Mitbestimmungsmöglichkeiten sind Momente sowie Strukturen im Training sowie in dessen Kontext, in denen und durch die die teilnehmenden Kinder selbst mitgestalten können. Ihnen werden sowohl individuelle als auch strukturelle Entscheidungen übertragen. | Codiere alle Aussagen, in denen das Kind beschreibt, dass es etwas auswählen, abstimmen oder selbst entscheiden darf. | Wenn wir da so die Wahl haben, so zwischen Pritschen und Baggern zum Beispiel auch, ähm (.) dann ist das alles ein bisschen entspannter. Ich kann dann halt das machen, was mir am meisten Spaß macht, also Pritsche ich dann oft. (Z. 24) | 
+| **K1.2 Fremdbestimmung und fehlender Einfluss** | Fremdbestimmung und fehlender Einfluss sind Momente sowie Strukturen im Training sowie in dessen Kontext, in denen und bei denen die teilnehmenden Kinder nicht selbst mitgestalten können. Für sie werden sowohl individuelle oder strukturelle Entscheidungen von anderen (z.B. den Trainierenden) getroffen. | Codiere alle Aussagen, in denen das Kind beschreibt, dass andere über Inhalte und Abläufe bestimmen, ohne dass es mitentscheiden kann, oder in denen es sich mehr Mitsprache wünscht. | "Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘. Da kann man dann nichts machen, schon doof. (Z. 18) |
+| **K2.1 Passung der Anforderungen** | Passung der Anforderungen beschreibt, dass die Anforderungen, die z.B. eine Aufgabenstellung oder Übung im Training beinhalten, ein für das individuelle Kind angemessenes Anforderungsniveau haben. Dies umfasst also die inhaltliche Ebene sowie die organisationale Ebene der Übungen, Aufgaben und Anforderungen im Training. | Codiere alle Aussagen, in denen das Kind beschreibt, dass Schwierigkeit, Tempo oder Umfang einer Übung zu schwer, zu leicht oder genau passend sind. | "Wenn das so schnell geht alles und ich nicht mitkomme, dann nervt das schon. Also ich fühle mich dann einfach schlecht, weil ich es nicht hinkriege, obwohl ich mich anstrenge. Und es stresst halt auch, wenn man so hektisch hin- und her rennen muss (--), also find’ ich." (Z. 46) |
+| **K2.2 Rückmeldung** | Rückmeldungen umfassen jegliches Feedback (verbal und nonverbal; von den Trainierenden, den Peers oder den Eltern/Significant Others), die das Kind im Training selbst sowie im Kontext des Trainings (inkl. Wettkämpfe, Gespräche über die Sportart) erhält. | Codiere alle Aussagen, in denen das Kind beschreibt, wie der Trainer Leistung, Fehler oder Technik lobt, korrigiert, kommentiert oder erklärt. | "Ja, letztens, da hat er erklärt, warum wir beim Aufschlag die Füße so hinstellen müssen, wegen dem Gleichgewicht und so. Das hab’ ich dann gerne gemacht, weil ich verstanden habe, warum und es dann auch echt besser gemacht habe." (Z. 30) |
 
 </details>
 
@@ -2161,9 +2139,138 @@ Solche Fälle sind normal. Wichtig ist, dass du begründen kannst, welchen Schwe
   - Ankerzitate als Belege einbinden und wissenschaftlich interpretieren.
   - Rückbindung der Befunde an den aktuellen Forschungsstand und die ursprüngliche Forschungsfrage.
 
+<!-- class="animate__animated animate__fadeIn" -->
+Ein gut geführter **Codierleitfaden** ist bereits die halbe Miete für das finale Aufschreiben der Ergebnisse: Durch Definitionen, Codierregeln und Ankerbeispiele liegen schon zentrale Textbausteine vor, die nun in eine typische Struktur für das Ergebniskapitel einer qualitativen Arbeit überführt werden.
+
+<div style="background: #f8fafc; border-left: 4px solid #3182ce; border-radius: 0 10px 10px 0; padding: 1rem 1.3rem; margin: 1.1rem 0;">
+  <div style="font-size: 0.92em; font-weight: 700; color: #1e3a5f; margin-bottom: 0.5rem;">🗂️ Typischer Aufbau eines qualitativen Ergebniskapitels</div>
+  <p style="margin: 0 0 0.6rem 0; font-size: 0.9em; color: #334155;">
+    Zunächst wird das Kategoriensystem (Haupt- und Subkategorien) in einer übersichtlichen Abbildung dargestellt, die eine Antwort auf die Forschungsfrage strukturiert. Danach folgt die erste Hauptkategorie mit einer kurzen Beschreibung und darunter nacheinander jede Subkategorie nach dem Schema <strong>Beschreibung → Ankerzitat → Interpretation</strong> – anschließend genauso mit der zweiten und weiteren Hauptkategorien:
+  </p>
+  <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.88em; color: #2d3748; line-height: 1.55;">
+    <li><strong>4. Ergebnisse</strong> <em>[kurze Nennung aller Hauptkategorien, ggf. Wiederholung der Forschungsfrage und Verweis auf die Übersichtsabbildung]</em></li>
+    <li><strong>4.1 Hauptkategorie 1</strong> <em>[Beschreibung von HK1]</em></li>
+    <li><strong>4.1.1 Subkategorie 1.1</strong> <em>[Beschreibung, Ankerzitat, Interpretation]</em></li>
+    <li><strong>4.1.2 Subkategorie 1.2</strong> <em>[Beschreibung, Ankerzitat, Interpretation]</em> …</li>
+    <li><strong>4.2 Hauptkategorie 2</strong> <em>[Beschreibung von HK2]</em></li>
+    <li><strong>4.2.1 Subkategorie 2.1</strong> <em>[Beschreibung, Ankerzitat, Interpretation]</em></li>
+    <li><strong>4.2.2 Subkategorie 2.2</strong> <em>[Beschreibung, Ankerzitat, Interpretation]</em> …</li>
+  </ul>
+</div>
+
+<!-- class="animate__animated animate__fadeInUp" -->
+> **Ergebnisse vs. Diskussion – zwei gängige Wege:** In wissenschaftlichen Arbeiten wird unterschiedlich gehandhabt, ob der Vergleich mit dem theoretischen Forschungsstand und die weiterführende Diskussion bereits direkt in das Ergebniskapitel integriert werden oder erst im Diskussionskapitel erfolgen. Für beide Vorgehensweisen gibt es gute Argumente (z. B. Lesefluss und unmittelbare Einordnung vs. klare Trennung von empirischem Befund und theoretischer Deutung). Entscheidend ist weniger, welchen Weg du wählst, sondern dass du dich bewusst festlegst und **stringent bei deiner Entscheidung bleibst**.
+
 #### Das Beispielinterview
 
-wird noch entwickelt
+<div style="height: 15px;"></div>
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+❓ Unsere Forschungsfrage<br>
+Welche Bedingungen und Handlungen erleben Kinder im Training als motivationsfördernd?
+</div>
+
+
+##### Unser finaler Codierleitfaden
+
+| Kategorie | Subkategorie | Definition | Codierregel | Ankerbeispiel |
+|---|---|---|---|---|
+| **K1 Autonomieerleben** | **K1.1 Wahl- und Mitbestimmungsmöglichkeiten** | Wahl- und Mitbestimmungsmöglichkeiten sind Momente sowie Strukturen im Training sowie in dessen Kontext, in denen und durch die die teilnehmenden Kinder selbst mitgestalten können. Ihnen werden sowohl individuelle als auch strukturelle Entscheidungen übertragen. | Codiere alle Aussagen, in denen das Kind beschreibt, dass es etwas auswählen, abstimmen oder selbst entscheiden darf. | Wenn wir da so die Wahl haben, so zwischen Pritschen und Baggern zum Beispiel auch, ähm (.) dann ist das alles ein bisschen entspannter. Ich kann dann halt das machen, was mir am meisten Spaß macht, also Pritsche ich dann oft. (Z. 24) | 
+| **K1 Autonomieerleben** | **K1.2 Fremdbestimmung und fehlender Einfluss** | Fremdbestimmung und fehlender Einfluss sind Momente sowie Strukturen im Training sowie in dessen Kontext, in denen und bei denen die teilnehmenden Kinder nicht selbst mitgestalten können. Für sie werden sowohl individuelle oder strukturelle Entscheidungen von anderen (z.B. den Trainierenden) getroffen. | Codiere alle Aussagen, in denen das Kind beschreibt, dass andere über Inhalte und Abläufe bestimmen, ohne dass es mitentscheiden kann, oder in denen es sich mehr Mitsprache wünscht. | "Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘. Da kann man dann nichts machen, schon doof. (Z. 18) |
+| **K2 Kompetenzerleben** | **K2.1 Passung der Anforderungen** | Passung der Anforderungen beschreibt, dass die Anforderungen, die z.B. eine Aufgabenstellung oder Übung im Training beinhalten, ein für das individuelle Kind angemessenes Anforderungsniveau haben. Dies umfasst also die inhaltliche Ebene sowie die organisationale Ebene der Übungen, Aufgaben und Anforderungen im Training. | Codiere alle Aussagen, in denen das Kind beschreibt, dass Schwierigkeit, Tempo oder Umfang einer Übung zu schwer, zu leicht oder genau passend sind. | "Wenn das so schnell geht alles und ich nicht mitkomme, dann nervt das schon. Also ich fühle mich dann einfach schlecht, weil ich es nicht hinkriege, obwohl ich mich anstrenge. Und es stresst halt auch, wenn man so hektisch hin- und her rennen muss (--), also find’ ich." (Z. 46) |
+| **K2 Kompetenzerleben** | **K2.2 Rückmeldung** | Rückmeldungen umfassen jegliches Feedback (verbal und nonverbal; von den Trainierenden, den Peers oder den Eltern/Significant Others), die das Kind im Training selbst sowie im Kontext des Trainings (inkl. Wettkämpfe, Gespräche über die Sportart) erhält. | Codiere alle Aussagen, in denen das Kind beschreibt, wie der Trainer Leistung, Fehler oder Technik lobt, korrigiert, kommentiert oder erklärt. | "Ja, letztens, da hat er erklärt, warum wir beim Aufschlag die Füße so hinstellen müssen, wegen dem Gleichgewicht und so. Das hab’ ich dann gerne gemacht, weil ich verstanden habe, warum und es dann auch echt besser gemacht habe." (Z. 30) |
+| **K3 Erleben sozialer Eingebundenheit** | **K3.1 Zugehörigkeit und Gruppenklima** | Zugehörigkeit und Gruppenklima umfasst die Atmosphäre sowie die Stimmung des soozialen Miteinanders im Training. | Codiere alle Aussagen, in denen das Kind beschreibt, ob es zur Gruppe dazugehört, wie die Stimmung im Team ist und ob Team oder Trainer es anerkennen, beachten oder sich ihm persönlich zuwenden. | „Die haben mich richtig mit einbezogen und mir die Bälle zugespielt, das war irgendwie schön.“ (Z. 87) |
+| **K3 Erleben sozialer Eingebundenheit** | **K3.2 Unterstützung** | Unterstützung umfasst ein zugewandtes und nicht-zugewandtes Verhalten der Trainierenden sowie der Mittrainierenden gegenüber dem interviewten Kind im Training. dies kann helfend oder hindernd sein. | Codiere alle Aussagen, in denen das Kind beschreibt, dass Mitspielende ihm helfen, Tipps oder Zuspruch geben, oder dass es selbst anderen hilft. | „Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch und man fühlt sich viel besser danach." (Z. 83) |
+| **K3 Erleben sozialer Eingebundenheit** | **K3.3 Wertschätzung und Beziehungen** | Wertschätzung und Beziehungen umfasst das Verhalten der Trainierenden sowie der Mittrainierenden gegenüber dem interviewten Kind, welches sich auf die soziale Beziehung zwischen ihnen bezieht. | Kodiere alle Aussagen, in denen das Kind beschreibt, dass Team oder Trainer es anerkennen, beachten oder sich ihm persönlich zuwenden. | „MEGA gut, also da fühlt man sich schon irgendwie wichtig so für’s Team auch. Ich wollte direkt noch viel besser spielen!" (Z. 79) |
+
+##### Übersichtsabbildung der Kategorien zur Forschungsfrage
+
+<div lang="de" style="margin: 1.5em 0; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;">
+  <svg viewBox="0 0 860 410" width="100%" style="max-width: 860px; height: auto; display: block; margin: 0 auto;" role="img" aria-label="Übersicht der Haupt- und Subkategorien zur Forschungsfrage: Welche Bedingungen und Handlungen erleben Kinder im Training als motivationsfördernd?">
+    <!-- Forschungsfrage oben -->
+    <rect x="70" y="14" width="720" height="62" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2" />
+    <text x="430" y="36" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">FORSCHUNGSFRAGE</text>
+    <text x="430" y="57" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">„Welche Bedingungen und Handlungen erleben Kinder im Training als motivationsfördernd?“</text>
+
+    <!-- Verbindungslinien von Forschungsfrage zu K1, K2, K3 -->
+    <line x1="430" y1="76" x2="430" y2="102" stroke="#94a3b8" stroke-width="2" />
+    <line x1="155" y1="102" x2="705" y2="102" stroke="#94a3b8" stroke-width="2" />
+    <line x1="155" y1="102" x2="155" y2="122" stroke="#94a3b8" stroke-width="2" />
+    <line x1="430" y1="102" x2="430" y2="122" stroke="#94a3b8" stroke-width="2" />
+    <line x1="705" y1="102" x2="705" y2="122" stroke="#94a3b8" stroke-width="2" />
+
+    <!-- K1 Autonomieerleben -->
+    <rect x="30" y="122" width="250" height="44" rx="10" fill="#2b6cb0" />
+    <text x="155" y="149" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">K1 Autonomieerleben</text>
+    <line x1="155" y1="166" x2="155" y2="275" stroke="#93c5fd" stroke-width="2" />
+
+    <line x1="155" y1="205" x2="173" y2="205" stroke="#93c5fd" stroke-width="2" />
+    <rect x="173" y="182" width="107" height="46" rx="8" fill="#f0f7ff" stroke="#60a5fa" stroke-width="1.5" />
+    <text x="226" y="201" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">K1.1 Wahl- &amp;</text>
+    <text x="226" y="215" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">Mitbestimmung</text>
+
+    <line x1="155" y1="262" x2="173" y2="262" stroke="#93c5fd" stroke-width="2" />
+    <rect x="173" y="239" width="107" height="46" rx="8" fill="#f0f7ff" stroke="#60a5fa" stroke-width="1.5" />
+    <text x="226" y="258" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">K1.2 Fremdbestim-</text>
+    <text x="226" y="272" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">mung &amp; Einfluss</text>
+
+    <!-- K2 Kompetenzerleben -->
+    <rect x="305" y="122" width="250" height="44" rx="10" fill="#2b6cb0" />
+    <text x="430" y="149" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">K2 Kompetenzerleben</text>
+    <line x1="430" y1="166" x2="430" y2="275" stroke="#93c5fd" stroke-width="2" />
+
+    <line x1="430" y1="205" x2="448" y2="205" stroke="#93c5fd" stroke-width="2" />
+    <rect x="448" y="182" width="107" height="46" rx="8" fill="#f0f7ff" stroke="#60a5fa" stroke-width="1.5" />
+    <text x="501" y="201" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">K2.1 Passung der</text>
+    <text x="501" y="215" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">Anforderungen</text>
+
+    <line x1="430" y1="262" x2="448" y2="262" stroke="#93c5fd" stroke-width="2" />
+    <rect x="448" y="239" width="107" height="46" rx="8" fill="#f0f7ff" stroke="#60a5fa" stroke-width="1.5" />
+    <text x="501" y="258" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">K2.2 Rückmeldung</text>
+    <text x="501" y="272" text-anchor="middle" font-size="10.5" fill="#3b6998">(Feedback)</text>
+
+    <!-- K3 Soziale Eingebundenheit -->
+    <rect x="580" y="122" width="250" height="44" rx="10" fill="#2b6cb0" />
+    <text x="705" y="149" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">K3 Soziale Eingebundenheit</text>
+    <line x1="705" y1="166" x2="705" y2="332" stroke="#93c5fd" stroke-width="2" />
+
+    <line x1="705" y1="205" x2="723" y2="205" stroke="#93c5fd" stroke-width="2" />
+    <rect x="723" y="182" width="107" height="46" rx="8" fill="#f0f7ff" stroke="#60a5fa" stroke-width="1.5" />
+    <text x="776" y="201" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">K3.1 Zugehörigkeit</text>
+    <text x="776" y="215" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">&amp; Gruppenklima</text>
+
+    <line x1="705" y1="262" x2="723" y2="262" stroke="#93c5fd" stroke-width="2" />
+    <rect x="723" y="239" width="107" height="46" rx="8" fill="#f0f7ff" stroke="#60a5fa" stroke-width="1.5" />
+    <text x="776" y="258" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">K3.2 Unterstützung</text>
+    <text x="776" y="272" text-anchor="middle" font-size="10.5" fill="#3b6998">(Peers / Leitung)</text>
+
+    <line x1="705" y1="319" x2="723" y2="319" stroke="#93c5fd" stroke-width="2" />
+    <rect x="723" y="296" width="107" height="46" rx="8" fill="#f0f7ff" stroke="#60a5fa" stroke-width="1.5" />
+    <text x="776" y="315" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">K3.3 Wertschätzung</text>
+    <text x="776" y="329" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">&amp; Beziehungen</text>
+
+    <!-- Fußnote zur Einordnung -->
+    <text x="430" y="388" text-anchor="middle" font-size="11.5" fill="#475569">Ermöglichende und hemmende Bedingungen bzw. Handlungen im Training wirken auf drei zentrale Erlebensbereiche.</text>
+  </svg>
+</div>
+
+##### Beispiel: Aufschreiben einer Subkategorie im Ergebnisteil
+
+<div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 1.2rem 1.4rem; margin: 1rem 0;">
+  <div style="font-size: 0.82em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #2b6cb0; margin-bottom: 0.5rem;">Beispiel für den Textaufbau im Ergebniskapitel (mit Belassen des Vergleichs mit dem theoretischen Hintergrund ausschließlich in der Diskussion)</div>
+  <h6 style="margin: 0 0 0.75rem 0; font-size: 1em; color: #0f172a;">4.1.1 Wahl- und Mitbestimmungsmöglichkeiten (K1.1)</h6>
+
+  <p style="margin: 0 0 0.7rem 0; font-size: 0.92em; color: #334155; line-height: 1.6;">
+    <strong>Beschreibung:</strong> Die Subkategorie <em>Wahl- und Mitbestimmungsmöglichkeiten</em> umfasst Trainingsmomente und -strukturen, in denen das befragte Kind selbst auswählen, abstimmen oder mitgestalten kann sowohl bei einzelnen Übungselementen als auch bei der Gestaltung des Trainingsablaufs. Die Kinder beschreiben solche Momente als motivationsfördernd, wie folgendes Ankerzitat verdeutlichen soll:
+  </p>
+
+  <blockquote style="margin: 0 0 0.7rem 0; padding: 0.65rem 1rem; background: #f8fafc; border-left: 3px solid #2b6cb0; border-radius: 0 6px 6px 0; font-size: 0.9em; color: #1e293b; line-height: 1.55;">
+    „Wenn wir da so die Wahl haben, so zwischen Pritschen und Baggern zum Beispiel auch, ähm (.) dann ist das alles ein bisschen entspannter. Ich kann dann halt das machen, was mir am meisten Spaß macht, also Pritsche ich dann oft.“ (Z. 24)
+  </blockquote>
+
+  <p style="margin: 0; font-size: 0.92em; color: #334155; line-height: 1.6;">
+     Die Aussage zeigt, dass Wahlmöglichkeiten in der Übungsauswahl von dem Kind mit einer geringeren Anspannung („ein bisschen entspannter“) und unmittelbarer Freude („was mir am meisten Spaß macht“) verknüpft werden. Indem das Kind selbst entscheiden kann, welche Technik es bevorzugt übt, entsteht eine positive emotionale Färbung der Trainingssituation, die das freiwillige Dranbleiben an der Aufgabe stützt. <em>(Hinweis: Die theoretische Rückbindung an die Selbstbestimmungstheorie und den Forschungsstand erfolgt hier erst im anschließenden Diskussionskapitel.)</em>
+  </p>
+</div>
 
 ---
 
@@ -2235,3 +2342,25 @@ In welchem Schritt des Forschungszyklus nach Kuckartz werden die **Subkategorien
 Dresing, T., & Pehl, T. (2024) Praxisbuch Interview, Transkription & Analyse. Anleitungen und Regelsysteme für qualitativ Forschende. 9. Auflage. Marburg: Eigenverlag.
 
 Kuckartz, U., & Rädiker, S. (2022). Qualitative Inhaltsanalyse: Methoden, Praxis, Computerunterstützung (5. Aufl.). Beltz Juventa.
+
+## Gelöschtes
+
+<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">**✏️Trage hier deine Ankerzitate ein. Vergiss nicht die Zeilenangabe!**
+</div>
+
+| Kategorie | Ankerzitat |
+| :--- |:--- |
+| **K1 Autonomie** | <textarea rows="2" style="width:100%;"></textarea> |
+| **K2 Kompetenzerleben** | <textarea rows="3" style="width:100%;"></textarea> |
+| **K3 Soziale Eingebundenheit** | <textarea rows="4" style="width:100%;"></textarea> |
+
+<details>
+<summary><b>👉 Muster-Vorschlag</b></summary>
+
+| Kategorie | Ankerzitat |
+| :--- |:--- |
+| **K1 Autonomie** | "Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag'. Da kann man dann nichts machen, schon doof." (Z. 18) |
+| **K2 Kompetenzerleben** | "Wenn das so schnell geht alles und ich nicht mitkomme, dann nervt das schon. Also ich fühle mich dann einfach schlecht, weil ich es nicht hinkriege, obwohl ich mich anstrenge. Und es stresst halt auch, wenn man so hektisch hin- und her rennen muss (--), also find’ ich." (Z. 46)|
+| **K3 Soziale Eingebundenheit** | "Wir sind halt eine coole Gruppe. Also ich mag die meisten richtig gerne und wir machen auch manchmal sogar so auch was zusammen in der Freizeit. Das Training macht mit denen gleich zehn Mal mehr Spaß!" (Z. 69) |
+
+</details>
