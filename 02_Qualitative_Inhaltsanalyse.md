@@ -1270,11 +1270,11 @@ Erfüllt das Codieren im Probelauf die Gütekriterien *nicht*, so kann dies beis
 </div>
 <div style="height: 15px;"></div>
 
-> [!TIP] 🔍  **Erster Durchgang des gesamten Datenmaterials**
+> [!TIP] 🔍  **Das gesamte Datenmaterial durchgehen**
 > **Das gesamte Datenmaterial Kodiereinheit für Kodiereinheit durchgearbeitet.**
 
 > [!NOTE] 🏷️ **Zuordnung**
-> **Relevante Stellen (Kodiereinheiten) werden den passenden Hauptkategorien zugewiesen.**<br>
+> **Relevante Stellen (Kodiereinheiten) den passenden Hauptkategorien zuweisen.**<br>
 > <span style="background:#a6cee3;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Autonomieerleben</span><span style="background:#fdbf6f;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Kompetenzerleben</span><span style="background:#b2df8a;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Erleben sozialer Eingebundenheit</span>
 
 <details><summary>⚙️ MAXQDA</summary> <div style="background: #ebf4ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**In MAXQDA kann eine Kodierung beispielsweise so aussehen:**
@@ -1960,19 +1960,19 @@ init(40);
 ### Schritt 5: Induktives Bestimmen von Subkategorien am Material
 
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 Überleitender Satz ...
+💡 Für jede Hauptkategorie haben wir nun die codierten Stellen zusammengestellt und uns hiervon einen ersten Überblick verschafft. Nun gilt es, diese codierten Einheiten von jeder Hauptkategorie in thematische Subkategorie zu untergliedern, die die Fragestellung beantworten und sich bedeutsam im Datenmaterial zeigen.
 </div>
 
 <div style="height: 15px;"></div>
 
 > [!TIP] 🔍  **Blick ins Material**
-> Aus den gebündelten Textstellen einer Hauptkategorie werden nun **induktiv** (materialnah) Unterkategorien herausgearbeitet.
+> Aus den gebündelten Textstellen einer Hauptkategorie werden nun **induktiv** (materialnah) Subkategorien herausgearbeitet.
 
 > [!NOTE] 🏷️ **Ausdifferenzierung**
 > Relevante Stellen (Kodiereinheiten) werden den passenden Hauptkategorien zugewiesen.<br>
 >   1. Ähnliche Aussagen zusammenfassen. 
 >   2. Subkategorien benennen und definieren.
->   3. Ankerbeispiele (prägnante Zitate) zur Illustration festlegen.
+>   3. Ankerbeispiele (prägnante Zitate) zur Illustration für jede Subkategorie festlegen.
 
 <details><summary>⚙️ MAXQDA</summary> <div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**Entdeckst du eine neue Subkategorie, kannst du sie bei MAXQDA direkt erstellen und der passenden Hauptkategorie zuordnen. Entweder: Modus 'Offenes Codieren' auswählen und Textabschnitt markieren (siehe Beispielvideo)**
 <p> **oder Textabschitt markieren und Tastenkombination Alt + W**</p>
@@ -1982,7 +1982,7 @@ init(40);
 #### Das Beispielinterview 
 
 <div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f3fbf2; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-<span style="font-size: 1.0em;">Unsere ersten beiden Hauptkategorien, **Autonomie** und **Kompetenzerleben** haben den Prozess der induktiven Subkategorienfindung bereits schon durchlaufen. Aus dem Material konnten jeweils **zwei Subkategorien** für sie gefunden werden. Auch diese müssen mit einer **Codierregel und einem Ankerzitat** versehen und dem Codierleitfaden hinzugefügt werden.
+<span style="font-size: 1.0em;">Unsere ersten beiden Hauptkategorien, **Autonomieerleben** und **Kompetenzerleben** haben den Prozess der induktiven Subkategorienfindung bereits schon durchlaufen. Aus dem Material konnten jeweils **zwei Subkategorien** für sie gebildet werden. Auch diese müssen mit einer **Definition, Codierregel und einem Ankerzitat** versehen und dem Codierleitfaden hinzugefügt werden.
 </span>
 
 - Mache dich mit den gefundenen Subkategorien vertraut.
@@ -1991,11 +1991,12 @@ init(40);
 
 <section>
 
-#### <span style="background: linear-gradient(transparent 55%, rgba(17, 46, 177, 0.62) 150%);">Autonomie (K1)</span>.
+#### <span style="background: linear-gradient(transparent 55%, rgba(17, 46, 177, 0.62) 150%);">Autonomieerleben (K1)</span>.
 
 <span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f78b4; border-radius: 12px; padding: 0.4rem 1rem;">**K1.1 Wahl- und Mitbestimmungsmöglichkeiten** </span>
 <div style="height: 15px;"></div>
 
+- **Definition**: Wahl- und Mitbestimmungsmöglichkeiten sind Momente sowie Strukturen im Training sowie in dessen Kontext, in denen und durch die die teilnehmenden Kinder selbst mitgestalten können. Ihnen werden sowohl individuelle als auch strukturelle Entscheidungen übertragen.
 - **Codierregel**: Codiere alle Aussagen, in denen das Kind beschreibt, dass es etwas auswählen, abstimmen oder selbst entscheiden darf.
 - **Ankerzitat:** *"Wenn wir da so die Wahl haben, so zwischen Pritschen und Baggern zum Beispiel auch, ähm (.) dann ist das alles ein bisschen entspannter. Ich kann dann halt das machen, was mir am meisten Spaß macht, also Pritsche ich dann oft."* (Z. 24)
 
@@ -2009,6 +2010,7 @@ init(40);
 <span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f78b4; border-radius: 12px; padding: 0.4rem 1rem;">**K1.2 Fremdbestimmung und fehlender Einfluss** </span>
 <div style="height: 15px;"></div>
 
+- **Codierregel**: Fremdbestimmung und fehlender Einfluss sind Momente sowie Strukturen im Training sowie in dessen Kontext, in denen und bei denen die teilnehmenden Kinder nicht selbst mitgestalten können. Für sie werden sowohl individuelle oder strukturelle Entscheidungen von anderen (z.B. den Trainierenden) getroffen.
 - **Codierregel**: Codiere alle Aussagen, in denen das Kind beschreibt, dass andere über Inhalte und Abläufe bestimmen, ohne dass es mitentscheiden kann, oder in denen es sich mehr Mitsprache wünscht.
 - **Ankerzitat:** *"Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen, schon doof."* (Z. 18)
 
@@ -2037,6 +2039,7 @@ Das Thema **„Sinn und Begründung"** kommt nur in dieser einen Stelle vor. Fü
 <span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #d9730d; border-radius: 12px; padding: 0.4rem 1rem;">**K2.1 Passung der Anforderungen** </span>
 <div style="height: 15px;"></div>
 
+- **Definition:** Passung der Anforderungen beschreibt, dass die Anforderungen, die z.B. eine Aufgabenstellung oder Übung im Training beinhalten, ein für das individuelle Kind angemessenes Anforderungsniveau haben. Dies umfasst also die inhaltliche Ebene sowie die organisationale Ebene der Übungen, Aufgaben und Anforderungen im Training.
 - **Codierregel:** Codiere alle Aussagen, in denen das Kind beschreibt, dass Schwierigkeit, Tempo oder Umfang einer Übung zu schwer, zu leicht oder genau passend sind.
 - **Ankerzitat:** "Wenn das so schnell geht alles und ich nicht mitkomme, dann nervt das schon. Also ich fühle mich dann einfach schlecht, weil ich es nicht hinkriege, obwohl ich mich anstrenge. Und es stresst halt auch, wenn man so hektisch hin- und her rennen muss (--), also find’ ich." (Z. 46)
 
@@ -2050,6 +2053,7 @@ Das Thema **„Sinn und Begründung"** kommt nur in dieser einen Stelle vor. Fü
 <span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #d9730d; border-radius: 12px; padding: 0.4rem 1rem;">**K2.2 Rückmeldung** </span>
 <div style="height: 15px;"></div>
 
+- **Definition:** Rückmeldungen umfassen jegliches Feedback (verbal und nonverbal; von den Trainierenden, den Peers oder den Eltern/Significant Others), die das Kind im Training selbst sowie im Kontext des Trainings (inkl. Wettkämpfe, Gespräche über die Sportart) erhält.
 - **Codierregel:** Codiere alle Aussagen, in denen das Kind beschreibt, wie der Trainer Leistung, Fehler oder Technik lobt, korrigiert, kommentiert oder erklärt.
 - **Ankerzitat:** "Ja, letztens, da hat er erklärt, warum wir beim Aufschlag die Füße so hinstellen müssen, wegen dem Gleichgewicht und so. Das hab’ ich dann gerne gemacht, weil ich verstanden habe, warum und es dann auch echt besser gemacht habe." (Z. 30)
 
@@ -2075,14 +2079,14 @@ Das Thema **„Sinn und Begründung"** kommt nur in dieser einen Stelle vor. Fü
 
 </section>
 
-#### Übung: Soziale Eingebundenheit (K3)
+#### Übung: Erleben sozialer Eingebundenheit (K3)
 
 <div style="border-left: 6px solid rgb(36, 163, 45); background: #f3fbf2; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-<span style="font-size: 1.0em;">Jetzt bist du dran! Die Beträge der Hauptkategorie **Soziale Eingebundenheit** wurden unten bereits nach Gemeinsamkeiten in induktive Subkategorien vorsortiert. Deine Aufgabe:
+<span style="font-size: 1.0em;">Jetzt bist du dran! Die kodierten Einheiten der Hauptkategorie **Erleben sozialer Eingebundenheit** wurden unten bereits nach Gemeinsamkeiten in induktive Subkategorien vorsortiert. Deine Aufgabe:
 </span>
 
-1. Formuliere eine **Codierregel** für die Subkategorie.
-2. Wähle ein **Ankerbeispiel** (mit Zeilennummer).
+1. Formuliere eine **Definition** und eine **Codierregel** für die Subkategorie.
+2. Wähle ein **Ankerbeispiel** (mit Zeilennummer) aus.
 </div>
 
 <span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #33a02c; border-radius: 12px; padding: 0.4rem 1rem;">**K3.1** </span>
@@ -2114,19 +2118,19 @@ Das Thema **„Sinn und Begründung"** kommt nur in dieser einen Stelle vor. Fü
 </div>
 
 
-| Subkategorie | Codierregel | Ankerbeispiel |
-|---|---|---|
-| K3.1 | <textarea rows="2" style="width:100%;"></textarea> | <textarea rows="2" style="width:100%;"></textarea> | 
-| K3.2 | <textarea rows="3" style="width:100%;"></textarea> | <textarea rows="3" style="width:100%;"></textarea> | 
-| K3.3 | <textarea rows="4" style="width:100%;"></textarea> | <textarea rows="4" style="width:100%;"></textarea> |
+| Subkategorie | Bezeichnung | Definition | Codierregel | Ankerbeispiel |
+|---|---|---|---|---|
+| K3.1 | <textarea rows="2" style="width:100%;"></textarea> | <textarea rows="2" style="width:100%;"></textarea> | <textarea rows="2" style="width:100%;"></textarea> | <textarea rows="2" style="width:100%;"></textarea> | 
+| K3.2 | <textarea rows="2" style="width:100%;"></textarea> | <textarea rows="2" style="width:100%;"></textarea> | <textarea rows="3" style="width:100%;"></textarea> | <textarea rows="3" style="width:100%;"></textarea> | 
+| K3.3 | <textarea rows="2" style="width:100%;"></textarea> | <textarea rows="2" style="width:100%;"></textarea> | <textarea rows="4" style="width:100%;"></textarea> | <textarea rows="4" style="width:100%;"></textarea> |
 <details>
 <summary><b>👉 Musterlösung anzeigen</b></summary>
 
-| Subkategorie | Bezeichnung | Codierregel | Ankerbeispiel |
-|---|---|---|---|
-| K3.1 | Zugehörigkeit und Gruppenklima | Codiere alle Aussagen, in denen das Kind beschreibt, ob es zur Gruppe dazugehört, wie die Stimmung im Team ist und ob Team oder Trainer es anerkennen, beachten oder sich ihm persönlich zuwenden. | „Die haben mich richtig mit einbezogen und mir die Bälle zugespielt, das war irgendwie schön.“ (Z. 87) |
-| K3.2 | Unterstützung | Codiere alle Aussagen, in denen das Kind beschreibt, dass Mitspielende ihm helfen, Tipps oder Zuspruch geben, oder dass es selbst anderen hilft. | „Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch und man fühlt sich viel besser danach." (Z. 83) |
-| K3.3 | Wertschätzung und Beziehungen | Kodiere alle Aussagen, in denen das Kind beschreibt, dass Team oder Trainer es anerkennen, beachten oder sich ihm persönlich zuwenden. | „MEGA gut, also da fühlt man sich schon irgendwie wichtig so für’s Team auch. Ich wollte direkt noch viel besser spielen!" (Z. 79) |
+| Subkategorie | Bezeichnung | Definition | Codierregel | Ankerbeispiel |
+|---|---|---|---|---|
+| K3.1 | Zugehörigkeit und Gruppenklima | Zugehörigkeit und Gruppenklima umfasst die Atmosphäre sowie die Stimmung des soozialen Miteinanders im Training. | Codiere alle Aussagen, in denen das Kind beschreibt, ob es zur Gruppe dazugehört, wie die Stimmung im Team ist und ob Team oder Trainer es anerkennen, beachten oder sich ihm persönlich zuwenden. | „Die haben mich richtig mit einbezogen und mir die Bälle zugespielt, das war irgendwie schön.“ (Z. 87) |
+| K3.2 | Unterstützung | Unterstützung umfasst ein zugewandtes und nicht-zugewandtes Verhalten der Trainierenden sowie der Mittrainierenden gegenüber dem interviewten Kind im Training. dies kann helfend oder hindernd sein. | Codiere alle Aussagen, in denen das Kind beschreibt, dass Mitspielende ihm helfen, Tipps oder Zuspruch geben, oder dass es selbst anderen hilft. | „Die sagen dann oft so ‚Nicht schlimm, nächstes Mal!‘, das hilft eigentlich auch und man fühlt sich viel besser danach." (Z. 83) |
+| K3.3 | Wertschätzung und Beziehungen | Wertschätzung und Beziehungen umfasst das Verhalten der Trainierenden sowie der Mittrainierenden gegenüber dem interviewten Kind, welches sich auf die soziale Beziehung zwischen ihnen bezieht. | Kodiere alle Aussagen, in denen das Kind beschreibt, dass Team oder Trainer es anerkennen, beachten oder sich ihm persönlich zuwenden. | „MEGA gut, also da fühlt man sich schon irgendwie wichtig so für’s Team auch. Ich wollte direkt noch viel besser spielen!" (Z. 79) |
 </details>
 
 <details>
@@ -2148,16 +2152,13 @@ Solche Fälle sind normal. Wichtig ist, dass du begründen kannst, welchen Schwe
 > [!NOTE] 🔜 **Ergebnis =** 
 > **Eine präzise Zuordnung aller relevanten Abschnitte im Datenmaterial.**
 
-#### Das Beispielinterview
-
-wird noch entwickelt
 ---
 
 ### Schritt 7: Kategorienbasierte Auswertung & Interpretation
 
 - **Ergebnisanalyse:** 
-  - Hauptkategorien in eine logische Darstellungsreihenfolge bringen.
-  - Zitate als Belege einbinden und wissenschaftlich interpretieren.
+  - Haupt- und Subkategorien in eine logische Darstellungsreihenfolge bringen.
+  - Ankerzitate als Belege einbinden und wissenschaftlich interpretieren.
   - Rückbindung der Befunde an den aktuellen Forschungsstand und die ursprüngliche Forschungsfrage.
 
 #### Das Beispielinterview
