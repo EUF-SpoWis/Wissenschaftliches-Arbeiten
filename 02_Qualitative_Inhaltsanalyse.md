@@ -31,10 +31,6 @@ link: https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 
 ## Inhalt des Kurses
 
---{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 ...
-</div>
-
 <section>
 - **Qualitativer Forschungsprozess**
 - **Transkription**
