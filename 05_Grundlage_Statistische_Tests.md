@@ -21,8 +21,8 @@ link:   https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 
 | Parameter                | Kursinformationen |
 | ------------------------ | ----------------- |
-| **Veranstaltung:**       | Wissenschaftliches Arbeiten |
-| **Semester:**            | semesterübergreifend |
+| **Veranstaltung:**       | `Wissenschaftliches Arbeiten` |
+| **Semester:**            | `semesterübergreifend` |
 | **Hochschule:**          | `Europa-Universität Flensburg` |
 | **Inhalte:**             | `Daten auswerten mit JASP` |
 | **Link auf GitHub:**     | https://github.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/blob/main/05_Grundlage_Statistische_Tests.md |
@@ -200,7 +200,7 @@ In den gelben Boxen findest du wie im Grundlagenkurs das Anwendungsbeispiel zum 
 🏃🏾‍♀️ <b>Wirkung von Musik auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
 Aus 20 einzelnen Zahlen lässt sich kaum ablesen, ob Musik einen Unterschied macht. Wir brauchen Kennwerte, die die Daten <b>zusammenfassen</b>, und ein Verfahren, das prüft, ob ein Unterschied <b>mehr als Zufall</b> ist.
 </div>
----
+
  
 ## Grundlagen
  
@@ -219,7 +219,7 @@ Aus 20 einzelnen Zahlen lässt sich kaum ablesen, ob Musik einen Unterschied mac
 > Fasst die Daten der <b>Stichprobe</b> beschreibend zusammen, mit Kennwerten (z. B. Mittelwert) und Grafiken (z. B. Boxplot).<br>
 > z. B. „Die Gruppe mit Musik lief im Mittel 2584 m, die Gruppe ohne Musik 2450 m.“
  
-> [!NOTE] 🔬 Inferenzielle Statistik (schließend)
+> [!TIP] 🔬 Inferenzielle Statistik (schließend)
 > Überprüft, ob sich Ergebnisse der Stichprobe auf die <b>Population</b> übertragen lassen, mit statistischen Tests, <i>p</i>-Werten und Effektstärken und überprüft so ob ein deskriptiv vorhandener Unterschied mehr als Zufall ist.<br>
 > z. B. „Der Unterschied von 134 m ist statistisch signifikant (p = .007) und damit vermutlich nicht nur zufällig entstanden.“
  
@@ -232,7 +232,7 @@ Aus 20 einzelnen Zahlen lässt sich kaum ablesen, ob Musik einen Unterschied mac
 📚 Eid, Gollwitzer & Schmitt (2017)
 </div>
 </section>
----
+
  
 ## Daten vorbereiten
  
@@ -493,8 +493,6 @@ JASP schätzt das Skalenniveau jeder Spalte. Das Symbol im Spaltenkopf zeigt es 
 | **Quartile** *(neu)* | Teilen die sortierten Daten in vier gleich große Teile (25., 50., 75. Perzentil) | Ordinalskala | *Q1, Q2, Q3* |
 
 <div style="height: 10px;"></div>
-
-JASP VIDEO ERGÄNZEN
  
 <div style="height: 10px;"></div>
 <div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
@@ -641,7 +639,11 @@ Die Teilnehmenden, die mit Musik liefen, legten im Cooper-Test im Mittel eine gr
 <div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
 📚 Döring & Bortz (2016); JASP Team (2024)
 </div>
----
+
+
+!?[Deskriptive Statistik in JASP](https://youtu.be/BFPT4KGaz60)
+
+
  
 ### Check-Up: Daten beschreiben
  
@@ -850,7 +852,7 @@ Nach dem Cooper-Test beantworten alle 20 Personen vier Items von 1 (<i>trifft ga
  
 </div>
  
-### Reliabilität in JASP
+### Skalen bilden in JASP
  
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
 💡 Jetzt führst du die drei Schritte mit den Fragebogendaten in JASP durch: umpolen, Reliabilität berechnen, Skalenmittelwert bilden. 
@@ -870,9 +872,8 @@ Nach dem Cooper-Test beantworten alle 20 Personen vier Items von 1 (<i>trifft ga
  
 <details>
 <summary><b>👉 Klicke hier, um die Videos zur Durchführung zu sehen.</b></summary>
-!?[JASP-Video zur Reliabilitätsanalyse](https://youtu.be/golKIhL8eDk)
- 
-!?[JASP-Video zu berechneten Spalten](https://youtu.be/Xa5Hdfb9NBc)
+
+!?[Umpolen, Reliabilität und Skalenmittelwerte in JASP](https://youtu.be/SSAxhGPu8-8)
  
 </details>
 <div style="height: 10px;"></div>
@@ -1366,8 +1367,7 @@ Zusammenhang zwischen zwei metrischen, normalverteilten Variablen ➜ Pearson-Ko
 <div style="font-size: 0.9em;"><b>H0:</b> Die Daten sind normalverteilt.<br><i>p</i> ≤ ,05 ➜ signifikante Abweichung ➜ H0 wird verworfen. ➜ nichtparametrischen Test erwägen<br><i>p</i> ≥ ,05 ➜ keine signifikante Abweichung ➜ H0 wird angenommen. ➜ parametrischer Test möglich</div>
 </div>
 </div>
-<div style="padding: 8px 10px; background: #1f2933; color: #ffffff; border-radius: 8px; font-size: 0.8em;">🖥️ <b>JASP:</b> Descriptives ➜ Descriptive Statistics ➜ Statistics: Shapiro-Wilk test, Plots: Q-Q plots<br>Alternativ im t-Test bzw. in der ANOVA unter „Assumption Checks“ ➜ Normality</div>
-<div style="height: 10px;"></div>
+
 <div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
 🏃🏾‍♀️ <b>Wirkung von Musik auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
 Ohne Musik <i>W</i> = 0,99, <i>p</i> = ,998; mit Musik <i>W</i> = 0,97, <i>p</i> = ,928 ➜ in beiden Gruppen keine Abweichung von der Normalverteilung.
@@ -1376,8 +1376,12 @@ Ohne Musik <i>W</i> = 0,99, <i>p</i> = ,998; mit Musik <i>W</i> = 0,97, <i>p</i>
 <div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
 📌 <b>Merke:</b> Die Normalverteilung wird <b>getrennt für jede Gruppe</b> geprüft (bei abhängigen Stichproben für die Differenzen). Bei kleinen Stichproben erkennt der Shapiro-Wilk-Test Abweichungen kaum, bei großen wird er schon bei kleinen Abweichungen signifikant. Betrachte deshalb immer zusätzlich die Grafiken. Ab etwa 30 Personen pro Gruppe sind t-Test und ANOVA relativ robust.
 </div>
-** VIDEO JASP EINFÜGEN**
- 
+ <div style="height: 10px;"></div>
+ !?[Normalverteilung in JASP prüfen](https://youtu.be/KqmBhNXJvoc)
+
+
+
+
 <div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
 📚 Shapiro & Wilk (1965); Eid, Gollwitzer & Schmitt (2017)
 </div>
@@ -1525,10 +1529,16 @@ Wir wissen jetzt, dass für unser Beispiel der <b>t-Test für unabhängige Stich
  
 ## Literatur
  
-* Cohen, J. (1988). <i>Statistical power analysis for the behavioral sciences</i> (2nd ed.). Lawrence Erlbaum.
-* Cronbach, L. J. (1951). Coefficient alpha and the internal structure of tests. <i>Psychometrika, 16</i>(3), 297–334.
-* Döring, N. & Bortz, J. (2016). <i>Forschungsmethoden und Evaluation in den Sozial- und Humanwissenschaften</i> (5. Aufl.). Springer.
-* Eid, M., Gollwitzer, M. & Schmitt, M. (2017). <i>Statistik und Forschungsmethoden</i> (5. Aufl.). Beltz.
-* JASP Team (2024). <i>JASP</i> (Version 0.19) [Computer software]. https://jasp-stats.org/
-* Moosbrugger, H. & Kelava, A. (Hrsg.). (2020). <i>Testtheorie und Fragebogenkonstruktion</i> (3. Aufl.). Springer. DOI: 10.1007/978-3-662-61532-4
-* Shapiro, S. S. & Wilk, M. B. (1965). An analysis of variance test for normality (complete samples). <i>Biometrika, 52</i>(3–4), 591–611.
+Cohen, J. (1988). <i>Statistical power analysis for the behavioral sciences</i> (2nd ed.). Lawrence Erlbaum.
+
+Cronbach, L. J. (1951). Coefficient alpha and the internal structure of tests. <i>Psychometrika, 16</i>(3), 297–334.
+
+Döring, N. & Bortz, J. (2016). <i>Forschungsmethoden und Evaluation in den Sozial- und Humanwissenschaften</i> (5. Aufl.). Springer.
+
+Eid, M., Gollwitzer, M. & Schmitt, M. (2017). <i>Statistik und Forschungsmethoden</i> (5. Aufl.). Beltz.
+
+JASP Team (2024). <i>JASP</i> (Version 0.19) [Computer software]. https://jasp-stats.org/
+
+Moosbrugger, H. & Kelava, A. (Hrsg.). (2020). <i>Testtheorie und Fragebogenkonstruktion</i> (3. Aufl.). Springer. DOI: 10.1007/978-3-662-61532-4
+
+Shapiro, S. S. & Wilk, M. B. (1965). An analysis of variance test for normality (complete samples). <i>Biometrika, 52</i>(3–4), 591–611.
