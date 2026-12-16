@@ -6,1669 +6,1781 @@ language: de
 narrator: Deutsch Female
 
 import:  https://raw.githubusercontent.com/EUF-SpoWis/M1_Einfuehrung_Sportwissenschaft/refs/heads/main/config.md
-import: https://raw.githubusercontent.com/liaTemplates/PyScript/main/README.md
 
 link:   https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
         https://cdn.jsdelivr.net/gh/EUF-SpoWis/Wissenschaftliches-Arbeiten@main/Lia-Anpassungen/Ausblendungen.css
 
 -->
 
-## Unterschiede analysieren
-
-
+<!--
+author: Swantje Brandt
+email: swantje.brandt@uni-flensburg.de
+version: 0.0.2
+language: de
+narrator: Deutsch Female
+ 
+import:  https://raw.githubusercontent.com/EUF-SpoWis/M1_Einfuehrung_Sportwissenschaft/refs/heads/main/config.md
+ 
+link:   https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
+        https://cdn.jsdelivr.net/gh/EUF-SpoWis/Wissenschaftliches-Arbeiten@main/Lia-Anpassungen/Ausblendungen.css
+ 
+-->
+ 
+# Unterschiede und Zusammenhänge analysieren
+ 
+ 
 [![LiaScript](https://raw.githubusercontent.com/LiaScript/LiaScript/master/badges/course.svg)](https://liascript.github.io/course/?https://raw.githubusercontent.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/main/06_Unterschiede_analysieren.md)
-
-
-| Parameter                | Kursinformationen                                                                               |
-| ------------------------ | ----------------------------------------------------------------------------------------------- |
-| **Veranstaltung:**       | Wissenschaftliches Arbeiten                                                                                 |
-| **Semester:**            |                                                                                 |
-| **Hochschule:**          | `Europa-Universität Flensburg`                                                                  |
-| **Inhalte:**             | `Sportwissenschaftliche Methoden mit Fokus auf der Analyse von Unterschieden `                  |
-| **Link auf GitHub:**     | https://github.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/blob/main/06_Unterschiede_analysieren.md      |
-| **Autoren:**             | @author                                                                                      |
-
-> (c) Alle Rechte vorbehalten. 
-
-
+ 
+| Parameter                | Kursinformationen |
+| ------------------------ | ----------------- |
+| **Veranstaltung:**       | `Wissenschaftliches Arbeiten` |
+| **Semester:**            | `semesterübergreifend` |
+| **Hochschule:**          | `Europa-Universität Flensburg` |
+| **Inhalte:**             | `Unterschiede und Zusammenhänge analysieren mit JASP` |
+| **Link auf GitHub:**     | https://github.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/blob/main/06_Unterschiede_analysieren.md |
+| **Autoren:**             | Swantje Brandt |
+ 
+> (c) Alle Rechte vorbehalten.
+ 
 ---
-
-## Überblick
-
+ 
+## Inhalt des Kurses
+ 
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 <b>Lehrbuch Hinweis:</b> In diesem Kurs lernst du, <b>welchen Test</b> du für Unterschiede brauchst, <b>wie du ihn in JASP durchführst</b> und <b>wie du das Ergebnis liest und berichtest</b>. Als Beispiel dient wie im Grundlagenkurs der 12-Minuten-Lauf mit und ohne Musik.
+💡 Im Kurs <i>Grundlagen statistischer Tests</i> hast du gelernt, wie man Daten beschreibt und den passenden Test auswählt. In diesem Kurs führst du die Tests in JASP durch, liest die Ausgabe und berichtest das Ergebnis. Grundlage ist wieder der Datensatz <code>ausdauer_musik.csv</code> mit den Variablen <b>Strecke</b> und <b>Motivation</b>.
 </div>
-
+ 
 <div style="height: 15px;"></div>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 15px; margin: 20px 0;">
-
-<!-- class="animate__animated animate__fadeInUp" -->
-<div style="background: #eef2fb; border: 2px solid #4e66bd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">👥</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Unabhängige Stichproben</b></div>
-<div style="font-size: 0.9em;">Jede Person gehört nur zu <b>einer</b> Gruppe.</div>
-<div style="margin-top: 10px; padding: 8px 10px; background: #ffffff; border-left: 4px solid #4e66bd; border-radius: 0 8px 8px 0; font-size: 0.85em;">🏃🏾‍♀️ 20 Läufer:innen laufen <b>mit</b> Musik, 20 <b>andere</b> ohne Musik.</div>
+ 
+- **Entscheidungsbaum**
+    - Welcher Test passt zu meiner Fragestellung und meinen Daten?
+- **Unterschiede**
+  - A: zwei unabhängige Gruppen (inkl. Logik des t-Tests)
+   - B: zwei abhängige Messungen
+   - C: mehr als zwei unabhängige Gruppen
+  - D: mehr als zwei abhängige Messungen
+- **Zusammenhänge**
+    - Pearson-Korrelation, Spearman-Rangkorrelation, lineare Regression
+ 
+---
+ 
+## Lesehinweise für den Kurs
+ 
+<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 In diesen Boxen stehen Hinweise, um den Ablauf des Kurses besser zu verstehen. Sie tauchen auf, wenn du den Kurs in den Lehrbuchmodus stellst. Klicke dafür oben rechts auf das Sprechblasensymbol.
 </div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-1s" -->
-<div style="background: #eaf6ee; border: 2px solid #2a9a50; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🔁</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Abhängige Stichproben</b></div>
-<div style="font-size: 0.9em;">Dieselben Personen werden <b>mehrfach</b> gemessen.</div>
-<div style="margin-top: 10px; padding: 8px 10px; background: #ffffff; border-left: 4px solid #4e66bd; border-radius: 0 8px 8px 0; font-size: 0.85em;">🏃🏾‍♀️ Dieselben 20 Läufer:innen laufen <b>mit</b> und <b>ohne</b> Musik.</div>
+<div style="height: 15px;"></div>
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ Gelbe Boxen 🏃🏾‍♀️<br>
+In den gelben Boxen findest du das Anwendungsbeispiel zum Einfluss von Musik auf die <b>Ausdauerleistung</b> (Strecke) und die <b>Laufmotivation</b>.
 </div>
-
+<div style="height: 15px;"></div>
+<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem;">
+✍️ Lila Boxen zeigen, wie du ein Ergebnis nach APA berichtest.
 </div>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 10px; color: #1f2933;">
-<table style="width: 100%; border-collapse: collapse; font-size: 0.9em;">
-<tr><th style="text-align: left; padding: 8px;">Stichprobe</th><th style="padding: 8px; background: #2f6f57; color: #ffffff;">Parametrisch</th><th style="padding: 8px; background: #e08a1e; color: #ffffff;">Nichtparametrisch</th></tr>
-<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;"><b>Unabhängig</b><br><span style="font-size: 0.85em;">2 Gruppen</span></td><td style="padding: 8px; background: #e3efe9;">t-Test für unabhängige Stichproben</td><td style="padding: 8px; background: #fdf3e7;">Mann-Whitney-U-Test</td></tr>
-<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;"><b>Unabhängig</b><br><span style="font-size: 0.85em;">mehr als 2 Gruppen</span></td><td style="padding: 8px; background: #e3efe9;">ANOVA</td><td style="padding: 8px; background: #fdf3e7;">Kruskal-Wallis-Test</td></tr>
-<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;"><b>Abhängig</b><br><span style="font-size: 0.85em;">2 Messungen</span></td><td style="padding: 8px; background: #e3efe9;">t-Test für verbundene Stichproben</td><td style="padding: 8px; background: #fdf3e7;">Wilcoxon-Test</td></tr>
-<tr style="border-bottom: 1px solid #cbd5e1;"><td style="padding: 8px;"><b>Abhängig</b><br><span style="font-size: 0.85em;">mehr als 2 Messungen</span></td><td style="padding: 8px; background: #e3efe9;">ANOVA mit Messwiederholung</td><td style="padding: 8px; background: #fdf3e7;">Friedman-Test</td></tr>
-</table>
+<div style="height: 15px;"></div>
+ 
+<details>
+<summary><b>👉 Ausklappbare Bereiche (klicken) </b></summary>
+ 
+Hinter den ausklappbaren Bereichen findest du die Daten zum Kopieren, die JASP-Ausgaben und Vertiefungen.
+</details>
+ 
+---
+ 
+## Entscheidungsbaum
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Der Entscheidungsbaum ist der Wegweiser durch diesen Kurs. Lies ihn von links nach rechts. Die letzte Frage ist immer die nach der <b>Normalverteilung</b>: Sie entscheidet, ob ein parametrischer (grün) oder ein nichtparametrischer Test (orange) passt. Ein Klick auf einen Test führt dich zur passenden Seite.
 </div>
-
+ 
+<div style="height: 15px;"></div>
+ 
+<svg viewBox="0 0 1050 574" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,-apple-system,Segoe UI,sans-serif" role="img" aria-label="Entscheidungsbaum für statistische Tests">
+<rect x="0" y="0" width="1050" height="574" rx="14" fill="#ffffff"/>
+<text x="72" y="30" font-size="12" font-weight="700" fill="#617080" text-anchor="middle" dominant-baseline="middle">Fragestellung</text>
+<text x="212" y="30" font-size="12" font-weight="700" fill="#617080" text-anchor="middle" dominant-baseline="middle">Hypothese</text>
+<text x="371" y="30" font-size="12" font-weight="700" fill="#617080" text-anchor="middle" dominant-baseline="middle">Wie viele?</text>
+<text x="539" y="30" font-size="12" font-weight="700" fill="#617080" text-anchor="middle" dominant-baseline="middle">Stichprobe</text>
+<text x="676" y="30" font-size="12" font-weight="700" fill="#617080" text-anchor="middle" dominant-baseline="middle">Normalverteilung</text>
+<text x="913" y="30" font-size="12" font-weight="700" fill="#617080" text-anchor="middle" dominant-baseline="middle">Test (anklicken)</text>
+<line x1="12" y1="46" x2="1038" y2="46" stroke="#cbd5e1"/>
+<path d="M594,90.0 H607.0 V90.0 H620" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<polygon points="620,90.0 632,73.0 720,73.0 732,90.0 720,107.0 632,107.0" fill="#fff8e1" stroke="#e0a526" stroke-width="2"/>
+<text x="676.0" y="90.0" font-size="12" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">normalverteilt?</text>
+<path d="M732,90.0 H765.0 V70 H798" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<path d="M732,90.0 H765.0 V110 H798" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<text x="784" y="60" font-size="11" font-weight="700" fill="#2f6f57" text-anchor="middle" dominant-baseline="middle">ja</text>
+<text x="784" y="100" font-size="11" font-weight="700" fill="#c06d0f" text-anchor="middle" dominant-baseline="middle">nein</text>
+<a href="#t-test-für-unabhängige-stichproben"><rect x="798" y="54.0" width="230" height="32" rx="8" fill="#e3efe9" stroke="#2f6f57" stroke-width="2"/>
+<text x="913.0" y="70" font-size="12" font-weight="700" fill="#2f6f57" text-anchor="middle" dominant-baseline="middle">t-Test für unabhängige Stichproben</text>
+</a>
+<a href="#mann-whitney-u-test"><rect x="798" y="94.0" width="230" height="32" rx="8" fill="#fdf3e7" stroke="#c06d0f" stroke-width="2"/>
+<text x="913.0" y="110" font-size="12" font-weight="700" fill="#c06d0f" text-anchor="middle" dominant-baseline="middle">Mann-Whitney-U-Test</text>
+</a>
+<rect x="484" y="75.0" width="110" height="30" rx="8" fill="#eef2fb" stroke="#4e66bd" stroke-width="2"/>
+<text x="539.0" y="90.0" font-size="13" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">unabhängig</text>
+<path d="M594,170.0 H607.0 V170.0 H620" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<polygon points="620,170.0 632,153.0 720,153.0 732,170.0 720,187.0 632,187.0" fill="#fff8e1" stroke="#e0a526" stroke-width="2"/>
+<text x="676.0" y="170.0" font-size="12" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">normalverteilt?</text>
+<path d="M732,170.0 H765.0 V150 H798" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<path d="M732,170.0 H765.0 V190 H798" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<text x="784" y="140" font-size="11" font-weight="700" fill="#2f6f57" text-anchor="middle" dominant-baseline="middle">ja</text>
+<text x="784" y="180" font-size="11" font-weight="700" fill="#c06d0f" text-anchor="middle" dominant-baseline="middle">nein</text>
+<a href="#t-test-für-verbundene-stichproben"><rect x="798" y="134.0" width="230" height="32" rx="8" fill="#e3efe9" stroke="#2f6f57" stroke-width="2"/>
+<text x="913.0" y="150" font-size="12" font-weight="700" fill="#2f6f57" text-anchor="middle" dominant-baseline="middle">t-Test für verbundene Stichproben</text>
+</a>
+<a href="#wilcoxon-test"><rect x="798" y="174.0" width="230" height="32" rx="8" fill="#fdf3e7" stroke="#c06d0f" stroke-width="2"/>
+<text x="913.0" y="190" font-size="12" font-weight="700" fill="#c06d0f" text-anchor="middle" dominant-baseline="middle">Wilcoxon-Test</text>
+</a>
+<rect x="484" y="155.0" width="110" height="30" rx="8" fill="#eef2fb" stroke="#4e66bd" stroke-width="2"/>
+<text x="539.0" y="170.0" font-size="13" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">abhängig</text>
+<path d="M594,262.0 H607.0 V262.0 H620" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<polygon points="620,262.0 632,245.0 720,245.0 732,262.0 720,279.0 632,279.0" fill="#fff8e1" stroke="#e0a526" stroke-width="2"/>
+<text x="676.0" y="262.0" font-size="12" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">normalverteilt?</text>
+<path d="M732,262.0 H765.0 V242 H798" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<path d="M732,262.0 H765.0 V282 H798" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<text x="784" y="232" font-size="11" font-weight="700" fill="#2f6f57" text-anchor="middle" dominant-baseline="middle">ja</text>
+<text x="784" y="272" font-size="11" font-weight="700" fill="#c06d0f" text-anchor="middle" dominant-baseline="middle">nein</text>
+<a href="#einfaktorielle-anova"><rect x="798" y="226.0" width="230" height="32" rx="8" fill="#e3efe9" stroke="#2f6f57" stroke-width="2"/>
+<text x="913.0" y="242" font-size="12" font-weight="700" fill="#2f6f57" text-anchor="middle" dominant-baseline="middle">Einfaktorielle ANOVA</text>
+</a>
+<a href="#kruskal-wallis-test"><rect x="798" y="266.0" width="230" height="32" rx="8" fill="#fdf3e7" stroke="#c06d0f" stroke-width="2"/>
+<text x="913.0" y="282" font-size="12" font-weight="700" fill="#c06d0f" text-anchor="middle" dominant-baseline="middle">Kruskal-Wallis-Test</text>
+</a>
+<rect x="484" y="247.0" width="110" height="30" rx="8" fill="#eef2fb" stroke="#4e66bd" stroke-width="2"/>
+<text x="539.0" y="262.0" font-size="13" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">unabhängig</text>
+<path d="M594,342.0 H607.0 V342.0 H620" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<polygon points="620,342.0 632,325.0 720,325.0 732,342.0 720,359.0 632,359.0" fill="#fff8e1" stroke="#e0a526" stroke-width="2"/>
+<text x="676.0" y="342.0" font-size="12" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">normalverteilt?</text>
+<path d="M732,342.0 H765.0 V322 H798" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<path d="M732,342.0 H765.0 V362 H798" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<text x="784" y="312" font-size="11" font-weight="700" fill="#2f6f57" text-anchor="middle" dominant-baseline="middle">ja</text>
+<text x="784" y="352" font-size="11" font-weight="700" fill="#c06d0f" text-anchor="middle" dominant-baseline="middle">nein</text>
+<a href="#anova-mit-messwiederholung"><rect x="798" y="306.0" width="230" height="32" rx="8" fill="#e3efe9" stroke="#2f6f57" stroke-width="2"/>
+<text x="913.0" y="322" font-size="12" font-weight="700" fill="#2f6f57" text-anchor="middle" dominant-baseline="middle">ANOVA mit Messwiederholung</text>
+</a>
+<a href="#friedman-test"><rect x="798" y="346.0" width="230" height="32" rx="8" fill="#fdf3e7" stroke="#c06d0f" stroke-width="2"/>
+<text x="913.0" y="362" font-size="12" font-weight="700" fill="#c06d0f" text-anchor="middle" dominant-baseline="middle">Friedman-Test</text>
+</a>
+<rect x="484" y="327.0" width="110" height="30" rx="8" fill="#eef2fb" stroke="#4e66bd" stroke-width="2"/>
+<text x="539.0" y="342.0" font-size="13" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">abhängig</text>
+<path d="M454,130.0 H469.0 V90.0 H484" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<path d="M454,130.0 H469.0 V170.0 H484" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<path d="M454,302.0 H469.0 V262.0 H484" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<path d="M454,302.0 H469.0 V342.0 H484" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<rect x="306" y="110.0" width="148" height="40" rx="8" fill="#eef2fb" stroke="#4e66bd" stroke-width="2"/>
+<text x="380.0" y="122.5" font-size="13" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">2 Gruppen /</text>
+<text x="380.0" y="137.5" font-size="13" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">Messungen</text>
+<rect x="306" y="282.0" width="148" height="40" rx="8" fill="#eef2fb" stroke="#4e66bd" stroke-width="2"/>
+<text x="380.0" y="294.5" font-size="13" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">mehr als 2 Gruppen /</text>
+<text x="380.0" y="309.5" font-size="13" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">Messungen</text>
+<path d="M277,216.0 H291.5 V130.0 H306" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<path d="M277,216.0 H291.5 V302.0 H306" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<rect x="152" y="200.0" width="125" height="32" rx="8" fill="#eef2fb" stroke="#4e66bd" stroke-width="2"/>
+<text x="214.5" y="216.0" font-size="13" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">Unterschied</text>
+<path d="M454,444.0 H537.0 V444.0 H620" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<polygon points="620,444.0 632,427.0 720,427.0 732,444.0 720,461.0 632,461.0" fill="#fff8e1" stroke="#e0a526" stroke-width="2"/>
+<text x="676.0" y="444.0" font-size="12" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">normalverteilt?</text>
+<path d="M732,444.0 H765.0 V424 H798" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<path d="M732,444.0 H765.0 V464 H798" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<text x="784" y="414" font-size="11" font-weight="700" fill="#2f6f57" text-anchor="middle" dominant-baseline="middle">ja</text>
+<text x="784" y="454" font-size="11" font-weight="700" fill="#c06d0f" text-anchor="middle" dominant-baseline="middle">nein</text>
+<a href="#pearson-korrelation"><rect x="798" y="408.0" width="230" height="32" rx="8" fill="#e3efe9" stroke="#2f6f57" stroke-width="2"/>
+<text x="913.0" y="424" font-size="12" font-weight="700" fill="#2f6f57" text-anchor="middle" dominant-baseline="middle">Pearson-Korrelation</text>
+</a>
+<a href="#spearman-rangkorrelation"><rect x="798" y="448.0" width="230" height="32" rx="8" fill="#fdf3e7" stroke="#c06d0f" stroke-width="2"/>
+<text x="913.0" y="464" font-size="12" font-weight="700" fill="#c06d0f" text-anchor="middle" dominant-baseline="middle">Spearman-Rangkorrelation</text>
+</a>
+<rect x="306" y="424.0" width="148" height="40" rx="8" fill="#eef2fb" stroke="#4e66bd" stroke-width="2"/>
+<text x="380.0" y="436.5" font-size="13" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">2 Variablen:</text>
+<text x="380.0" y="451.5" font-size="13" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">Wie stark?</text>
+<path d="M454,504 H626.0 V504 H798" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<a href="#lineare-regression"><rect x="798" y="488.0" width="230" height="32" rx="8" fill="#e3efe9" stroke="#2f6f57" stroke-width="2"/>
+<text x="913.0" y="504" font-size="12" font-weight="700" fill="#2f6f57" text-anchor="middle" dominant-baseline="middle">Lineare Regression</text>
+</a>
+<rect x="306" y="484.0" width="148" height="40" rx="8" fill="#eef2fb" stroke="#4e66bd" stroke-width="2"/>
+<text x="380.0" y="496.5" font-size="13" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">Vorhersage einer</text>
+<text x="380.0" y="511.5" font-size="13" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">Variable</text>
+<path d="M277,474.0 H291.5 V444.0 H306" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<path d="M277,474.0 H291.5 V504 H306" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<rect x="152" y="458.0" width="125" height="32" rx="8" fill="#eef2fb" stroke="#4e66bd" stroke-width="2"/>
+<text x="214.5" y="474.0" font-size="13" font-weight="600" fill="#253446" text-anchor="middle" dominant-baseline="middle">Zusammenhang</text>
+<path d="M132,345.0 H142.0 V216.0 H152" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<path d="M132,345.0 H142.0 V474.0 H152" fill="none" stroke="#8a97a6" stroke-width="1.6"/>
+<rect x="12" y="325.0" width="120" height="40" rx="8" fill="#24558a" stroke="#24558a" stroke-width="2"/>
+<text x="72.0" y="337.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">Was willst du</text>
+<text x="72.0" y="352.5" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">wissen?</text>
+<rect x="798" y="544" width="14" height="14" rx="3" fill="#e3efe9" stroke="#2f6f57" stroke-width="2"/>
+<text x="818" y="552" font-size="12" font-weight="600" fill="#2f6f57" text-anchor="start" dominant-baseline="middle">parametrisch</text>
+<rect x="906" y="544" width="14" height="14" rx="3" fill="#fdf3e7" stroke="#c06d0f" stroke-width="2"/>
+<text x="926" y="552" font-size="12" font-weight="600" fill="#c06d0f" text-anchor="start" dominant-baseline="middle">nichtparametrisch</text>
+<text x="12" y="552" font-size="11" font-weight="500" fill="#617080" text-anchor="start" dominant-baseline="middle">normalverteilt? = AV metrisch und (in jeder Gruppe bzw. für die Differenzen) annähernd normalverteilt</text>
+</svg>
+ 
+<div style="height: 15px;"></div>
+ 
+<details>
+<summary><b>👉 Der Baum als Tabelle</b></summary>
+ 
+<!-- data-type="none" -->
+| Hypothese | Design | normalverteilt ➜ **parametrisch** | nicht normalverteilt oder ordinal ➜ **nichtparametrisch** |
+| :-- | :-- | :-- | :-- |
+| Unterschied | **A** 2 unabhängige Gruppen | [t-Test für unabhängige Stichproben](#t-test-für-unabhängige-stichproben) | [Mann-Whitney-U-Test](#mann-whitney-u-test) |
+| Unterschied | **B** 2 abhängige Messungen | [t-Test für verbundene Stichproben](#t-test-für-verbundene-stichproben) | [Wilcoxon-Test](#wilcoxon-test) |
+| Unterschied | **C** mehr als 2 unabhängige Gruppen | [Einfaktorielle ANOVA](#einfaktorielle-anova) | [Kruskal-Wallis-Test](#kruskal-wallis-test) |
+| Unterschied | **D** mehr als 2 abhängige Messungen | [ANOVA mit Messwiederholung](#anova-mit-messwiederholung) | [Friedman-Test](#friedman-test) |
+| Zusammenhang | 2 Variablen | [Pearson-Korrelation](#pearson-korrelation) | [Spearman-Rangkorrelation](#spearman-rangkorrelation) |
+| Zusammenhang | Vorhersage | [Lineare Regression](#lineare-regression) | – |
+ 
+</details>
+ 
 <div style="height: 10px;"></div>
-
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Die zwei Variablen im Musikbeispiel</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Strecke (m)</b> im Cooper-Test: verhältnisskaliert und normalverteilt ➜ <b>parametrische</b> Tests.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Motivation</b>: Mittelwert aus vier Likert-Items (1 bis 5, aus dem Kapitel <i>Skalen bilden</i>). Streng genommen ordinal, in einigen Datensätzen zusätzlich nicht normalverteilt ➜ an ihr üben wir die <b>nichtparametrischen</b> Tests.</p>
+</div>
+ 
+<div style="height: 10px;"></div>
+ 
 <div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
-📌 <b>Merke:</b> Die Zeile bestimmst du über das <b>Studiendesign</b> (dieselben oder verschiedene Personen, wie viele Bedingungen). Die Spalte bestimmst du über die <b>Voraussetzungen</b> deiner Daten (metrisch, normalverteilt, ähnliche Streuung).
+📌 <b>Merke:</b> Wie im Grundlagenkurs beschrieben, werden Skalenmittelwerte aus Likert-Items in der Praxis oft parametrisch ausgewertet, wenn sie normalverteilt sind. Sind sie <b>nicht</b> normalverteilt, ist ein nichtparametrischer Test die sichere Wahl.
 </div>
-
+ 
 <div style="height: 15px;"></div>
-
-{{1}} <section>
-
-<span style="font-size: 1.1em;"><b>Unser Datensatz aus dem Musikbeispiel:</b></span>
-
-| Person | Bedingung | Strecke (m) | Borg-Wert |
-| :-: | :-- | :-: | :-: |
-| 1 | mit Musik | 2480 | 11 |
-| 2 | mit Musik | 2650 | 13 |
-| 3 | ohne Musik | 2350 | 13 |
-| 4 | ohne Musik | 2480 | 15 |
-| … | … | … | … |
-
-<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-🏃🏾‍♀️ <span style="background: linear-gradient(transparent 55%, rgba(71, 69, 173, 0.55) 60%);"><b>Strecke (m)</b></span> 🏃🏾‍♀️<br>
-Ausdauerleistung, <b>metrisch</b>. Das ist meist die abhängige Variable für parametrische Tests.
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Döring & Bortz (2016); Eid, Gollwitzer & Schmitt (2017)
 </div>
-
-<div style="border: 2px solid #2a9a50; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-📋 <span style="background: linear-gradient(transparent 55%, rgba(66, 162, 61, 0.55) 60%);"><b>Borg-Wert (6 bis 20)</b></span> 📋<br>
-Anstrengungsempfinden, streng genommen <b>ordinal</b>. Dafür passen eher nichtparametrische Tests.
-</div>
-
-</section>
-
-
+ 
 ---
-## Unabhängige Stichprobe (2 Gruppen)
-
-Erklärung einfügen
-
-### t-Test für unabhängige Stichproben
-
-<span style="font-size: 1.1em;"><b>Wann passt der Test?</b></span>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin: 20px 0;">
-
-<!-- class="animate__animated animate__fadeInUp" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🎯</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Fragestellung</b></div>
-<div style="font-size: 0.9em;">Unterscheiden sich <b>zwei Gruppen</b> im Mittelwert?</div>
+ 
+## Unterschiede
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Unterschiedshypothesen fragen, ob sich Gruppen oder Messzeitpunkte unterscheiden. Welcher Test passt, hängt vom Studiendesign ab. Dafür gibt es vier Varianten A bis D. Jede Variante hat einen parametrischen Test für die Strecke und einen nichtparametrischen Test für die Motivation.
 </div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-1s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">📏</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Daten</b></div>
-<div style="font-size: 0.9em;">Abhängige Variable <b>metrisch</b>, Gruppenvariable nominal mit 2 Stufen.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-2s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">👥</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Stichprobe</b></div>
-<div style="font-size: 0.9em;"><b>Verschiedene</b> Personen in den Gruppen.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-3s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">✅</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Voraussetzungen</b></div>
-<div style="font-size: 0.9em;">Normalverteilung in beiden Gruppen, ähnliche Streuung, unabhängige Messungen.</div>
-</div>
-
-</div>
-
-<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-🏃🏾‍♀️<b>Wirkung auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
-Laufen Personen <b>mit Musik</b> im 12-Minuten-Lauf weiter als <b>andere</b> Personen <b>ohne Musik</b>? Verglichen werden die mittleren Strecken in Metern.
-</div>
-
-<span style="font-size: 1.1em;"><b>Hypothesen</b></span>
-
-| Hypothese | Formulierung im Musikbeispiel |
-| :-- | :-- |
-| **H0** | Die mittlere Strecke ist mit und ohne Musik gleich (μ<sub>mit</sub> = μ<sub>ohne</sub>). |
-| **H1 (ungerichtet)** | Die mittlere Strecke unterscheidet sich (μ<sub>mit</sub> ≠ μ<sub>ohne</sub>). |
-| **H1 (gerichtet)** | Mit Musik ist die mittlere Strecke größer (μ<sub>mit</sub> &gt; μ<sub>ohne</sub>). |
-
-{{1}} <section>
-
-<span style="font-size: 1.1em;"><b>Durchführung in JASP</b></span>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; margin: 20px 0;">
-
-<!-- class="animate__animated animate__fadeInUp" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🏷️</div>
-<div style="text-align: center; font-size: 1.1em;"><b>1. Variablen einstellen</b></div>
-<div style="font-size: 0.9em;">Bedingung als nominal, Strecke als scale.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-1s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🧪</div>
-<div style="text-align: center; font-size: 1.1em;"><b>2. Analyse öffnen</b></div>
-<div style="font-size: 0.9em;">T-Tests ➜ Classical ➜ Independent Samples T-Test.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-2s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🔗</div>
-<div style="text-align: center; font-size: 1.1em;"><b>3. Variablen zuweisen</b></div>
-<div style="font-size: 0.9em;">Strecke in „Dependent Variables“, Bedingung in „Grouping Variable“.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-3s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">☑️</div>
-<div style="text-align: center; font-size: 1.1em;"><b>4. Test wählen</b></div>
-<div style="font-size: 0.9em;">Unter „Tests“ <b>Student</b> anhaken (Welch bei ungleichen Streuungen).</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-4s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">➕</div>
-<div style="text-align: center; font-size: 1.1em;"><b>5. Zusatzangaben</b></div>
-<div style="font-size: 0.9em;">„Mean difference“, „Effect size“ (Cohen’s d) und „Descriptives“ anhaken.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-4s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">✅</div>
-<div style="text-align: center; font-size: 1.1em;"><b>6. Voraussetzungen</b></div>
-<div style="font-size: 0.9em;">Unter „Assumption Checks“ Normality und Equality of variances anhaken.</div>
-</div>
-
-</div>
-
-<div style="margin-top: 10px; padding: 8px 10px; background: #1f2933; color: #ffffff; border-radius: 8px; font-size: 0.8em;">🖥️ <b>JASP:</b> T-Tests ➜ Classical ➜ Independent Samples T-Test</div>
-<div style="height: 10px;"></div>
-
-!?[Allgemeine Einführung in JASP](https://youtu.be/Fg-V_zSgGv0)
-
-</section>
-
-{{2}} <section>
-
-<span style="font-size: 1.1em;"><b>Ergebnis lesen</b></span>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">Independent Samples T-Test</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;"></th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">t</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">df</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">p</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Mean Difference</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">SE Difference</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Cohen’s d</th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">Strecke</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">2,26</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">38</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">,029</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">136,50</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">60,29</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">0,72</td></tr>
-</table>
-</div>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">Descriptives</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Gruppe</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">N</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Mean</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">SD</th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">mit Musik</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">20</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">2585,50</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">195,33</td></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">ohne Musik</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">20</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">2449,00</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">185,87</td></tr>
-</table>
-</div>
-
-<div style="font-size: 0.8em; opacity: 0.7; margin-bottom: 10px;">Fiktive Daten, nachgebaut im Stil der JASP-Ausgabe.</div>
-
-<ul style="font-size: 0.95em;">
-<li><b><i>p</i>-Wert:</b> <i>p</i> = ,029 ist kleiner als ,05. Die H0 wird verworfen, der Unterschied ist statistisch signifikant.</li>
-<li><b>Richtung:</b> Der Mittelwert mit Musik ist 136,5 m größer als ohne Musik.</li>
-<li><b>Cohen’s d:</b> 0,72 entspricht einem mittleren bis großen Effekt.</li>
-<li><b>Gleiche Streuung:</b> Levene-Test <i>p</i> = ,756, die Streuungen sind ähnlich (Student-Test passt).</li>
-</ul>
-
-<span style="font-size: 1.1em;"><b>Effektstärke einordnen</b></span>
-
-Cohen’s <i>d</i>: ab 0,2 klein, ab 0,5 mittel, ab 0,8 groß (Cohen, 1988). Der Wert zeigt, wie viele Standardabweichungen die Gruppen auseinanderliegen.
-
-</section>
-
-{{3}} <section>
-
-<span style="font-size: 1.1em;"><b>So berichtest du das Ergebnis</b></span>
-
-<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-✍️ <b>Musterbericht (APA):</b><br>
-<i>Personen mit Musik liefen im Mittel weiter (M = 2585,50 m, SD = 195,33) als Personen ohne Musik (M = 2449,00 m, SD = 185,87), t(38) = 2,26, p = ,029, d = 0,72.</i>
-</div>
-
-<details>
-<summary><b>👉 Voraussetzungen prüfen und was du bei Verletzung tust</b></summary>
-
-| Voraussetzung | Prüfung in JASP | Ergebnis im Beispiel | Bei Verletzung |
+ 
+<div style="height: 15px;"></div>
+ 
+<!-- data-type="none" -->
+| Design | Datensatz | parametrisch (Strecke) | nichtparametrisch (Motivation) |
 | :-- | :-- | :-- | :-- |
-| Normalverteilung | Shapiro-Wilk, Q-Q-Plot | <i>p</i> = ,948 bzw. ,967 ➜ erfüllt | Mann-Whitney-U-Test |
-| Gleiche Streuung | Levene-Test | <i>p</i> = ,756 ➜ erfüllt | Welch-Test anhaken |
-| Unabhängigkeit | Studiendesign | verschiedene Personen ➜ erfüllt | anderer Test (verbunden) |
-
-</details>
-
-**Frage 1:** Im Levene-Test ist p = ,03. Was tust du?
-
-- [( )] Student-Test beibehalten
-- [(X)] Welch-Test anhaken
-- [( )] Chi-Quadrat-Test wählen
-- [( )] Nichts, der Test ist ungültig
-
+| [**A** Zwei unabhängige Gruppen](#zwei-unabhängige-gruppen) | `ausdauer_musik.csv` | [t-Test unabhängig](#t-test-für-unabhängige-stichproben) | [Mann-Whitney-U-Test](#mann-whitney-u-test) |
+| [**B** Zwei abhängige Messungen](#zwei-abhängige-messungen) | `ausdauer_musik_messwiederholung.csv` | [t-Test verbunden](#t-test-für-verbundene-stichproben) | [Wilcoxon-Test](#wilcoxon-test) |
+| [**C** Mehr als zwei unabhängige Gruppen](#mehr-als-zwei-unabhängige-gruppen) | `ausdauer_musik_drei_gruppen.csv` | [Einfaktorielle ANOVA](#einfaktorielle-anova) | [Kruskal-Wallis-Test](#kruskal-wallis-test) |
+| [**D** Mehr als zwei abhängige Messungen](#mehr-als-zwei-abhängige-messungen) | `ausdauer_musik_messwiederholung.csv` | [ANOVA mit Messwiederholung](#anova-mit-messwiederholung) | [Friedman-Test](#friedman-test) |
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
+📌 <b>Merke:</b> Die Datensätze für B, C und D sind Erweiterungen von <code>ausdauer_musik.csv</code>. Die Werte der ursprünglichen 20 Personen sind darin wieder enthalten.
+</div>
+ 
+---
+ 
+### Zwei unabhängige Gruppen
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Das ist das Studiendesign aus den bisherigen Kursen: 20 Sportstudierende werden zufällig zwei Gruppen zugeteilt. Jede Person gehört nur zu <b>einer</b> Gruppe.
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Studiendesign</b> 🏃🏾‍♀️<br>
+Gruppe 1 (10 Personen) läuft den Cooper-Test <b>ohne</b> Musik, Gruppe 2 (10 <b>andere</b> Personen) <b>mit</b> Musik. Danach füllen alle den Motivationsfragebogen aus.
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+> [!NOTE] **Aufgabe**
+> 1. Öffne `ausdauer_musik.csv` aus dem Grundlagenkurs mit der Spalte *Motivation*, die du im Kapitel *Skalen bilden* angelegt hast.
+> 2. Falls du die Datei nicht mehr hast: Klappe die CSV-Daten auf, kopiere sie und speichere sie als `ausdauer_musik.csv`.
+> 3. Prüfe in JASP: *Gruppe* auf *Nominal*, *Strecke* und *Motivation* auf *Scale*.
+ 
 <details>
-<summary><b>👉 Erklärung</b></summary>
-
-Ein signifikanter Levene-Test zeigt ungleiche Streuungen. Der Welch-Test ist dafür robust.
-
+<summary><b>👉 Klicke hier, um die CSV-Daten zum Kopieren zu sehen.</b></summary>
+ 
+``` text
+Person,Gruppe,Strecke,M1,M2,M3,M4,Motivation
+1,ohne Musik,2350,1,2,4,2,1.75
+2,ohne Musik,2480,4,3,2,3,3.5
+3,ohne Musik,2410,4,2,2,3,3.25
+4,ohne Musik,2600,5,5,3,4,4.25
+5,ohne Musik,2290,4,4,2,4,4.0
+6,ohne Musik,2520,3,3,3,3,3.0
+7,ohne Musik,2450,4,3,2,4,3.75
+8,ohne Musik,2380,3,2,4,3,2.5
+9,ohne Musik,2550,2,1,4,3,2.0
+10,ohne Musik,2470,2,2,3,2,2.25
+11,mit Musik,2500,5,3,3,4,3.75
+12,mit Musik,2620,2,3,3,2,2.5
+13,mit Musik,2480,3,3,3,3,3.0
+14,mit Musik,2710,5,5,1,4,4.75
+15,mit Musik,2440,4,4,2,3,3.75
+16,mit Musik,2590,4,4,3,5,4.0
+17,mit Musik,2650,5,4,3,5,4.25
+18,mit Musik,2530,4,4,3,5,4.0
+19,mit Musik,2760,3,4,4,3,3.0
+20,mit Musik,2560,4,3,2,3,3.5
+```
+ 
 </details>
-
+ 
+<div style="height: 10px;"></div>
+ 
+➜ Weiter zu: [Logik des t-Tests](#logik-des-t-tests) · [t-Test für unabhängige Stichproben](#t-test-für-unabhängige-stichproben) · [Mann-Whitney-U-Test](#mann-whitney-u-test)
+ 
+---
+ 
+#### Logik des t-Tests
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Bevor du den t-Test in JASP rechnest, schauen wir uns an, was der Test eigentlich berechnet. Die Idee „Signal und Rauschen“ kennst du schon aus dem Grundlagenkurs.
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<div style="border-left: 6px solid #11b11f; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem;">
+Ein Mittelwertsunterschied von 134 m allein sagt noch nicht viel. Ob er bedeutsam ist, hängt davon ab, <b>wie stark die Werte streuen</b> und <b>wie viele Personen</b> teilgenommen haben. Der t-Wert setzt den Unterschied (Signal) ins Verhältnis zu seinem Standardfehler (Rauschen).
+</div>
+ 
+$$
+t = \frac{M_{mit} - M_{ohne}}{SE_{Differenz}}
+$$
+ 
+<!-- data-type="none" -->
+| Der t-Wert wird größer, wenn … | Beispiel |
+| :-- | :-- |
+| der Mittelwertsunterschied größer ist | 200 m statt 134 m Unterschied |
+| die Werte innerhalb der Gruppen weniger streuen | *SD* = 50 m statt *SD* = 100 m |
+| mehr Personen teilnehmen | 50 statt 10 Personen pro Gruppe |
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Wirkung von Musik auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Signal:</b> 2584 m − 2450 m = 134 m</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Rauschen:</b> Standardfehler der Differenz = 44.15 m</p>
+<p style="margin: 0.5rem 0 0 0;"><b>t</b> = 134 / 44.15 = <b>3.04</b></p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<span style="font-size: 1.1em;"><b>Entscheidung über den t-Wert</b></span>
+ 
+Ob ein t-Wert „groß genug“ ist, zeigt die t-Verteilung. Sie beschreibt, welche t-Werte zu erwarten sind, <b>wenn die H0 stimmt</b>. Bei 18 Freiheitsgraden (df = 20 Personen − 2 Gruppen) liegt die Grenze für α = .05 (zweiseitig) bei t = 2.10. Unser t = 3.04 liegt darüber ➜ die H0 wird verworfen.
+ 
+<iframe src="https://www.geogebra.org/material/iframe/id/nvgjbxj7/width/950/height/558/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/true/ctl/false" width="100%" height="558" style="border: 0;" allowfullscreen></iframe>
+ 
+[GeoGebra im Vollbild öffnen](https://www.geogebra.org/m/nvgjbxj7)
+ 
+<details>
+<summary><b>👉 Vertiefung: So kommt der Standardfehler zustande</b></summary>
+ 
+Zuerst wird die gemeinsame (gepoolte) Standardabweichung beider Gruppen berechnet, dann der Standardfehler der Differenz:
+ 
+$$
+SD_{gepoolt} = \sqrt{\frac{SD_{ohne}^2 + SD_{mit}^2}{2}} = \sqrt{\frac{94.75^2 + 102.55^2}{2}} = 98.72
+$$
+ 
+$$
+SE_{Differenz} = SD_{gepoolt} \cdot \sqrt{\frac{1}{n_{ohne}} + \frac{1}{n_{mit}}} = 98.72 \cdot \sqrt{\frac{1}{10} + \frac{1}{10}} = 44.15
+$$
+ 
+Die vereinfachte Formel für die gepoolte Standardabweichung gilt nur bei gleich großen Gruppen. Im Alltag rechnet das JASP für dich.
+ 
+</details>
+ 
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Eid, Gollwitzer & Schmitt (2017)
+</div>
+ 
+[⬅️ Zurück zum Entscheidungsbaum](#entscheidungsbaum)
+ 
+---
+ 
+#### t-Test für unabhängige Stichproben
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Der t-Test für unabhängige Stichproben vergleicht die Mittelwerte von zwei Gruppen mit verschiedenen Personen.
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<!-- data-type="none" -->
+| Wann passt der Test? | |
+| :-- | :-- |
+| 🎯 **Fragestellung** | Unterscheiden sich **zwei Gruppen** im Mittelwert? |
+| 📏 **Daten** | AV metrisch, Gruppenvariable nominal mit 2 Stufen |
+| 👥 **Stichprobe** | **verschiedene** Personen in den Gruppen |
+| ✅ **Voraussetzungen** | Normalverteilung in beiden Gruppen, ähnliche Streuung (Varianzhomogenität) |
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Wirkung von Musik auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>H0:</b> Mit und ohne Musik ist die mittlere Strecke gleich (μ<sub>mit</sub> = μ<sub>ohne</sub>).</p>
+<p style="margin: 0.5rem 0 0 0;"><b>H1:</b> Mit und ohne Musik unterscheidet sich die mittlere Strecke (μ<sub>mit</sub> ≠ μ<sub>ohne</sub>).</p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+> [!NOTE] **Durchführung in JASP** (Datei `ausdauer_musik.csv`)
+> 1. T-Tests ➜ Classical ➜ Independent Samples T-Test
+> 2. *Strecke* in „Dependent Variables“, *Gruppe* in „Grouping Variable“ ziehen.
+> 3. Unter „Tests“ **Student** anhaken.
+> 4. Unter „Additional Statistics“ **Mean difference**, **Effect size** und **Descriptives** anhaken.
+> 5. Unter „Assumption Checks“ **Normality** und **Equality of variances** anhaken.
+ 
+JASP VIDEO EINFÜGEN
+ 
+<details>
+<summary><b>👉 Klicke hier, um die JASP-Ausgabe zu sehen.</b></summary>
+ 
+**Independent Samples T-Test**
+ 
+<!-- data-type="none" -->
+| | t | df | p | Mean Difference | SE Difference | Cohen's d |
+| :-- | --: | --: | --: | --: | --: | --: |
+| Strecke | 3.04 | 18 | .007 | 134.00 | 44.15 | 1.36 |
+ 
+**Test of Equality of Variances (Levene's)**
+ 
+<!-- data-type="none" -->
+| | F | df1 | df2 | p |
+| :-- | --: | --: | --: | --: |
+| Strecke | 0.11 | 1 | 18 | .746 |
+ 
+**Group Descriptives**
+ 
+<!-- data-type="none" -->
+| Gruppe | N | Mean | SD |
+| :-- | --: | --: | --: |
+| mit Musik | 10 | 2584.00 | 102.55 |
+| ohne Musik | 10 | 2450.00 | 94.75 |
+ 
+<div style="font-size: 0.8em; opacity: 0.7;">Nachgebaut im Stil der JASP-Ausgabe. Je nach Reihenfolge der Gruppen in JASP sind t, Mean Difference und d positiv oder negativ.</div>
+ 
+</details>
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Ergebnis lesen</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Voraussetzungen:</b> Shapiro-Wilk ohne Musik <i>p</i> = .998, mit Musik <i>p</i> = .928 ➜ normalverteilt. Levene <i>p</i> = .746 ➜ ähnliche Streuung, der Student-Test passt.</p>
+<p style="margin: 0.5rem 0 0 0;"><b><i>p</i>-Wert:</b> .007 ≤ .05 ➜ die H0 wird verworfen, der Unterschied ist signifikant.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Richtung:</b> Mit Musik wurde im Mittel 134 m weiter gelaufen.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Cohen's <i>d</i>:</b> 1.36 ➜ großer Effekt (ab 0.2 klein, ab 0.5 mittel, ab 0.8 groß).</p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; color: #1f2933;">
+✍️ <b>Musterbericht (APA):</b><br>
+Personen mit Musik liefen im Mittel weiter (<i>M</i> = 2584 m, <i>SD</i> = 102.55) als Personen ohne Musik (<i>M</i> = 2450 m, <i>SD</i> = 94.75), <i>t</i>(18) = 3.04, <i>p</i> = .007, <i>d</i> = 1.36.
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<details>
+<summary><b>👉 Was tust du, wenn eine Voraussetzung verletzt ist?</b></summary>
+ 
+<!-- data-type="none" -->
+| Voraussetzung | Prüfung in JASP | Bei Verletzung |
+| :-- | :-- | :-- |
+| Normalverteilung | Shapiro-Wilk, Q-Q-Plot | [Mann-Whitney-U-Test](#mann-whitney-u-test) |
+| Gleiche Streuung | Levene-Test | unter „Tests“ **Welch** statt Student anhaken |
+| Unabhängigkeit | Studiendesign | [t-Test für verbundene Stichproben](#t-test-für-verbundene-stichproben) |
+ 
+</details>
+ 
 <div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
 📚 Cohen (1988); Döring & Bortz (2016); JASP Team (2024)
 </div>
-
-</section>
-
+ 
+[⬅️ Zurück zum Entscheidungsbaum](#entscheidungsbaum)
+ 
 ---
-
-### Mann-Whitney-U-Test
-
-<span style="font-size: 1.1em;"><b>Wann passt der Test?</b></span>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin: 20px 0;">
-
-<!-- class="animate__animated animate__fadeInUp" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🎯</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Fragestellung</b></div>
-<div style="font-size: 0.9em;">Unterscheiden sich <b>zwei Gruppen</b> in der zentralen Tendenz (Rangplätze)?</div>
+ 
+#### Mann-Whitney-U-Test
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Der Mann-Whitney-U-Test ist die nichtparametrische Alternative zum t-Test für unabhängige Stichproben. Er vergleicht die <b>Rangplätze</b> der beiden Gruppen.
 </div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-1s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">📏</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Daten</b></div>
-<div style="font-size: 0.9em;">Abhängige Variable <b>ordinal</b> (oder metrisch, aber nicht normalverteilt).</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-2s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">👥</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Stichprobe</b></div>
-<div style="font-size: 0.9em;"><b>Verschiedene</b> Personen in den Gruppen.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-3s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">✅</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Voraussetzungen</b></div>
-<div style="font-size: 0.9em;">Unabhängige Messungen, mindestens ordinale Daten, ähnlich geformte Verteilungen.</div>
-</div>
-
-</div>
-
-<div style="border: 2px solid #2a9a50; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-📋 <b>Wirkung auf das Anstrengungsempfinden</b> 📋<br>
-Geben Personen <b>mit Musik</b> niedrigere Borg-Werte an als <b>andere</b> Personen <b>ohne Musik</b>?
-</div>
-
-<span style="font-size: 1.1em;"><b>Hypothesen</b></span>
-
-| Hypothese | Formulierung im Musikbeispiel |
+ 
+<div style="height: 15px;"></div>
+ 
+<!-- data-type="none" -->
+| Wann passt der Test? | |
 | :-- | :-- |
-| **H0** | Die Verteilung der Borg-Werte ist in beiden Gruppen gleich. |
-| **H1 (ungerichtet)** | Die Borg-Werte unterscheiden sich zwischen den Gruppen. |
-| **H1 (gerichtet)** | Mit Musik sind die Borg-Werte niedriger. |
-
-{{1}} <section>
-
-<span style="font-size: 1.1em;"><b>Durchführung in JASP</b></span>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; margin: 20px 0;">
-
-<!-- class="animate__animated animate__fadeInUp" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🏷️</div>
-<div style="text-align: center; font-size: 1.1em;"><b>1. Variablen einstellen</b></div>
-<div style="font-size: 0.9em;">Bedingung nominal, Borg-Wert ordinal.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-1s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🧪</div>
-<div style="text-align: center; font-size: 1.1em;"><b>2. Analyse öffnen</b></div>
-<div style="font-size: 0.9em;">T-Tests ➜ Classical ➜ Independent Samples T-Test.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-2s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🔗</div>
-<div style="text-align: center; font-size: 1.1em;"><b>3. Variablen zuweisen</b></div>
-<div style="font-size: 0.9em;">Borg-Wert in „Dependent Variables“, Bedingung in „Grouping Variable“.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-3s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">☑️</div>
-<div style="text-align: center; font-size: 1.1em;"><b>4. Test wählen</b></div>
-<div style="font-size: 0.9em;">Unter „Tests“ <b>Mann-Whitney</b> anhaken, Student abwählen.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-4s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">➕</div>
-<div style="text-align: center; font-size: 1.1em;"><b>5. Zusatzangaben</b></div>
-<div style="font-size: 0.9em;">„Location parameter“ (Hodges-Lehmann) und „Effect size“ (rank-biserial) anhaken.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-4s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🔍</div>
-<div style="text-align: center; font-size: 1.1em;"><b>6. Gruppen vergleichen</b></div>
-<div style="font-size: 0.9em;">„Descriptives“ und „Descriptives plots“ anhaken, um die Mediane zu sehen.</div>
-</div>
-
-</div>
-
-<div style="margin-top: 10px; padding: 8px 10px; background: #1f2933; color: #ffffff; border-radius: 8px; font-size: 0.8em;">🖥️ <b>JASP:</b> T-Tests ➜ Classical ➜ Independent Samples T-Test ➜ Tests: Mann-Whitney</div>
+| 🎯 **Fragestellung** | Unterscheiden sich **zwei Gruppen** in der zentralen Tendenz? |
+| 📏 **Daten** | AV ordinal oder metrisch, aber nicht normalverteilt |
+| 👥 **Stichprobe** | **verschiedene** Personen in den Gruppen |
+| ✅ **Voraussetzungen** | mindestens ordinale Daten, ähnlich geformte Verteilungen |
+ 
 <div style="height: 10px;"></div>
-
-<!-- TODO: Screenshot JASP: Mann-Whitney-U-Test -->
-
-</section>
-
-{{2}} <section>
-
-<span style="font-size: 1.1em;"><b>Ergebnis lesen</b></span>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">Independent Samples T-Test</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;"></th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Test</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">W</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">df</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">p</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Rank-Biserial Correlation</th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">Borg-Wert</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">Mann-Whitney</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">66,5</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;"></td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">&lt; ,001</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">−,67</td></tr>
-</table>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Wirkung von Musik auf die Laufmotivation</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Normalverteilt?</b> Laut Shapiro-Wilk ja (ohne Musik <i>p</i> = .702, mit Musik <i>p</i> = .908). Die Motivation ist aber ein Mittelwert aus Likert-Items und damit streng genommen <b>ordinal</b>. Wer vorsichtig ist, wählt deshalb den Mann-Whitney-U-Test.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>H0:</b> Die Motivation ist in beiden Gruppen gleich verteilt.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>H1:</b> Die Motivation unterscheidet sich zwischen den Gruppen.</p>
 </div>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">Descriptives</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Gruppe</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">N</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Median</th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">mit Musik</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">20</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">12</td></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">ohne Musik</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">20</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">14</td></tr>
-</table>
-</div>
-
-<div style="font-size: 0.8em; opacity: 0.7; margin-bottom: 10px;">Fiktive Daten, nachgebaut im Stil der JASP-Ausgabe.</div>
-
-<ul style="font-size: 0.95em;">
-<li><b><i>p</i>-Wert:</b> <i>p</i> < ,001 ➜ die Verteilungen unterscheiden sich signifikant.</li>
-<li><b>W:</b> JASP nennt die Teststatistik W. Sie entspricht dem U-Wert der ersten Gruppe, bei anderer Gruppenreihenfolge kann sie abweichen (n<sub>1</sub>·n<sub>2</sub> − U).</li>
-<li><b>Richtung:</b> Der Median mit Musik (12) liegt unter dem Median ohne Musik (14).</li>
-<li><b>Rank-biserial:</b> −,67 ➜ mit Musik tendenziell niedrigere Werte, großer Effekt.</li>
-</ul>
-
-<span style="font-size: 1.1em;"><b>Effektstärke einordnen</b></span>
-
-Die rank-biserial Korrelation wird wie <i>r</i> eingeordnet: ab ,1 klein, ab ,3 mittel, ab ,5 groß (Cohen, 1988). Das Vorzeichen zeigt die Richtung, die Größe die Stärke.
-
-</section>
-
-{{3}} <section>
-
-<span style="font-size: 1.1em;"><b>So berichtest du das Ergebnis</b></span>
-
-<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-✍️ <b>Musterbericht (APA):</b><br>
-<i>Personen mit Musik gaben niedrigere Borg-Werte an (Mdn = 12) als Personen ohne Musik (Mdn = 14), U = 66,5, p < ,001, r<sub>rb</sub> = −,67.</i>
-</div>
-
-<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
-📚 Döring & Bortz (2016); Eid, Gollwitzer & Schmitt (2017); JASP Team (2024)
-</div>
-
-</section>
-
----
-## Verbundene Stichprobe (2 Gruppen) 
-### t-Test für verbundene Stichproben
-
-<span style="font-size: 1.1em;"><b>Wann passt der Test?</b></span>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin: 20px 0;">
-
-<!-- class="animate__animated animate__fadeInUp" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🎯</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Fragestellung</b></div>
-<div style="font-size: 0.9em;">Unterscheiden sich <b>zwei Messungen derselben Personen</b> im Mittelwert?</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-1s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">📏</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Daten</b></div>
-<div style="font-size: 0.9em;">Abhängige Variable <b>metrisch</b>, zwei Messungen pro Person.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-2s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">👥</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Stichprobe</b></div>
-<div style="font-size: 0.9em;"><b>Dieselben</b> Personen unter beiden Bedingungen.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-3s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">✅</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Voraussetzungen</b></div>
-<div style="font-size: 0.9em;">Die <b>Differenzen</b> sind ungefähr normalverteilt.</div>
-</div>
-
-</div>
-
-<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-🏃🏾‍♀️<b>Wirkung auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
-Dieselben 20 Personen laufen einmal <b>mit</b> und einmal <b>ohne</b> Musik (Reihenfolge ausgeglichen). Verglichen werden die Strecken pro Person.
-</div>
-
-<div style="font-size: 0.8em; opacity: 0.7;">Die Daten sind fiktiv. Im Datensatz stehen beide Messungen in zwei Spalten: <b>Strecke_mit</b> und <b>Strecke_ohne</b>.</div>
-
-<span style="font-size: 1.1em;"><b>Hypothesen</b></span>
-
-| Hypothese | Formulierung im Musikbeispiel |
-| :-- | :-- |
-| **H0** | Die mittlere Differenz der Strecken ist null (μ<sub>D</sub> = 0). |
-| **H1 (ungerichtet)** | Die mittlere Differenz ist nicht null (μ<sub>D</sub> ≠ 0). |
-| **H1 (gerichtet)** | Mit Musik ist die Strecke im Mittel größer (μ<sub>D</sub> &gt; 0). |
-
-{{1}} <section>
-
-<span style="font-size: 1.1em;"><b>Durchführung in JASP</b></span>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; margin: 20px 0;">
-
-<!-- class="animate__animated animate__fadeInUp" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">📋</div>
-<div style="text-align: center; font-size: 1.1em;"><b>1. Datenformat</b></div>
-<div style="font-size: 0.9em;">Beide Messungen stehen <b>in je einer Spalte</b> (Wide-Format), eine Zeile pro Person.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-1s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🧪</div>
-<div style="text-align: center; font-size: 1.1em;"><b>2. Analyse öffnen</b></div>
-<div style="font-size: 0.9em;">T-Tests ➜ Classical ➜ Paired Samples T-Test.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-2s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🔗</div>
-<div style="text-align: center; font-size: 1.1em;"><b>3. Variablen zuweisen</b></div>
-<div style="font-size: 0.9em;">Strecke_mit und Strecke_ohne als Paar in „Variable Pairs“.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-3s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">☑️</div>
-<div style="text-align: center; font-size: 1.1em;"><b>4. Test wählen</b></div>
-<div style="font-size: 0.9em;">Unter „Tests“ <b>Student</b> anhaken.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-4s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">➕</div>
-<div style="text-align: center; font-size: 1.1em;"><b>5. Zusatzangaben</b></div>
-<div style="font-size: 0.9em;">„Mean difference“, „Effect size“ und „Descriptives“ anhaken.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-4s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">✅</div>
-<div style="text-align: center; font-size: 1.1em;"><b>6. Voraussetzungen</b></div>
-<div style="font-size: 0.9em;">„Assumption Checks“ ➜ Normality prüft die Differenzen.</div>
-</div>
-
-</div>
-
-<div style="margin-top: 10px; padding: 8px 10px; background: #1f2933; color: #ffffff; border-radius: 8px; font-size: 0.8em;">🖥️ <b>JASP:</b> T-Tests ➜ Classical ➜ Paired Samples T-Test</div>
-<div style="height: 10px;"></div>
-
-!?[Allgemeine Einführung in JASP](https://youtu.be/Fg-V_zSgGv0) 
-
-</section>
-
-{{2}} <section>
-
-<span style="font-size: 1.1em;"><b>Ergebnis lesen</b></span>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">Paired Samples T-Test</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Messung 1</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Messung 2</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">t</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">df</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">p</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Mean Difference</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">SE Difference</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Cohen’s d</th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">Strecke_mit</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">Strecke_ohne</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">9,48</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">19</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">&lt; ,001</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">115,05</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">12,13</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">2,12</td></tr>
-</table>
-</div>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">Descriptives</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Messung</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">N</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Mean</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">SD</th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">Strecke_mit</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">20</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">2599,05</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">228,99</td></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">Strecke_ohne</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">20</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">2484,00</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">223,65</td></tr>
-</table>
-</div>
-
-<div style="font-size: 0.8em; opacity: 0.7; margin-bottom: 10px;">Fiktive Daten, nachgebaut im Stil der JASP-Ausgabe.</div>
-
-<ul style="font-size: 0.95em;">
-<li><b><i>p</i>-Wert:</b> <i>p</i> < ,001 ➜ die Differenz ist signifikant.</li>
-<li><b>Richtung:</b> Mit Musik wurde im Mittel 115,0 m weiter gelaufen.</li>
-<li><b>Cohen’s d:</b> 2,12 (bei verbundenen Stichproben bezogen auf die Standardabweichung der Differenzen), ein sehr großer Effekt.</li>
-<li><b>Konfidenzintervall:</b> 95 %-KI der Differenz [89,7; 140,4] m, es enthält die Null nicht.</li>
-</ul>
-
-<span style="font-size: 1.1em;"><b>Effektstärke einordnen</b></span>
-
-Cohen’s <i>d</i> wird wie beim t-Test für unabhängige Stichproben eingeordnet (0,2 klein, 0,5 mittel, 0,8 groß). Da die Differenzen im Beispiel kaum streuen, fällt der Wert hier sehr hoch aus.
-
-</section>
-
-{{3}} <section>
-
-<span style="font-size: 1.1em;"><b>So berichtest du das Ergebnis</b></span>
-
-<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-✍️ <b>Musterbericht (APA):</b><br>
-<i>Dieselben Personen liefen mit Musik (M = 2599,05 m, SD = 228,99) weiter als ohne Musik (M = 2484,00 m, SD = 223,65), t(19) = 9,48, p < ,001, d = 2,12.</i>
-</div>
-
+ 
+<div style="height: 15px;"></div>
+ 
+> [!NOTE] **Durchführung in JASP** (Datei `ausdauer_musik.csv`)
+> 1. T-Tests ➜ Classical ➜ Independent Samples T-Test
+> 2. *Motivation* in „Dependent Variables“, *Gruppe* in „Grouping Variable“ ziehen.
+> 3. Unter „Tests“ **Mann-Whitney** anhaken und **Student** abwählen.
+> 4. **Effect size** (rank-biserial) und **Descriptives** anhaken.
+ 
 <details>
-<summary><b>👉 Voraussetzungen prüfen und was du bei Verletzung tust</b></summary>
-
-| Voraussetzung | Prüfung in JASP | Ergebnis im Beispiel | Bei Verletzung |
-| :-- | :-- | :-- | :-- |
-| Differenzen normalverteilt | Shapiro-Wilk, Q-Q-Plot der Differenzen | <i>p</i> = ,790 ➜ erfüllt | Wilcoxon-Test |
-| Abhängige Paare | Studiendesign | dieselben Personen ➜ erfüllt | anderer Test (unabhängig) |
-
+<summary><b>👉 Klicke hier, um die JASP-Ausgabe zu sehen.</b></summary>
+ 
+**Independent Samples T-Test**
+ 
+<!-- data-type="none" -->
+| | Test | W | p | Rank-Biserial Correlation |
+| :-- | :-- | --: | --: | --: |
+| Motivation | Mann-Whitney | 70.50 | .128 | .41 |
+ 
+**Group Descriptives**
+ 
+<!-- data-type="none" -->
+| Gruppe | N | Median |
+| :-- | --: | --: |
+| mit Musik | 10 | 3.75 |
+| ohne Musik | 10 | 3.13 |
+ 
+<div style="font-size: 0.8em; opacity: 0.7;">Nachgebaut im Stil der JASP-Ausgabe.</div>
+ 
 </details>
-
-<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
-📚 Cohen (1988); Döring &a Bortz (2016); JASP Team (2024)
-</div>
-
-</section>
-
----
-
-### Wilcoxon-Test
-
-<span style="font-size: 1.1em;"><b>Wann passt der Test?</b></span>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin: 20px 0;">
-
-<!-- class="animate__animated animate__fadeInUp" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🎯</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Fragestellung</b></div>
-<div style="font-size: 0.9em;">Unterscheiden sich <b>zwei Messungen derselben Personen</b> (Rangplätze der Differenzen)?</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-1s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">📏</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Daten</b></div>
-<div style="font-size: 0.9em;">Abhängige Variable <b>ordinal</b> (oder metrisch, aber nicht normalverteilt).</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-2s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">👥</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Stichprobe</b></div>
-<div style="font-size: 0.9em;"><b>Dieselben</b> Personen unter beiden Bedingungen.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-3s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">✅</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Voraussetzungen</b></div>
-<div style="font-size: 0.9em;">Mindestens ordinale Daten, Differenzen symmetrisch verteilt.</div>
-</div>
-
-</div>
-
-<div style="border: 2px solid #2a9a50; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-📋 <b>Wirkung auf das Anstrengungsempfinden</b> 📋<br>
-Dieselben 20 Personen geben nach dem Lauf <b>mit</b> und <b>ohne</b> Musik ihren Borg-Wert an. Verglichen werden die Werte pro Person.
-</div>
-
-<span style="font-size: 1.1em;"><b>Hypothesen</b></span>
-
-| Hypothese | Formulierung im Musikbeispiel |
-| :-- | :-- |
-| **H0** | Es gibt keinen Unterschied zwischen den Borg-Werten mit und ohne Musik. |
-| **H1 (ungerichtet)** | Die Borg-Werte unterscheiden sich. |
-| **H1 (gerichtet)** | Mit Musik sind die Borg-Werte niedriger. |
-
-{{1}} <section>
-
-<span style="font-size: 1.1em;"><b>Durchführung in JASP</b></span>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; margin: 20px 0;">
-
-<!-- class="animate__animated animate__fadeInUp" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">📋</div>
-<div style="text-align: center; font-size: 1.1em;"><b>1. Datenformat</b></div>
-<div style="font-size: 0.9em;">Borg_mit und Borg_ohne in zwei Spalten, eine Zeile pro Person.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-1s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🧪</div>
-<div style="text-align: center; font-size: 1.1em;"><b>2. Analyse öffnen</b></div>
-<div style="font-size: 0.9em;">T-Tests ➜ Classical ➜ Paired Samples T-Test.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-2s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🔗</div>
-<div style="text-align: center; font-size: 1.1em;"><b>3. Variablen zuweisen</b></div>
-<div style="font-size: 0.9em;">Borg_mit und Borg_ohne als Paar in „Variable Pairs“.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-3s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">☑️</div>
-<div style="text-align: center; font-size: 1.1em;"><b>4. Test wählen</b></div>
-<div style="font-size: 0.9em;">Unter „Tests“ <b>Wilcoxon signed-rank</b> anhaken, Student abwählen.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-4s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">➕</div>
-<div style="text-align: center; font-size: 1.1em;"><b>5. Zusatzangaben</b></div>
-<div style="font-size: 0.9em;">„Effect size“ (rank-biserial) und „Descriptives“ anhaken.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-4s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🔍</div>
-<div style="text-align: center; font-size: 1.1em;"><b>6. Bindungen beachten</b></div>
-<div style="font-size: 0.9em;">Personen mit gleichem Wert in beiden Bedingungen (Differenz 0) gehen nicht in den Test ein.</div>
-</div>
-
-</div>
-
-<div style="margin-top: 10px; padding: 8px 10px; background: #1f2933; color: #ffffff; border-radius: 8px; font-size: 0.8em;">🖥️ <b>JASP:</b> T-Tests ➜ Classical ➜ Paired Samples T-Test ➜ Tests: Wilcoxon signed-rank</div>
+ 
 <div style="height: 10px;"></div>
-
-<!-- TODO: Screenshot JASP: Wilcoxon-Test -->
-
-</section>
-
-{{2}} <section>
-
-<span style="font-size: 1.1em;"><b>Ergebnis lesen</b></span>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">Paired Samples T-Test</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Messung 1</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Messung 2</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Test</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">W</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">z</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">p</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Rank-Biserial Correlation</th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">Borg_mit</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">Borg_ohne</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">Wilcoxon</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">20,0</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">−3,02</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">,002</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">−,79</td></tr>
-</table>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Ergebnis lesen</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b><i>p</i>-Wert:</b> .128 ≥ .05 ➜ der Unterschied ist <b>nicht signifikant</b>, die H0 wird beibehalten.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>W:</b> JASP nennt die Prüfgröße W. Sie entspricht dem U-Wert und wird im Bericht als <i>U</i> angegeben.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Richtung:</b> Der Median mit Musik (3.75) liegt über dem Median ohne Musik (3.13).</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Rank-biserial:</b> .41 ➜ mittlerer Effekt (ab .1 klein, ab .3 mittel, ab .5 groß).</p>
 </div>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">Descriptives</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Messung</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">N</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Median</th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">Borg_mit</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">20</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">12</td></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">Borg_ohne</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">20</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">14</td></tr>
-</table>
-</div>
-
-<div style="font-size: 0.8em; opacity: 0.7; margin-bottom: 10px;">Fiktive Daten, nachgebaut im Stil der JASP-Ausgabe.</div>
-
-<ul style="font-size: 0.95em;">
-<li><b><i>p</i>-Wert:</b> <i>p</i> = ,002 ➜ signifikant.</li>
-<li><b>W:</b> 20,0 ist die Summe der Ränge der positiven Differenzen. Hier gibt es nur wenige positive Differenzen, also sinken die Werte mit Musik bei den meisten Personen.</li>
-<li><b>Richtung:</b> Median mit Musik 12, ohne Musik 14.</li>
-<li><b>Rank-biserial:</b> −,79 ➜ großer Effekt, bei den meisten Personen sind die Werte mit Musik niedriger.</li>
-<li><b>Bindung:</b> 1 Person mit Differenz 0 ging nicht in den Test ein, ausgewertet wurden 19 Paare.</li>
-</ul>
-
-<span style="font-size: 1.1em;"><b>Effektstärke einordnen</b></span>
-
-Wie beim Mann-Whitney-Test: rank-biserial Korrelation ab ,1 klein, ab ,3 mittel, ab ,5 groß.
-
-</section>
-
-{{3}} <section>
-
-<span style="font-size: 1.1em;"><b>So berichtest du das Ergebnis</b></span>
-
-<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-✍️ <b>Musterbericht (APA):</b><br>
-<i>Mit Musik fiel das Anstrengungsempfinden niedriger aus (Mdn = 12) als ohne Musik (Mdn = 14), W = 20,0, z = −3,02, p = ,002, r<sub>rb</sub> = −,79.</i>
-</div>
-
-<details>
-<summary><b>👉 Voraussetzungen prüfen und was du bei Verletzung tust</b></summary>
-
-| Voraussetzung | Hinweis |
-| :-- | :-- |
-| Skalenniveau | mindestens ordinal |
-| Abhängige Paare | dieselben Personen in beiden Bedingungen |
-| Symmetrie der Differenzen | die Verteilung der Differenzen sollte ungefähr symmetrisch sein |
-| Differenz 0 | Paare mit gleichem Wert werden ausgeschlossen |
-
-</details>
-
-
-<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
-📚 Döring & Bortz (2016); Eid, Gollwitzer &a Schmitt (2017); JASP Team (2024)
-</div>
-
-</section>
-
----
-
-## Unabhängige Stichprobe (mehr als 2 Gruppen)
-### ANOVA (einfaktoriell)
-
-<span style="font-size: 1.1em;"><b>Wann passt der Test?</b></span>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin: 20px 0;">
-
-<!-- class="animate__animated animate__fadeInUp" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🎯</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Fragestellung</b></div>
-<div style="font-size: 0.9em;">Unterscheiden sich <b>mehr als zwei Gruppen</b> im Mittelwert?</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-1s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">📏</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Daten</b></div>
-<div style="font-size: 0.9em;">Abhängige Variable <b>metrisch</b>, Gruppenvariable nominal mit 3 oder mehr Stufen.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-2s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">👥</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Stichprobe</b></div>
-<div style="font-size: 0.9em;"><b>Verschiedene</b> Personen in den Gruppen.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-3s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">✅</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Voraussetzungen</b></div>
-<div style="font-size: 0.9em;">Normalverteilung in jeder Gruppe, gleiche Streuung, unabhängige Messungen.</div>
-</div>
-
-</div>
-
-<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-🏃🏾‍♀️ <b>Wirkung auf die Ausdauerleistung</b>🏃🏾‍♀️<br>
-Drei Gruppen mit je 15 verschiedenen Personen laufen <b>ohne Musik</b>, mit <b>langsamer Musik</b> oder mit <b>schneller Musik</b>. Verglichen werden die mittleren Strecken.
-</div>
-
-<span style="font-size: 1.1em;"><b>Hypothesen</b></span>
-
-| Hypothese | Formulierung im Musikbeispiel |
-| :-- | :-- |
-| **H0** | Alle drei Gruppen haben dieselbe mittlere Strecke (μ<sub>ohne</sub> = μ<sub>langsam</sub> = μ<sub>schnell</sub>). |
-| **H1 (ungerichtet)** | Mindestens zwei Gruppen unterscheiden sich in der mittleren Strecke. |
-
-{{1}} <section>
-
-<span style="font-size: 1.1em;"><b>Durchführung in JASP</b></span>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; margin: 20px 0;">
-
-<!-- class="animate__animated animate__fadeInUp" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🏷️</div>
-<div style="text-align: center; font-size: 1.1em;"><b>1. Variablen einstellen</b></div>
-<div style="font-size: 0.9em;">Musikbedingung nominal, Strecke scale.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-1s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🧪</div>
-<div style="text-align: center; font-size: 1.1em;"><b>2. Analyse öffnen</b></div>
-<div style="font-size: 0.9em;">ANOVA ➜ Classical ➜ ANOVA.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-2s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🔗</div>
-<div style="text-align: center; font-size: 1.1em;"><b>3. Variablen zuweisen</b></div>
-<div style="font-size: 0.9em;">Strecke in „Dependent Variable“, Musikbedingung in „Fixed Factors“.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-3s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">➕</div>
-<div style="text-align: center; font-size: 1.1em;"><b>4. Effektstärke</b></div>
-<div style="font-size: 0.9em;">Unter „Display“ „Effect size“ (η²) anhaken.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-4s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🔍</div>
-<div style="text-align: center; font-size: 1.1em;"><b>5. Post-hoc-Tests</b></div>
-<div style="font-size: 0.9em;">Unter „Post Hoc Tests“ den Faktor ins rechte Feld ziehen, „Tukey“ anhaken.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-4s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">✅</div>
-<div style="text-align: center; font-size: 1.1em;"><b>6. Voraussetzungen</b></div>
-<div style="font-size: 0.9em;">„Assumption Checks“ ➜ Homogeneity tests und Q-Q plot anhaken.</div>
-</div>
-
-</div>
-
-<div style="margin-top: 10px; padding: 8px 10px; background: #1f2933; color: #ffffff; border-radius: 8px; font-size: 0.8em;">🖥️ <b>JASP:</b> ANOVA ➜ Classical ➜ ANOVA</div>
+ 
 <div style="height: 10px;"></div>
-
-<!-- TODO: Screenshot JASP: ANOVA (einfaktoriell) -->
-
-</section>
-
-{{2}} <section>
-
-<span style="font-size: 1.1em;"><b>Ergebnis lesen</b></span>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">ANOVA – Strecke</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Cases</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Sum of Squares</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">df</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Mean Square</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">F</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">p</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">η²</th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">Musikbedingung</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">645447</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">2</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">322723</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">16,92</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">&lt; ,001</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">,45</td></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">Residuals</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">801191</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">42</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">19076</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;"></td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;"></td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;"></td></tr>
-</table>
+ 
+<div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
+📌 <b>Merke:</b> Nicht signifikant heißt nicht „kein Effekt“. Der Effekt ist mittelgroß, aber mit 10 Personen pro Gruppe ist die Teststärke gering (β-Fehler, Kurs <i>Grundlagen statistischer Tests</i>). Ein t-Test würde hier zum selben Schluss kommen (<i>t</i>(18) = 1.80, <i>p</i> = .088).
 </div>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">Post Hoc Tests – Tukey</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Vergleich</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Mean Difference</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">p<sub>tukey</sub></th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">ohne – langsam</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">−136,6</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">,026</td></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">ohne – schnell</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">−293,1</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">&lt; ,001</td></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">langsam – schnell</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">−156,5</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">,009</td></tr>
-</table>
-</div>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">Descriptives</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Gruppe</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">N</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Mean</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">SD</th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">ohne Musik</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">15</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">2399,53</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">156,38</td></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">langsame Musik</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">15</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">2536,13</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">107,91</td></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">schnelle Musik</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">15</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">2692,67</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">145,36</td></tr>
-</table>
-</div>
-
-<div style="font-size: 0.8em; opacity: 0.7; margin-bottom: 10px;">Fiktive Daten, nachgebaut im Stil der JASP-Ausgabe.</div>
-
-<ul style="font-size: 0.95em;">
-<li><b>Omnibustest:</b> F(2, 42) = 16,92, <i>p</i> < ,001. Mindestens zwei Gruppen unterscheiden sich, aber noch nicht, <i>welche</i>.</li>
-<li><b>Post-hoc-Tests:</b> Erst dann schaust du in die Tukey-Tabelle. Hier unterscheiden sich alle drei Paare signifikant (kleinstes <i>p</i> = ,026).</li>
-<li><b>η²:</b> ,45 ➜ rund 45 % der Streuung der Strecken lassen sich durch die Musikbedingung erklären (großer Effekt).</li>
-<li><b>Warum nicht mehrere t-Tests?</b> Jeder zusätzliche Test erhöht das Risiko, einen Unterschied fälschlich als signifikant zu werten (α-Fehler-Kumulierung). Die ANOVA prüft alle Gruppen gemeinsam.</li>
-</ul>
-
-<span style="font-size: 1.1em;"><b>Effektstärke einordnen</b></span>
-
-η²: ab ,01 klein, ab ,06 mittel, ab ,14 groß (Cohen, 1988).
-
-</section>
-
-{{3}} <section>
-
-<span style="font-size: 1.1em;"><b>So berichtest du das Ergebnis</b></span>
-
-<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
+ 
+<div style="height: 15px;"></div>
+ 
+<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; color: #1f2933;">
 ✍️ <b>Musterbericht (APA):</b><br>
-<i>Die Strecke unterschied sich zwischen den drei Bedingungen, F(2, 42) = 16,92, p < ,001, η² = ,45. Tukey-Post-hoc-Tests zeigten, dass mit schneller Musik (M = 2692,67 m, SD = 145,36) weiter gelaufen wurde als mit langsamer Musik (M = 2536,13 m, SD = 107,91; p = ,009) und ohne Musik (M = 2399,53 m, SD = 156,38; p < ,001).</i>
+Die Laufmotivation unterschied sich nicht signifikant zwischen Personen mit Musik (<i>Mdn</i> = 3.75) und ohne Musik (<i>Mdn</i> = 3.13), <i>U</i> = 70.5, <i>p</i> = .128, <i>r</i><sub>rb</sub> = .41.
 </div>
-
-<details>
-<summary><b>👉 Voraussetzungen prüfen und was du bei Verletzung tust</b></summary>
-
-| Voraussetzung | Prüfung in JASP | Ergebnis im Beispiel | Bei Verletzung |
-| :-- | :-- | :-- | :-- |
-| Normalverteilung | Q-Q-Plot der Residuen, Shapiro-Wilk je Gruppe | <i>p</i> = ,231; ,818; ,188 ➜ erfüllt | Kruskal-Wallis-Test |
-| Gleiche Streuung | Levene-Test | <i>p</i> = ,448 ➜ erfüllt | Welch-Korrektur („Homogeneity corrections“) |
-| Unabhängigkeit | Studiendesign | verschiedene Personen ➜ erfüllt | ANOVA mit Messwiederholung |
-
-</details>
-
+ 
+<div style="height: 15px;"></div>
 <div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
-📚 Cohen (1988); Döring & Bortz (2016); Eid, Gollwitzer & Schmitt (2017); JASP Team (2024)
+📚 Cohen (1988); Eid, Gollwitzer & Schmitt (2017); JASP Team (2024)
 </div>
-
-</section>
-
+ 
+[⬅️ Zurück zum Entscheidungsbaum](#entscheidungsbaum)
+ 
 ---
-
-### Kruskal-Wallis-Test
-
-<span style="font-size: 1.1em;"><b>Wann passt der Test?</b></span>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin: 20px 0;">
-
-<!-- class="animate__animated animate__fadeInUp" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🎯</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Fragestellung</b></div>
-<div style="font-size: 0.9em;">Unterscheiden sich <b>mehr als zwei Gruppen</b> in der zentralen Tendenz?</div>
+ 
+### Zwei abhängige Messungen
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Jetzt werden <b>dieselben</b> Personen mehrfach gemessen. Weil jede Person mit sich selbst verglichen wird, fallen Unterschiede zwischen den Personen (z. B. Fitness) weg. Deshalb finden diese Tests einen Effekt oft schon mit weniger Personen.
 </div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-1s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">📏</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Daten</b></div>
-<div style="font-size: 0.9em;">Abhängige Variable <b>ordinal</b> (oder metrisch, aber nicht normalverteilt).</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Studiendesign: Erweiterung von ausdauer_musik</b> 🏃🏾‍♀️<br>
+Die 20 Personen aus <code>ausdauer_musik.csv</code> laufen in den folgenden Wochen noch einmal, und zwar jeweils in den Bedingungen, die sie noch nicht hatten: <b>ohne Musik</b>, <b>mit Musik</b> und <b>mit schneller Musik</b>. Nach jedem Lauf füllen sie den Motivationsfragebogen aus. Für B nutzen wir nur die Bedingungen ohne und mit Musik, für D alle drei.
 </div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-2s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">👥</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Stichprobe</b></div>
-<div style="font-size: 0.9em;"><b>Verschiedene</b> Personen in den Gruppen.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-3s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">✅</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Voraussetzungen</b></div>
-<div style="font-size: 0.9em;">Unabhängige Messungen, mindestens ordinale Daten, ähnlich geformte Verteilungen.</div>
-</div>
-
-</div>
-
-<div style="border: 2px solid #2a9a50; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-📋 <b>Wirkung auf das Anstrengungsempfinden</b>📋<br>
-Drei Gruppen mit je 15 verschiedenen Personen laufen <b>ohne Musik</b>, mit <b>langsamer</b> oder mit <b>schneller Musik</b>. Verglichen werden die Borg-Werte.
-</div>
-
-<span style="font-size: 1.1em;"><b>Hypothesen</b></span>
-
-| Hypothese | Formulierung im Musikbeispiel |
-| :-- | :-- |
-| **H0** | Die Verteilung der Borg-Werte ist in allen drei Gruppen gleich. |
-| **H1 (ungerichtet)** | Mindestens eine Gruppe unterscheidet sich in der Verteilung der Borg-Werte. |
-
-{{1}} <section>
-
-<span style="font-size: 1.1em;"><b>Durchführung in JASP</b></span>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; margin: 20px 0;">
-
-<!-- class="animate__animated animate__fadeInUp" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🏷️</div>
-<div style="text-align: center; font-size: 1.1em;"><b>1. Variablen einstellen</b></div>
-<div style="font-size: 0.9em;">Musikbedingung nominal, Borg-Wert ordinal.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-1s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🧪</div>
-<div style="text-align: center; font-size: 1.1em;"><b>2. Analyse öffnen</b></div>
-<div style="font-size: 0.9em;">ANOVA ➜ Classical ➜ ANOVA.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-2s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🔗</div>
-<div style="text-align: center; font-size: 1.1em;"><b>3. Variablen zuweisen</b></div>
-<div style="font-size: 0.9em;">Borg-Wert in „Dependent Variable“, Musikbedingung in „Fixed Factors“.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-3s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">☑️</div>
-<div style="text-align: center; font-size: 1.1em;"><b>4. Kruskal-Wallis</b></div>
-<div style="font-size: 0.9em;">Den Bereich „Nonparametrics“ öffnen, den Faktor ins rechte Feld ziehen.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-4s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🔍</div>
-<div style="text-align: center; font-size: 1.1em;"><b>5. Post-hoc-Tests</b></div>
-<div style="font-size: 0.9em;">In „Nonparametrics“ „Dunn’s post hoc test“ anhaken (mit Bonferroni-Korrektur).</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-4s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">📊</div>
-<div style="text-align: center; font-size: 1.1em;"><b>6. Kennwerte</b></div>
-<div style="font-size: 0.9em;">„Descriptives“ anhaken, um Mediane je Gruppe zu sehen.</div>
-</div>
-
-</div>
-
-<div style="margin-top: 10px; padding: 8px 10px; background: #1f2933; color: #ffffff; border-radius: 8px; font-size: 0.8em;">🖥️ <b>JASP:</b> ANOVA ➜ Classical ➜ ANOVA ➜ Nonparametrics (Kruskal-Wallis)</div>
-<div style="height: 10px;"></div>
-
-<!-- TODO: Screenshot JASP: Kruskal-Wallis-Test -->
-
-</section>
-
-{{2}} <section>
-
-<span style="font-size: 1.1em;"><b>Ergebnis lesen</b></span>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">Kruskal-Wallis Test</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Faktor</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Statistic</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">df</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">p</th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">Musikbedingung</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">22,68</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">2</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">&lt; ,001</td></tr>
-</table>
-</div>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">Dunn’s Post Hoc Test</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Vergleich</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">z</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">p<sub>bonf</sub></th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">ohne – langsam</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">3,85</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">&lt; ,001</td></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">ohne – schnell</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">4,35</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">&lt; ,001</td></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">langsam – schnell</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">0,51</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">1,000</td></tr>
-</table>
-</div>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">Descriptives</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Gruppe</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">N</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Median</th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">ohne Musik</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">15</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">14</td></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">langsame Musik</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">15</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">12</td></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">schnelle Musik</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">15</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">12</td></tr>
-</table>
-</div>
-
-<div style="font-size: 0.8em; opacity: 0.7; margin-bottom: 10px;">Fiktive Daten, nachgebaut im Stil der JASP-Ausgabe.</div>
-
-<ul style="font-size: 0.95em;">
-<li><b>Omnibustest:</b> H(2) = 22,68, <i>p</i> < ,001 ➜ mindestens eine Gruppe unterscheidet sich.</li>
-<li><b>Post-hoc-Tests:</b> Ohne Musik gegen langsame und gegen schnelle Musik ist signifikant, langsame gegen schnelle Musik nicht (p<sub>bonf</sub> = 1,000).</li>
-<li><b>Effektstärke ε²:</b> ,52 ➜ großer Effekt (JASP gibt sie nicht direkt aus, du berechnest ε² = H·(N+1) / (N²−1) von Hand).</li>
-<li><b>Hinweis:</b> Die Post-hoc-Tests nutzen eine Korrektur für mehrfaches Testen (Bonferroni), deshalb steht p<sub>bonf</sub> in der Tabelle.</li>
-</ul>
-
-<span style="font-size: 1.1em;"><b>Effektstärke einordnen</b></span>
-
-ε²: ab ,01 klein, ab ,08 mittel, ab ,26 groß (Tomczak & Tomczak, 2014). Die Faustwerte sind weniger einheitlich als bei d oder η², berichte deshalb immer auch die Mediane.
-
-</section>
-
-{{3}} <section>
-
-<span style="font-size: 1.1em;"><b>So berichtest du das Ergebnis</b></span>
-
-<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-✍️ <b>Musterbericht (APA):</b><br>
-<i>Der Borg-Wert unterschied sich zwischen den Bedingungen, H(2) = 22,68, p < ,001, ε² = ,52. Dunn-Post-hoc-Tests (Bonferroni-korrigiert) zeigten niedrigere Werte mit langsamer (Mdn = 12) und schneller Musik (Mdn = 12) als ohne Musik (Mdn = 14); langsame und schnelle Musik unterschieden sich nicht (p = 1,000).</i>
-</div>
-
+ 
+<div style="height: 15px;"></div>
+ 
+> [!NOTE] **Aufgabe**
+> 1. Kopiere die CSV-Daten und speichere sie als `ausdauer_musik_messwiederholung.csv`.
+> 2. Öffne die Datei in JASP. Alle Strecken- und Motivationsspalten auf *Scale* stellen.
+> 3. Beachte: Bei abhängigen Messungen steht **jede Messung in einer eigenen Spalte**, eine Zeile pro Person (Wide-Format).
+ 
 <details>
-<summary><b>👉 Voraussetzungen prüfen und was du bei Verletzung tust</b></summary>
-
-| Voraussetzung | Hinweis |
-| :-- | :-- |
-| Skalenniveau | mindestens ordinal |
-| Unabhängigkeit | verschiedene Personen in den Gruppen |
-| Verteilungsform | für die Deutung als Medianvergleich sollten die Verteilungen ähnlich geformt sein |
-| Gruppengröße | kleine Gruppen (unter 5) liefern unsichere Ergebnisse |
-
+<summary><b>👉 Klicke hier, um die CSV-Daten zum Kopieren zu sehen.</b></summary>
+ 
+``` text
+Person,Strecke_ohne,Strecke_mit,Strecke_schnell,Motivation_ohne,Motivation_mit,Motivation_schnell
+1,2350,2450,2500,1.75,2.25,2.5
+2,2480,2460,2430,3.5,3.75,3.75
+3,2410,2540,2620,3.25,3.75,4.0
+4,2600,2640,2600,4.25,4.5,4.75
+5,2290,2440,2500,4.0,4.25,4.75
+6,2520,2610,2650,3.0,3.5,3.5
+7,2450,2420,2510,3.75,3.5,3.75
+8,2380,2490,2470,2.5,4.5,4.75
+9,2550,2620,2650,2.0,3.75,4.25
+10,2470,2610,2680,2.25,2.75,3.0
+11,2440,2500,2540,3.5,3.75,3.75
+12,2500,2620,2570,2.0,2.5,2.75
+13,2490,2480,2490,2.75,3.0,3.5
+14,2600,2710,2760,4.5,4.75,5.0
+15,2410,2440,2520,2.25,3.75,3.75
+16,2500,2590,2620,3.5,4.0,4.25
+17,2500,2650,2630,4.0,4.25,4.5
+18,2490,2530,2590,4.0,4.0,4.0
+19,2630,2760,2800,2.5,3.0,3.5
+20,2560,2560,2610,1.5,3.5,3.75
+```
+ 
+Die Werte aus dem ersten Lauf (Personen 1–10 ohne Musik, Personen 11–20 mit Musik) stammen aus <code>ausdauer_musik.csv</code>.
+ 
 </details>
-
-<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
-📚 Döring & Bortz (2016); Eid, Gollwitzer & Schmitt (2017); Tomczak & Tomczak (2014); JASP Team (2024)
-</div>
-
-</section>
-
+ 
+<div style="height: 10px;"></div>
+ 
+➜ Weiter zu: [t-Test für verbundene Stichproben](#t-test-für-verbundene-stichproben) · [Wilcoxon-Test](#wilcoxon-test)
+ 
 ---
-## Verbundene Stichprobe (mehr als 2 Gruppen)
-### ANOVA mit Messwiederholung
-
-<span style="font-size: 1.1em;"><b>Wann passt der Test?</b></span>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin: 20px 0;">
-
-<!-- class="animate__animated animate__fadeInUp" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🎯</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Fragestellung</b></div>
-<div style="font-size: 0.9em;">Unterscheiden sich <b>mehr als zwei Messungen derselben Personen</b> im Mittelwert?</div>
+ 
+#### t-Test für verbundene Stichproben
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Der t-Test für verbundene Stichproben berechnet für jede Person die Differenz zwischen beiden Messungen und prüft, ob diese Differenzen im Mittel von null abweichen.
 </div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-1s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">📏</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Daten</b></div>
-<div style="font-size: 0.9em;">Abhängige Variable <b>metrisch</b>, mindestens drei Messungen pro Person.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-2s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">👥</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Stichprobe</b></div>
-<div style="font-size: 0.9em;"><b>Dieselben</b> Personen unter allen Bedingungen.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-3s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">✅</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Voraussetzungen</b></div>
-<div style="font-size: 0.9em;">Normalverteilung, Sphärizität (gleiche Varianz der Differenzen).</div>
-</div>
-
-</div>
-
-<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-🏃🏾‍♀️ <b>Wirkung auf die Ausdauerleistung</b>🏃🏾‍♀️<br>
-Dieselben 15 Personen laufen <b>ohne Musik</b>, mit <b>langsamer</b> und mit <b>schneller Musik</b> (Reihenfolge ausgeglichen). Verglichen werden die Strecken.
-</div>
-
-<span style="font-size: 1.1em;"><b>Hypothesen</b></span>
-
-| Hypothese | Formulierung im Musikbeispiel |
+ 
+<div style="height: 15px;"></div>
+ 
+<!-- data-type="none" -->
+| Wann passt der Test? | |
 | :-- | :-- |
-| **H0** | Die mittlere Strecke ist unter allen drei Bedingungen gleich. |
-| **H1 (ungerichtet)** | Mindestens zwei Bedingungen unterscheiden sich in der mittleren Strecke. |
-
-{{1}} <section>
-
-<span style="font-size: 1.1em;"><b>Durchführung in JASP</b></span>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; margin: 20px 0;">
-
-<!-- class="animate__animated animate__fadeInUp" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">📋</div>
-<div style="text-align: center; font-size: 1.1em;"><b>1. Datenformat</b></div>
-<div style="font-size: 0.9em;">Drei Spalten: Strecke_ohne, Strecke_langsam, Strecke_schnell. Eine Zeile pro Person.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-1s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🧪</div>
-<div style="text-align: center; font-size: 1.1em;"><b>2. Analyse öffnen</b></div>
-<div style="font-size: 0.9em;">ANOVA ➜ Classical ➜ Repeated Measures ANOVA.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-2s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🔗</div>
-<div style="text-align: center; font-size: 1.1em;"><b>3. Faktor anlegen</b></div>
-<div style="font-size: 0.9em;">Faktor „Musik“ mit den Stufen ohne, langsam, schnell definieren und die Spalten den Stufen zuordnen.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-3s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">➕</div>
-<div style="text-align: center; font-size: 1.1em;"><b>4. Effektstärke</b></div>
-<div style="font-size: 0.9em;">„Effect size“ (η²p) anhaken.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-4s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🔍</div>
-<div style="text-align: center; font-size: 1.1em;"><b>5. Post-hoc-Tests</b></div>
-<div style="font-size: 0.9em;">„Post Hoc Tests“ ➜ Faktor „Musik“ ➜ Bonferroni anhaken.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-4s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">✅</div>
-<div style="text-align: center; font-size: 1.1em;"><b>6. Sphärizität</b></div>
-<div style="font-size: 0.9em;">„Assumption Checks“ ➜ Sphericity tests anhaken, bei Verletzung Greenhouse-Geisser wählen.</div>
-</div>
-
-</div>
-
-<div style="margin-top: 10px; padding: 8px 10px; background: #1f2933; color: #ffffff; border-radius: 8px; font-size: 0.8em;">🖥️ <b>JASP:</b> ANOVA ➜ Classical ➜ Repeated Measures ANOVA</div>
+| 🎯 **Fragestellung** | Unterscheiden sich **zwei Messungen derselben Personen** im Mittelwert? |
+| 📏 **Daten** | AV metrisch, zwei Messungen pro Person |
+| 👥 **Stichprobe** | **dieselben** Personen unter beiden Bedingungen |
+| ✅ **Voraussetzungen** | die **Differenzen** sind annähernd normalverteilt |
+ 
 <div style="height: 10px;"></div>
-
-<!-- TODO: Screenshot JASP: ANOVA mit Messwiederholung -->
-
-</section>
-
-{{2}} <section>
-
-<span style="font-size: 1.1em;"><b>Ergebnis lesen</b></span>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">Test of Sphericity</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;"></th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Mauchly’s W</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">p</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Greenhouse-Geisser ε</th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">Musik</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">0,67</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">,073</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">0,75</td></tr>
-</table>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Wirkung von Musik auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>H0:</b> Die mittlere Differenz der Strecken ist null (μ<sub>D</sub> = 0).</p>
+<p style="margin: 0.5rem 0 0 0;"><b>H1:</b> Die mittlere Differenz ist nicht null (μ<sub>D</sub> ≠ 0).</p>
 </div>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">Within Subjects Effects</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Cases</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Sphericity Correction</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">df</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">F</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">p</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">η²p</th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">Musik</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">None</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">2; 28</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">51,66</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">&lt; ,001</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">,79</td></tr>
-</table>
-</div>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">Post Hoc Tests – Bonferroni</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Vergleich</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">t</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">p<sub>bonf</sub></th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">ohne – langsam</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">−8,40</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">&lt; ,001</td></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">ohne – schnell</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">−8,11</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">&lt; ,001</td></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">langsam – schnell</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">−4,00</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">,004</td></tr>
-</table>
-</div>
-
-<div style="font-size: 0.8em; opacity: 0.7; margin-bottom: 10px;">Fiktive Daten, nachgebaut im Stil der JASP-Ausgabe.</div>
-
-<ul style="font-size: 0.95em;">
-<li><b>Sphärizität zuerst:</b> Mauchly-Test <i>p</i> = ,073 ➜ nicht signifikant, die Annahme gilt (Zeile „None“ lesen). Wäre er signifikant, nimmst du die Zeile „Greenhouse-Geisser“.</li>
-<li><b>Haupteffekt:</b> F(2, 28) = 51,66, <i>p</i> < ,001 ➜ mindestens zwei Bedingungen unterscheiden sich.</li>
-<li><b>Post-hoc-Tests:</b> Alle drei Paarvergleiche sind nach Bonferroni-Korrektur signifikant.</li>
-<li><b>η²p:</b> ,79 ➜ großer Effekt.</li>
-</ul>
-
-<span style="font-size: 1.1em;"><b>Effektstärke einordnen</b></span>
-
-η²p: ab ,01 klein, ab ,06 mittel, ab ,14 groß (Cohen, 1988).
-
-</section>
-
-{{3}} <section>
-
-<span style="font-size: 1.1em;"><b>So berichtest du das Ergebnis</b></span>
-
-<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-✍️ <b>Musterbericht (APA):</b><br>
-<i>Die Strecke unterschied sich zwischen den Bedingungen, F(2, 28) = 51,66, p < ,001, η²p = ,79. Bonferroni-korrigierte Vergleiche zeigten, dass die Strecke ohne Musik (M = 2447,93 m, SD = 151,50) kürzer war als mit langsamer (M = 2557,07 m, SD = 145,98) und mit schneller Musik (M = 2623,27 m, SD = 118,95); auch langsame und schnelle Musik unterschieden sich (p = ,004).</i>
-</div>
-
+ 
+<div style="height: 15px;"></div>
+ 
+> [!NOTE] **Durchführung in JASP** (Datei `ausdauer_musik_messwiederholung.csv`)
+> 1. T-Tests ➜ Classical ➜ Paired Samples T-Test
+> 2. *Strecke_mit* und *Strecke_ohne* als Paar in „Variable Pairs“ ziehen.
+> 3. Unter „Tests“ **Student** anhaken.
+> 4. **Mean difference**, **Effect size** und **Descriptives** anhaken.
+> 5. Unter „Assumption Checks“ **Normality** anhaken. JASP prüft dabei automatisch die Differenzen.
+ 
+JASP VIDEO EINFÜGEN
+ 
 <details>
-<summary><b>👉 Voraussetzungen prüfen und was du bei Verletzung tust</b></summary>
-
-| Voraussetzung | Prüfung in JASP | Ergebnis im Beispiel | Bei Verletzung |
-| :-- | :-- | :-- | :-- |
-| Sphärizität | Mauchly-Test | <i>p</i> = ,073 ➜ erfüllt | Greenhouse-Geisser-Korrektur |
-| Normalverteilung | Q-Q-Plot | annähernd erfüllt | Friedman-Test |
-| Abhängige Messungen | Studiendesign | dieselben Personen ➜ erfüllt | ANOVA (unabhängig) |
-
+<summary><b>👉 Klicke hier, um die JASP-Ausgabe zu sehen.</b></summary>
+ 
+**Paired Samples T-Test**
+ 
+<!-- data-type="none" -->
+| Measure 1 | Measure 2 | t | df | p | Mean Difference | SE Difference | Cohen's d |
+| :-- | :-- | --: | --: | --: | --: | --: | --: |
+| Strecke mit Musik | Strecke ohne Musik | 5.75 | 19 | ≤ .001 | 75.00 | 13.05 | 1.29 |
+ 
+**Descriptives**
+ 
+<!-- data-type="none" -->
+| | N | Mean | SD |
+| :-- | --: | --: | --: |
+| Strecke_mit | 20 | 2556.00 | 96.38 |
+| Strecke_ohne | 20 | 2481.00 | 86.14 |
+ 
+<div style="font-size: 0.8em; opacity: 0.7;">Nachgebaut im Stil der JASP-Ausgabe.</div>
+ 
 </details>
-
-<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
-📚 Cohen (1988); Döring & Bortz (2016); Eid, Gollwitzer & Schmitt (2017); JASP Team (2024)
-</div>
-
-</section>
-
----
-
-### Friedman-Test
-
-<span style="font-size: 1.1em;"><b>Wann passt der Test?</b></span>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin: 20px 0;">
-
-<!-- class="animate__animated animate__fadeInUp" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🎯</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Fragestellung</b></div>
-<div style="font-size: 0.9em;">Unterscheiden sich <b>mehr als zwei Messungen derselben Personen</b> in der zentralen Tendenz?</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-1s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">📏</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Daten</b></div>
-<div style="font-size: 0.9em;">Abhängige Variable <b>ordinal</b> (oder metrisch, aber nicht normalverteilt).</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-2s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">👥</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Stichprobe</b></div>
-<div style="font-size: 0.9em;"><b>Dieselben</b> Personen unter allen Bedingungen.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-3s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">✅</div>
-<div style="text-align: center; font-size: 1.1em;"><b>Voraussetzungen</b></div>
-<div style="font-size: 0.9em;">Mindestens ordinale Daten, abhängige Messungen.</div>
-</div>
-
-</div>
-
-<div style="border: 2px solid #2a9a50; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
-📋 <b>Wirkung auf das Anstrengungsempfinden</b> 📋<br>
-Dieselben 15 Personen geben nach dem Lauf <b>ohne Musik</b>, mit <b>langsamer</b> und mit <b>schneller Musik</b> ihren Borg-Wert an.
-</div>
-
-<span style="font-size: 1.1em;"><b>Hypothesen</b></span>
-
-| Hypothese | Formulierung im Musikbeispiel |
-| :-- | :-- |
-| **H0** | Die Borg-Werte unterscheiden sich unter den drei Bedingungen nicht. |
-| **H1 (ungerichtet)** | Mindestens eine Bedingung unterscheidet sich. |
-
-{{1}} <section>
-
-<span style="font-size: 1.1em;"><b>Durchführung in JASP</b></span>
-
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; margin: 20px 0;">
-
-<!-- class="animate__animated animate__fadeInUp" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">📋</div>
-<div style="text-align: center; font-size: 1.1em;"><b>1. Datenformat</b></div>
-<div style="font-size: 0.9em;">Drei Spalten: Borg_ohne, Borg_langsam, Borg_schnell, eine Zeile pro Person.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-1s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🧪</div>
-<div style="text-align: center; font-size: 1.1em;"><b>2. Analyse öffnen</b></div>
-<div style="font-size: 0.9em;">ANOVA ➜ Classical ➜ Repeated Measures ANOVA.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-2s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🔗</div>
-<div style="text-align: center; font-size: 1.1em;"><b>3. Faktor anlegen</b></div>
-<div style="font-size: 0.9em;">Faktor „Musik“ mit drei Stufen definieren, Spalten zuordnen.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-3s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">☑️</div>
-<div style="text-align: center; font-size: 1.1em;"><b>4. Friedman</b></div>
-<div style="font-size: 0.9em;">Den Bereich „Nonparametrics“ öffnen, den Faktor ins rechte Feld ziehen.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-4s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">🔍</div>
-<div style="text-align: center; font-size: 1.1em;"><b>5. Post-hoc-Tests</b></div>
-<div style="font-size: 0.9em;">„Conover’s post hoc tests“ anhaken.</div>
-</div>
-
-<!-- class="animate__animated animate__fadeInUp animate__delay-4s" -->
-<div style="background: #f6f1fa; border: 2px solid #a74ebd; border-radius: 12px; padding: 15px; color: #1f2933;">
-<div style="font-size: 2em; text-align: center;">📊</div>
-<div style="text-align: center; font-size: 1.1em;"><b>6. Kennwerte</b></div>
-<div style="font-size: 0.9em;">„Descriptives“ anhaken, um Mediane zu sehen.</div>
-</div>
-
-</div>
-
-<div style="margin-top: 10px; padding: 8px 10px; background: #1f2933; color: #ffffff; border-radius: 8px; font-size: 0.8em;">🖥️ <b>JASP:</b> ANOVA ➜ Classical ➜ Repeated Measures ANOVA ➜ Nonparametrics (Friedman)</div>
+ 
 <div style="height: 10px;"></div>
-
-<!-- TODO: Screenshot JASP: Friedman-Test -->
-
-</section>
-
-{{2}} <section>
-
-<span style="font-size: 1.1em;"><b>Ergebnis lesen</b></span>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">Friedman Test</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Faktor</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">χ²</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">df</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">p</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Kendall’s W</th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">Musik</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">13,78</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">2</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">,001</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">,46</td></tr>
-</table>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Ergebnis lesen</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Normalverteilt?</b> Shapiro-Wilk für die Differenzen <i>p</i> = .131 ➜ ja, der t-Test passt.</p>
+<p style="margin: 0.5rem 0 0 0;"><b><i>p</i>-Wert:</b> ≤ .001 ➜ die Differenz ist signifikant.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Richtung:</b> Mit Musik liefen die Personen im Mittel 75 m weiter.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Cohen's <i>d</i>:</b> 1.29 ➜ großer Effekt. Bei verbundenen Stichproben bezieht JASP <i>d</i> auf die Streuung der Differenzen.</p>
 </div>
-
-<div style="overflow-x: auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 10px; margin: 10px 0; color: #1f2933; font-size: 0.85em;">
-<div style="font-weight: bold; margin-bottom: 6px;">Descriptives</div>
-<table style="border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums;">
-<tr><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Bedingung</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">N</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Median</th><th style="padding: 6px 10px; text-align: right; border-bottom: 2px solid #94a3b8;">Mean Rank</th></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">ohne Musik</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">15</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">14</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">2,73</td></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">langsame Musik</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">15</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">13</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">1,73</td></tr>
-<tr><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">schnelle Musik</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">15</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">12</td><td style="padding: 6px 10px; text-align: right; border-bottom: 1px solid #e2e8f0;">1,53</td></tr>
-</table>
-</div>
-
-<div style="font-size: 0.8em; opacity: 0.7; margin-bottom: 10px;">Fiktive Daten, nachgebaut im Stil der JASP-Ausgabe.</div>
-
-<ul style="font-size: 0.95em;">
-<li><b>Teststatistik:</b> χ²(2) = 13,78, <i>p</i> = ,001 ➜ mindestens eine Bedingung unterscheidet sich.</li>
-<li><b>Mittlere Ränge:</b> ohne Musik 2,73, langsam 1,73, schnell 1,53 ➜ je schneller die Musik, desto niedriger die Borg-Werte.</li>
-<li><b>Kendall’s W:</b> ,46 ➜ starke Übereinstimmung der Rangfolge über die Personen hinweg (großer Effekt).</li>
-<li><b>Post-hoc-Tests:</b> Die Paarvergleiche (Conover) liest du wie beim Kruskal-Wallis-Test: signifikant, wenn p<sub>bonf</sub> &lt; ,05.</li>
-</ul>
-
-<span style="font-size: 1.1em;"><b>Effektstärke einordnen</b></span>
-
-Kendall’s W: ab ,1 klein, ab ,3 mittel, ab ,5 groß (Cohen, 1988). W = ,46 liegt an der Grenze zwischen mittel und groß.
-
-</section>
-
-{{3}} <section>
-
-<span style="font-size: 1.1em;"><b>So berichtest du das Ergebnis</b></span>
-
-<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; margin: 10px 0; color: #1f2933;">
+ 
+<div style="height: 15px;"></div>
+ 
+<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; color: #1f2933;">
 ✍️ <b>Musterbericht (APA):</b><br>
-<i>Der Borg-Wert unterschied sich zwischen den drei Bedingungen, χ²(2) = 13,78, p = ,001, W = ,46. Die Mediane lagen ohne Musik bei 14, mit langsamer Musik bei 13 und mit schneller Musik bei 12.</i>
+Die Teilnehmenden liefen mit Musik (<i>M</i> = 2556 m, <i>SD</i> = 96.38) weiter als ohne Musik (<i>M</i> = 2481 m, <i>SD</i> = 86.14), <i>t</i>(19) = 5.75, <i>p</i> ≤ .001, <i>d</i> = 1.29.
 </div>
-
+ 
+<div style="height: 15px;"></div>
+ 
 <details>
-<summary><b>👉 Voraussetzungen prüfen und was du bei Verletzung tust</b></summary>
-
-| Voraussetzung | Hinweis |
-| :-- | :-- |
-| Skalenniveau | mindestens ordinal |
-| Abhängige Messungen | dieselben Personen unter allen Bedingungen |
-| Vollständige Daten | Personen mit fehlenden Werten werden ausgeschlossen |
-| Gebundene Ränge | gleiche Werte innerhalb einer Person werden mit mittleren Rängen berücksichtigt |
-
+<summary><b>👉 Was tust du, wenn eine Voraussetzung verletzt ist?</b></summary>
+ 
+<!-- data-type="none" -->
+| Voraussetzung | Prüfung in JASP | Bei Verletzung |
+| :-- | :-- | :-- |
+| Differenzen normalverteilt | Shapiro-Wilk, Q-Q-Plot | [Wilcoxon-Test](#wilcoxon-test) |
+| Abhängige Paare | Studiendesign | [t-Test für unabhängige Stichproben](#t-test-für-unabhängige-stichproben) |
+ 
 </details>
-
+ 
 <div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
 📚 Cohen (1988); Döring & Bortz (2016); JASP Team (2024)
 </div>
-
-</section>
-
+ 
+[⬅️ Zurück zum Entscheidungsbaum](#entscheidungsbaum)
+ 
 ---
+ 
+#### Wilcoxon-Test
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Der Wilcoxon-Test ist die nichtparametrische Alternative zum t-Test für verbundene Stichproben. Er bringt die Differenzen der Personen in eine Rangfolge.
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<!-- data-type="none" -->
+| Wann passt der Test? | |
+| :-- | :-- |
+| 🎯 **Fragestellung** | Unterscheiden sich **zwei Messungen derselben Personen**? |
+| 📏 **Daten** | AV ordinal oder metrisch, aber Differenzen nicht normalverteilt |
+| 👥 **Stichprobe** | **dieselben** Personen unter beiden Bedingungen |
+| ✅ **Voraussetzungen** | mindestens ordinale Daten, Differenzen annähernd symmetrisch verteilt |
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Wirkung von Musik auf die Laufmotivation</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Normalverteilt?</b> Shapiro-Wilk für die Differenzen <i>p</i> = .001 ➜ <b>nein</b>. Die meisten Personen sind mit Musik nur wenig motivierter, einige wenige aber deutlich. ➜ Wilcoxon-Test.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>H0:</b> Die Motivation mit und ohne Musik unterscheidet sich nicht.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>H1:</b> Die Motivation mit und ohne Musik unterscheidet sich.</p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+> [!NOTE] **Durchführung in JASP** (Datei `ausdauer_musik_messwiederholung.csv`)
+> 1. T-Tests ➜ Classical ➜ Paired Samples T-Test
+> 2. *Motivation_mit* und *Motivation_ohne* als Paar in „Variable Pairs“ ziehen.
+> 3. Unter „Assumption Checks“ **Normality** anhaken, um die Differenzen zu prüfen.
+> 4. Unter „Tests“ **Wilcoxon signed-rank** anhaken und **Student** abwählen.
+> 5. **Effect size** (rank-biserial) und **Descriptives** anhaken.
+ 
+JASP VIDEO EINFÜGEN
 
-## Check-Up: Unterschiede testen
 
-
-Beantworte die Fragen. Nach dem Beantworten bekommst du eine kurze Erklärung.
-
-**Frage 1:** 40 verschiedene Personen laufen 12 Minuten, 20 mit und 20 ohne Musik. Du vergleichst die Strecken (metrisch, annähernd normalverteilt). Welcher Test passt?
-
+<details>
+<summary><b>👉 Klicke hier, um die JASP-Ausgabe zu sehen.</b></summary>
+ 
+**Paired Samples T-Test**
+ 
+<!-- data-type="none" -->
+| Measure 1 | Measure 2 | Test | W | z | p | Rank-Biserial Correlation |
+| :-- | :-- | :-- | --: | --: | --: | --: |
+| Motivation mit Musik | Motivation ohne Musik | Wilcoxon | 185.50 | 3.70 | ≤ .001 | .95 |
+ 
+**Descriptives**
+ 
+<!-- data-type="none" -->
+| | N | Median |
+| :-- | --: | --: |
+| Motivation_mit | 20 | 3.75 |
+| Motivation_ohne | 20 | 3.13 |
+ 
+<div style="font-size: 0.8em; opacity: 0.7;">Nachgebaut im Stil der JASP-Ausgabe.</div>
+ 
+</details>
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Ergebnis lesen</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b><i>p</i>-Wert:</b> = .001 ➜ signifikant.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>W:</b> 185.5 ist die Summe der Ränge der positiven Differenzen (mit − ohne). Fast alle Personen waren mit Musik motivierter.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Bindungen:</b> Eine Person hatte in beiden Bedingungen denselben Wert (Differenz 0). Sie geht nicht in den Test ein, ausgewertet werden 19 Paare.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Rank-biserial:</b> .95 ➜ großer Effekt (ab .1 klein, ab .3 mittel, ab .5 groß).</p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; color: #1f2933;">
+✍️ <b>Musterbericht (APA):</b><br>
+Mit Musik berichteten die Teilnehmenden eine höhere Laufmotivation (<i>Mdn</i> = 3.75) als ohne Musik (<i>Mdn</i> = 3.13), <i>W</i> = 185.5, <i>z</i> = 3.70, <i>p</i> ≤ .001, <i>r</i><sub>rb</sub> = .95.
+</div>
+ 
+<div style="height: 15px;"></div>
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Cohen (1988); Eid, Gollwitzer & Schmitt (2017); JASP Team (2024)
+</div>
+ 
+[⬅️ Zurück zum Entscheidungsbaum](#entscheidungsbaum)
+ 
+---
+ 
+### Mehr als zwei unabhängige Gruppen
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Bei mehr als zwei Gruppen könnte man mehrere t-Tests rechnen. Jeder zusätzliche Test erhöht aber das Risiko für einen α-Fehler (<b>α-Fehler-Kumulierung</b>). Deshalb prüft man zuerst alle Gruppen gemeinsam (<b>Omnibustest</b>) und erst danach mit <b>Post-hoc-Tests</b>, welche Gruppen sich unterscheiden.
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Studiendesign: Erweiterung von ausdauer_musik</b> 🏃🏾‍♀️<br>
+Zu den 20 Personen aus <code>ausdauer_musik.csv</code> kommt eine dritte Gruppe mit 10 <b>neuen</b> Personen, die mit <b>schneller Musik</b> laufen. Es gibt also drei Gruppen: ohne Musik, mit Musik und schnelle Musik.
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+> [!NOTE] **Aufgabe**
+> 1. Kopiere die CSV-Daten und speichere sie als `ausdauer_musik_drei_gruppen.csv`.
+> 2. Öffne die Datei in JASP. *Gruppe* auf *Nominal*, *Strecke* und *Motivation* auf *Scale* stellen.
+ 
+<details>
+<summary><b>👉 Klicke hier, um die CSV-Daten zum Kopieren zu sehen.</b></summary>
+ 
+``` text
+Person,Gruppe,Strecke,Motivation
+1,ohne Musik,2350,1.75
+2,ohne Musik,2480,3.5
+3,ohne Musik,2410,3.25
+4,ohne Musik,2600,4.25
+5,ohne Musik,2290,4.0
+6,ohne Musik,2520,3.0
+7,ohne Musik,2450,3.75
+8,ohne Musik,2380,2.5
+9,ohne Musik,2550,2.0
+10,ohne Musik,2470,2.25
+11,mit Musik,2500,3.75
+12,mit Musik,2620,2.5
+13,mit Musik,2480,3.0
+14,mit Musik,2710,4.75
+15,mit Musik,2440,3.75
+16,mit Musik,2590,4.0
+17,mit Musik,2650,4.25
+18,mit Musik,2530,4.0
+19,mit Musik,2760,3.0
+20,mit Musik,2560,3.5
+21,schnelle Musik,2620,4.75
+22,schnelle Musik,2700,5.0
+23,schnelle Musik,2580,4.5
+24,schnelle Musik,2750,5.0
+25,schnelle Musik,2660,4.75
+26,schnelle Musik,2610,3.25
+27,schnelle Musik,2690,5.0
+28,schnelle Musik,2720,4.75
+29,schnelle Musik,2640,4.5
+30,schnelle Musik,2670,5.0
+```
+ 
+Die Personen 1–20 stammen aus <code>ausdauer_musik.csv</code>, die Personen 21–30 sind neu.
+ 
+</details>
+ 
+<div style="height: 10px;"></div>
+ 
+➜ Weiter zu: [Einfaktorielle ANOVA](#einfaktorielle-anova) · [Kruskal-Wallis-Test](#kruskal-wallis-test)
+ 
+---
+ 
+#### Einfaktorielle ANOVA
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Die Varianzanalyse (ANOVA) vergleicht die Streuung <b>zwischen</b> den Gruppen mit der Streuung <b>innerhalb</b> der Gruppen. Das ist wieder die Idee von Signal und Rauschen, nur für mehr als zwei Gruppen. Die Prüfgröße heißt <i>F</i>.
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<!-- data-type="none" -->
+| Wann passt der Test? | |
+| :-- | :-- |
+| 🎯 **Fragestellung** | Unterscheiden sich **mehr als zwei Gruppen** im Mittelwert? |
+| 📏 **Daten** | AV metrisch, Gruppenvariable nominal mit 3 oder mehr Stufen |
+| 👥 **Stichprobe** | **verschiedene** Personen in den Gruppen |
+| ✅ **Voraussetzungen** | Normalverteilung in jeder Gruppe, ähnliche Streuung |
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Wirkung von Musik auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>H0:</b> Alle drei Gruppen laufen im Mittel gleich weit (μ<sub>ohne</sub> = μ<sub>mit</sub> = μ<sub>schnell</sub>).</p>
+<p style="margin: 0.5rem 0 0 0;"><b>H1:</b> Mindestens zwei Gruppen unterscheiden sich in der mittleren Strecke.</p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+> [!NOTE] **Durchführung in JASP** (Datei `ausdauer_musik_drei_gruppen.csv`)
+> 1. ANOVA ➜ Classical ➜ ANOVA
+> 2. *Strecke* in „Dependent Variable“, *Gruppe* in „Fixed Factors“ ziehen.
+> 3. Unter „Display“ **Descriptive statistics** und **Estimates of effect size** (η²) anhaken.
+> 4. Unter „Assumption Checks“ **Homogeneity tests** und **Q-Q plot of residuals** anhaken.
+> 5. Unter „Post Hoc Tests“ *Gruppe* ins rechte Feld ziehen und **Tukey** anhaken.
+ 
+<details>
+<summary><b>👉 Klicke hier, um die JASP-Ausgabe zu sehen.</b></summary>
+ 
+**ANOVA – Strecke**
+ 
+<!-- data-type="none" -->
+| Cases | Sum of Squares | df | Mean Square | F | p | η² |
+| :-- | --: | --: | --: | --: | --: | --: |
+| Gruppe | 233840.00 | 2 | 116920.00 | 15.75 | ≤ .001 | .54 |
+| Residuals | 200480.00 | 27 | 7425.19 | | | |
+ 
+**Post Hoc Comparisons – Gruppe (Tukey)**
+ 
+<!-- data-type="none" -->
+| | | Mean Difference | SE | t | p<sub>tukey</sub> |
+| :-- | :-- | --: | --: | --: | --: |
+| ohne Musik | mit Musik | −134.00 | 38.54 | −3.48 | .005 |
+| ohne Musik | schnelle Musik | −214.00 | 38.54 | −5.55 | ≤ .001 |
+| mit Musik | schnelle Musik | −80.00 | 38.54 | −2.08 | .114 |
+ 
+**Descriptives – Strecke**
+ 
+<!-- data-type="none" -->
+| Gruppe | N | Mean | SD |
+| :-- | --: | --: | --: |
+| ohne Musik | 10 | 2450.00 | 94.75 |
+| mit Musik | 10 | 2584.00 | 102.55 |
+| schnelle Musik | 10 | 2664.00 | 52.75 |
+ 
+<div style="font-size: 0.8em; opacity: 0.7;">Nachgebaut im Stil der JASP-Ausgabe.</div>
+ 
+</details>
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Ergebnis lesen</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Normalverteilt?</b> Shapiro-Wilk in allen drei Gruppen <i>p</i> ≥ .90 ➜ ja. Levene <i>p</i> = .156 ➜ ähnliche Streuung.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Omnibustest:</b> <i>F</i>(2, 27) = 15.75, <i>p</i> ≤ .001 ➜ mindestens zwei Gruppen unterscheiden sich, aber noch nicht, <i>welche</i>.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Post-hoc-Tests:</b> Ohne Musik wird kürzer gelaufen als mit Musik und mit schneller Musik. Zwischen Musik und schneller Musik gibt es keinen signifikanten Unterschied (<i>p</i> = .114).</p>
+<p style="margin: 0.5rem 0 0 0;"><b>η²:</b> .54 ➜ 54 % der Streuung der Strecken lassen sich durch die Gruppe erklären, großer Effekt (ab .01 klein, ab .06 mittel, ab .14 groß).</p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; color: #1f2933;">
+✍️ <b>Musterbericht (APA):</b><br>
+Die Strecke unterschied sich zwischen den drei Gruppen, <i>F</i>(2, 27) = 15.75, <i>p</i> ≤ .001, η² = .54. Tukey-Post-hoc-Tests zeigten, dass ohne Musik (<i>M</i> = 2450 m, <i>SD</i> = 94.75) kürzere Strecken gelaufen wurden als mit Musik (<i>M</i> = 2584 m, <i>SD</i> = 102.55; <i>p</i> = .005) und mit schneller Musik (<i>M</i> = 2664 m, <i>SD</i> = 52.75; <i>p</i> ≤ .001). Musik und schnelle Musik unterschieden sich nicht signifikant (<i>p</i> = .114).
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<details>
+<summary><b>👉 Was tust du, wenn eine Voraussetzung verletzt ist?</b></summary>
+ 
+<!-- data-type="none" -->
+| Voraussetzung | Prüfung in JASP | Bei Verletzung |
+| :-- | :-- | :-- |
+| Normalverteilung | Shapiro-Wilk je Gruppe, Q-Q-Plot | [Kruskal-Wallis-Test](#kruskal-wallis-test) |
+| Gleiche Streuung | Levene-Test | unter „Assumption Checks“ ➜ „Homogeneity corrections“ **Welch** anhaken |
+| Unabhängigkeit | Studiendesign | [ANOVA mit Messwiederholung](#anova-mit-messwiederholung) |
+ 
+</details>
+ 
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Cohen (1988); Eid, Gollwitzer & Schmitt (2017); JASP Team (2024)
+</div>
+ 
+[⬅️ Zurück zum Entscheidungsbaum](#entscheidungsbaum)
+ 
+---
+ 
+#### Kruskal-Wallis-Test
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Der Kruskal-Wallis-Test ist die nichtparametrische Alternative zur einfaktoriellen ANOVA. Er vergleicht die mittleren Rangplätze von mehr als zwei Gruppen.
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<!-- data-type="none" -->
+| Wann passt der Test? | |
+| :-- | :-- |
+| 🎯 **Fragestellung** | Unterscheiden sich **mehr als zwei Gruppen** in der zentralen Tendenz? |
+| 📏 **Daten** | AV ordinal oder metrisch, aber nicht normalverteilt |
+| 👥 **Stichprobe** | **verschiedene** Personen in den Gruppen |
+| ✅ **Voraussetzungen** | mindestens ordinale Daten, ähnlich geformte Verteilungen |
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Wirkung von Musik auf die Laufmotivation</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Normalverteilt?</b> In der Gruppe mit schneller Musik <b>nein</b> (Shapiro-Wilk <i>p</i> ≤ .001). Viele Personen kreuzen dort fast überall „trifft voll zu“ an. Die Werte stoßen an das obere Skalenende (<b>Deckeneffekt</b>). ➜ Kruskal-Wallis-Test.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>H0:</b> Die Motivation ist in allen drei Gruppen gleich verteilt.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>H1:</b> Mindestens eine Gruppe unterscheidet sich.</p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+> [!NOTE] **Durchführung in JASP** (Datei `ausdauer_musik_drei_gruppen.csv`)
+> 1. ANOVA ➜ Classical ➜ ANOVA
+> 2. *Motivation* in „Dependent Variable“, *Gruppe* in „Fixed Factors“ ziehen.
+> 3. Den Bereich „Nonparametrics“ öffnen und *Gruppe* ins rechte Feld ziehen.
+> 4. Im selben Bereich **Dunn's post hoc tests** anhaken.
+> 5. Die Mediane je Gruppe bekommst du über Descriptives ➜ Descriptive Statistics (*Gruppe* in „Split“).
+ 
+<details>
+<summary><b>👉 Klicke hier, um die JASP-Ausgabe zu sehen.</b></summary>
+ 
+**Kruskal-Wallis Test**
+ 
+<!-- data-type="none" -->
+| Factor | Statistic | df | p |
+| :-- | --: | --: | --: |
+| Gruppe | 15.54 | 2 | ≤ .001 |
+ 
+**Dunn's Post Hoc Comparisons – Gruppe**
+ 
+<!-- data-type="none" -->
+| Comparison | p<sub>bonf</sub> |
+| :-- | --: |
+| ohne Musik – mit Musik | .692 |
+| ohne Musik – schnelle Musik | ≤ .001 |
+| mit Musik – schnelle Musik | .024 |
+ 
+**Descriptives – Motivation**
+ 
+<!-- data-type="none" -->
+| Gruppe | N | Median |
+| :-- | --: | --: |
+| ohne Musik | 10 | 3.13 |
+| mit Musik | 10 | 3.75 |
+| schnelle Musik | 10 | 4.75 |
+ 
+<div style="font-size: 0.8em; opacity: 0.7;">Nachgebaut im Stil der JASP-Ausgabe.</div>
+ 
+</details>
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Ergebnis lesen</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Omnibustest:</b> <i>H</i>(2) = 15.54, <i>p</i> ≤ .001 ➜ mindestens eine Gruppe unterscheidet sich.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Post-hoc-Tests:</b> Schnelle Musik unterscheidet sich von beiden anderen Gruppen. Ohne Musik und mit Musik unterscheiden sich nicht (<i>p</i><sub>bonf</sub> = .692), passend zum Mann-Whitney-U-Test in A.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Effektstärke ε²:</b> JASP gibt sie nicht aus. Berechnung von Hand: ε² = <i>H</i> · (<i>N</i> + 1) / (<i>N</i>² − 1) = 15.54 · 31 / 899 = .54 ➜ großer Effekt (ab .01 klein, ab .08 mittel, ab .26 groß).</p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; color: #1f2933;">
+✍️ <b>Musterbericht (APA):</b><br>
+Die Laufmotivation unterschied sich zwischen den Gruppen, <i>H</i>(2) = 15.54, <i>p</i> ≤ .001, ε² = .54. Dunn-Post-hoc-Tests (Bonferroni-korrigiert) zeigten eine höhere Motivation mit schneller Musik (<i>Mdn</i> = 4.75) als ohne Musik (<i>Mdn</i> = 3.13; <i>p</i> ≤ .001) und mit Musik (<i>Mdn</i> = 3.75; <i>p</i> = .024). Ohne und mit Musik unterschieden sich nicht (<i>p</i> = .692).
+</div>
+ 
+<div style="height: 15px;"></div>
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Eid, Gollwitzer & Schmitt (2017); Tomczak & Tomczak (2014); JASP Team (2024)
+</div>
+ 
+[⬅️ Zurück zum Entscheidungsbaum](#entscheidungsbaum)
+ 
+---
+ 
+### Mehr als zwei abhängige Messungen
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Hier werden <b>dieselben</b> Personen unter drei Bedingungen gemessen. Wie bei C gilt: erst der Omnibustest, dann die Post-hoc-Tests.
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Studiendesign</b> 🏃🏾‍♀️<br>
+Wir nutzen wieder <code>ausdauer_musik_messwiederholung.csv</code> aus <a href="#zwei-abhängige-messungen">B</a>, jetzt mit allen drei Bedingungen: <b>ohne Musik</b>, <b>mit Musik</b> und <b>mit schneller Musik</b>.
+</div>
+ 
+<div style="height: 10px;"></div>
+ 
+➜ Weiter zu: [ANOVA mit Messwiederholung](#anova-mit-messwiederholung) · [Friedman-Test](#friedman-test)
+ 
+---
+ 
+#### ANOVA mit Messwiederholung
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Die ANOVA mit Messwiederholung erweitert den t-Test für verbundene Stichproben auf mehr als zwei Messungen. Neu ist die Voraussetzung <b>Sphärizität</b>: Die Differenzen zwischen allen Paaren von Bedingungen sollen ähnlich stark streuen.
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<!-- data-type="none" -->
+| Wann passt der Test? | |
+| :-- | :-- |
+| 🎯 **Fragestellung** | Unterscheiden sich **mehr als zwei Messungen derselben Personen** im Mittelwert? |
+| 📏 **Daten** | AV metrisch, mindestens drei Messungen pro Person |
+| 👥 **Stichprobe** | **dieselben** Personen unter allen Bedingungen |
+| ✅ **Voraussetzungen** | Normalverteilung, Sphärizität |
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Wirkung von Musik auf die Ausdauerleistung</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>H0:</b> Die mittlere Strecke ist unter allen drei Bedingungen gleich.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>H1:</b> Mindestens zwei Bedingungen unterscheiden sich in der mittleren Strecke.</p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+> [!NOTE] **Durchführung in JASP** (Datei `ausdauer_musik_messwiederholung.csv`)
+> 1. ANOVA ➜ Classical ➜ Repeated Measures ANOVA
+> 2. Unter „Repeated Measures Factors“ den Faktor *Musik* mit den Stufen *ohne*, *mit*, *schnell* anlegen.
+> 3. *Strecke_ohne*, *Strecke_mit* und *Strecke_schnell* den passenden Stufen in „Repeated Measures Cells“ zuordnen.
+> 4. Unter „Display“ **Descriptive statistics** und **Estimates of effect size** (η²p) anhaken.
+> 5. Unter „Assumption Checks“ **Sphericity tests** und bei „Sphericity corrections“ **Greenhouse-Geisser** anhaken.
+> 6. Unter „Post Hoc Tests“ *Musik* ins rechte Feld ziehen und **Bonferroni** anhaken.
+ 
+<details>
+<summary><b>👉 Klicke hier, um die JASP-Ausgabe zu sehen.</b></summary>
+ 
+**Test of Sphericity**
+ 
+<!-- data-type="none" -->
+| | Mauchly's W | p | Greenhouse-Geisser ε |
+| :-- | --: | --: | --: |
+| Musik | 0.69 | .035 | 0.76 |
+ 
+**Within Subjects Effects**
+ 
+<!-- data-type="none" -->
+| Cases | Sphericity Correction | Sum of Squares | df | Mean Square | F | p | η²p |
+| :-- | :-- | --: | --: | --: | --: | --: | --: |
+| Musik | None | 118813.33 | 2 | 59406.67 | 34.74 | ≤ .001 | .65 |
+| | Greenhouse-Geisser | 118813.33 | 1.53 | 77843.06 | 34.74 | ≤ .001 | .65 |
+| Residuals | None | 64986.67 | 38 | 1710.18 | | | |
+| | Greenhouse-Geisser | 64986.67 | 29.00 | 2240.90 | | | |
+ 
+**Post Hoc Comparisons – Musik (Bonferroni)**
+ 
+<!-- data-type="none" -->
+| | | t | p<sub>bonf</sub> |
+| :-- | :-- | --: | --: |
+| ohne | mit | −5.75 | ≤ .001 |
+| ohne | schnell | −6.65 | ≤ .001 |
+| mit | schnell | −3.29 | .012 |
+ 
+**Descriptives**
+ 
+<!-- data-type="none" -->
+| Musik | N | Mean | SD |
+| :-- | --: | --: | --: |
+| ohne | 20 | 2481.00 | 86.14 |
+| mit | 20 | 2556.00 | 96.38 |
+| schnell | 20 | 2587.00 | 95.26 |
+ 
+<div style="font-size: 0.8em; opacity: 0.7;">Nachgebaut im Stil der JASP-Ausgabe.</div>
+ 
+</details>
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Ergebnis lesen</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Sphärizität zuerst:</b> Mauchly-Test <i>p</i> = .035 ➜ signifikant, die Sphärizität ist <b>verletzt</b>. Du liest deshalb die Zeile <b>Greenhouse-Geisser</b>. Sie korrigiert die Freiheitsgrade nach unten (2 · 0.76 = 1.53 und 38 · 0.76 = 29.00).</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Omnibustest:</b> <i>F</i>(1.53, 29.00) = 34.74, <i>p</i> ≤ .001 ➜ mindestens zwei Bedingungen unterscheiden sich.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Post-hoc-Tests:</b> Alle drei Paarvergleiche sind nach Bonferroni-Korrektur signifikant.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>η²p:</b> .65 ➜ großer Effekt (ab .01 klein, ab .06 mittel, ab .14 groß).</p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; color: #1f2933;">
+✍️ <b>Musterbericht (APA):</b><br>
+Da die Sphärizitätsannahme verletzt war (Mauchly <i>W</i> = 0.69, <i>p</i> = .035), wurden die Freiheitsgrade nach Greenhouse-Geisser korrigiert (ε = 0.76). Die Strecke unterschied sich zwischen den Bedingungen, <i>F</i>(1.53, 29.00) = 34.74, <i>p</i> ≤ .001, η²<sub>p</sub> = .65. Bonferroni-korrigierte Vergleiche zeigten, dass ohne Musik (<i>M</i> = 2481 m, <i>SD</i> = 86.14) kürzere Strecken gelaufen wurden als mit Musik (<i>M</i> = 2556 m, <i>SD</i> = 96.38; <i>p</i> ≤ .001) und mit schneller Musik (<i>M</i> = 2587 m, <i>SD</i> = 95.26; <i>p</i> ≤ .001). Mit schneller Musik wurde zudem weiter gelaufen als mit Musik (<i>p</i> = .012).
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<details>
+<summary><b>👉 Was tust du, wenn eine Voraussetzung verletzt ist?</b></summary>
+ 
+<!-- data-type="none" -->
+| Voraussetzung | Prüfung in JASP | Bei Verletzung |
+| :-- | :-- | :-- |
+| Sphärizität | Mauchly-Test | Greenhouse-Geisser-Korrektur |
+| Normalverteilung | Q-Q-Plot der Residuen | [Friedman-Test](#friedman-test) |
+| Abhängige Messungen | Studiendesign | [Einfaktorielle ANOVA](#einfaktorielle-anova) |
+ 
+</details>
+ 
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Cohen (1988); Eid, Gollwitzer & Schmitt (2017); JASP Team (2024)
+</div>
+ 
+[⬅️ Zurück zum Entscheidungsbaum](#entscheidungsbaum)
+ 
+---
+ 
+#### Friedman-Test
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Der Friedman-Test ist die nichtparametrische Alternative zur ANOVA mit Messwiederholung. Für jede Person werden die Bedingungen in eine Rangfolge gebracht (1 = niedrigster Wert).
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<!-- data-type="none" -->
+| Wann passt der Test? | |
+| :-- | :-- |
+| 🎯 **Fragestellung** | Unterscheiden sich **mehr als zwei Messungen derselben Personen**? |
+| 📏 **Daten** | AV ordinal oder metrisch, aber nicht normalverteilt |
+| 👥 **Stichprobe** | **dieselben** Personen unter allen Bedingungen |
+| ✅ **Voraussetzungen** | mindestens ordinale Daten, vollständige Daten für jede Person |
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Wirkung von Musik auf die Laufmotivation</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Normalverteilt?</b> Nein, die Differenzen der Motivation sind schief verteilt (siehe <a href="#wilcoxon-test">Wilcoxon-Test</a>). ➜ Friedman-Test.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>H0:</b> Die Motivation unterscheidet sich unter den drei Bedingungen nicht.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>H1:</b> Mindestens eine Bedingung unterscheidet sich.</p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+> [!NOTE] **Durchführung in JASP** (Datei `ausdauer_musik_messwiederholung.csv`)
+> 1. ANOVA ➜ Classical ➜ Repeated Measures ANOVA
+> 2. Faktor *Musik* mit den Stufen *ohne*, *mit*, *schnell* anlegen und *Motivation_ohne*, *Motivation_mit*, *Motivation_schnell* zuordnen.
+> 3. Den Bereich „Nonparametrics“ öffnen und *Musik* ins rechte Feld ziehen.
+> 4. Im selben Bereich **Conover's post hoc tests** anhaken.
+ 
+<details>
+<summary><b>👉 Klicke hier, um die JASP-Ausgabe zu sehen.</b></summary>
+ 
+**Friedman Test**
+ 
+<!-- data-type="none" -->
+| Factor | χ² | df | p | Kendall's W |
+| :-- | --: | --: | --: | --: |
+| Musik | 32.65 | 2 | ≤ .001 | .82 |
+ 
+**Conover's Post Hoc Comparisons – Musik**
+ 
+<!-- data-type="none" -->
+| Comparison | p<sub>bonf</sub> |
+| :-- | --: |
+| ohne – mit | ≤ .001 |
+| ohne – schnell | ≤ .001 |
+| mit – schnell | ≤ .001 |
+ 
+**Mediane und mittlere Ränge**
+ 
+<!-- data-type="none" -->
+| Musik | N | Median | mittlerer Rang |
+| :-- | --: | --: | --: |
+| ohne | 20 | 3.13 | 1.13 |
+| mit | 20 | 3.75 | 2.05 |
+| schnell | 20 | 3.75 | 2.83 |
+ 
+<div style="font-size: 0.8em; opacity: 0.7;">Nachgebaut im Stil der JASP-Ausgabe. Die Mediane bekommst du über Descriptives, die mittleren Ränge zeigt JASP nicht direkt an.</div>
+ 
+</details>
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Ergebnis lesen</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Omnibustest:</b> χ²(2) = 32.65, <i>p</i> ≤ .001 ➜ mindestens eine Bedingung unterscheidet sich.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Mittlere Ränge:</b> ohne 1.13, mit 2.05, schnell 2.83 ➜ bei fast allen Personen steigt die Motivation von ohne über mit zu schneller Musik.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Mediane:</b> Mit und schneller Musik ist der Median gleich (3.75). Trotzdem unterscheiden sich die Bedingungen signifikant, weil der Friedman-Test die Rangfolge <b>innerhalb jeder Person</b> vergleicht.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Kendall's <i>W</i>:</b> .82 ➜ großer Effekt (ab .1 klein, ab .3 mittel, ab .5 groß).</p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; color: #1f2933;">
+✍️ <b>Musterbericht (APA):</b><br>
+Die Laufmotivation unterschied sich zwischen den drei Bedingungen, χ²(2) = 32.65, <i>p</i> ≤ .001, <i>W</i> = .82. Conover-Post-hoc-Tests (Bonferroni-korrigiert) zeigten, dass die Motivation von ohne Musik (<i>Mdn</i> = 3.13) über mit Musik (<i>Mdn</i> = 3.75) zu schneller Musik (<i>Mdn</i> = 3.75) jeweils signifikant anstieg (alle <i>p</i> ≤ .001).
+</div>
+ 
+<div style="height: 15px;"></div>
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Cohen (1988); Eid, Gollwitzer & Schmitt (2017); JASP Team (2024)
+</div>
+ 
+[⬅️ Zurück zum Entscheidungsbaum](#entscheidungsbaum)
+ 
+---
+ 
+## Zusammenhänge
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Zusammenhangshypothesen fragen nicht, ob sich Gruppen unterscheiden, sondern ob zwei Variablen <b>gemeinsam variieren</b>: Laufen Personen, die motivierter sind, auch weiter? Dafür brauchen wir keine Gruppen, sondern zwei Messwerte pro Person.
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<!-- data-type="none" -->
+| Frage | normalverteilt ➜ **parametrisch** | nicht normalverteilt oder ordinal ➜ **nichtparametrisch** |
+| :-- | :-- | :-- |
+| Wie stark hängen 2 Variablen zusammen? | [Pearson-Korrelation](#pearson-korrelation) (*r*) | [Spearman-Rangkorrelation](#spearman-rangkorrelation) (ρ) |
+| Wie gut sagt eine Variable eine andere vorher? | [Lineare Regression](#lineare-regression) | – |
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Zusammenhang von Motivation und Strecke</b> 🏃🏾‍♀️<br>
+Wir nutzen wieder <code>ausdauer_musik.csv</code> aus <a href="#zwei-unabhängige-gruppen">A</a>, und zwar alle 20 Personen zusammen. Für jede Person gibt es eine <b>Motivation</b> und eine <b>Strecke</b>.
+</div>
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
+📌 <b>Merke:</b> Eine Korrelation sagt nichts über Ursache und Wirkung. Auch wenn motiviertere Personen weiter laufen, kann es umgekehrt sein (wer gut läuft, ist motivierter), oder eine dritte Variable (z. B. Musik oder Trainingszustand) beeinflusst beide.
+</div>
+ 
+<div style="height: 10px;"></div>
+ 
+➜ Weiter zu: [Pearson-Korrelation](#pearson-korrelation) · [Spearman-Rangkorrelation](#spearman-rangkorrelation) · [Lineare Regression](#lineare-regression)
+ 
+---
+ 
+### Pearson-Korrelation
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Die Pearson-Korrelation <i>r</i> beschreibt, wie stark zwei metrische Variablen <b>linear</b> zusammenhängen. Sie liegt zwischen −1 (perfekt negativ) und +1 (perfekt positiv), 0 bedeutet kein linearer Zusammenhang.
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<!-- data-type="none" -->
+| Wann passt der Test? | |
+| :-- | :-- |
+| 🎯 **Fragestellung** | Hängen **zwei Variablen** linear zusammen? |
+| 📏 **Daten** | beide Variablen metrisch |
+| 👥 **Stichprobe** | zwei Messwerte pro Person |
+| ✅ **Voraussetzungen** | beide Variablen annähernd normalverteilt, linearer Zusammenhang, keine starken Ausreißer |
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Motivation und Strecke</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Normalverteilt?</b> Shapiro-Wilk Strecke <i>p</i> ≥ .99, Motivation <i>p</i> = .564 ➜ ja. Im Streudiagramm ist kein gebogener Verlauf zu sehen ➜ Pearson-Korrelation.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>H0:</b> Motivation und Strecke hängen nicht zusammen (ρ = 0).</p>
+<p style="margin: 0.5rem 0 0 0;"><b>H1:</b> Motivation und Strecke hängen zusammen (ρ ≠ 0).</p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+> [!NOTE] **Durchführung in JASP** (Datei `ausdauer_musik.csv`)
+> 1. Regression ➜ Classical ➜ Correlation
+> 2. *Motivation* und *Strecke* in das Feld „Variables“ ziehen.
+> 3. Unter „Sample Correlation Coefficient“ **Pearson's r** anhaken.
+> 4. **Report significance** und **Confidence intervals** anhaken.
+> 5. Unter „Plots“ **Scatter plots** anhaken.
+> 6. Unter „Assumption Checks“ die Prüfung auf Normalverteilung (Shapiro) anhaken.
+ 
+<!--
+data-type="scatterplot"
+data-title="Streudiagramm: Motivation und Strecke (n = 20)"
+data-xlabel="Motivation (1–5)"
+data-ylabel="Strecke (m)"
+-->
+| Motivation | Strecke |
+| --- | --- |
+| 1.75 | 2350 |
+| 3.5 | 2480 |
+| 3.25 | 2410 |
+| 4.25 | 2600 |
+| 4 | 2290 |
+| 3 | 2520 |
+| 3.75 | 2450 |
+| 2.5 | 2380 |
+| 2 | 2550 |
+| 2.25 | 2470 |
+| 3.75 | 2500 |
+| 2.5 | 2620 |
+| 3 | 2480 |
+| 4.75 | 2710 |
+| 3.75 | 2440 |
+| 4 | 2590 |
+| 4.25 | 2650 |
+| 4 | 2530 |
+| 3 | 2760 |
+| 3.5 | 2560 |
+ 
+<details>
+<summary><b>👉 Klicke hier, um die JASP-Ausgabe zu sehen.</b></summary>
+ 
+**Pearson's Correlations**
+ 
+<!-- data-type="none" -->
+| Variable | | Motivation | Strecke |
+| :-- | :-- | --: | --: |
+| Motivation | Pearson's r | — | |
+| | p-value | — | |
+| Strecke | Pearson's r | .30 | — |
+| | p-value | .201 | — |
+| | 95% CI | [−.17, .65] | — |
+ 
+<div style="font-size: 0.8em; opacity: 0.7;">Nachgebaut im Stil der JASP-Ausgabe.</div>
+ 
+</details>
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Ergebnis lesen</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Richtung und Stärke:</b> <i>r</i> = .30 ➜ positiver Zusammenhang mittlerer Stärke (ab .1 klein, ab .3 mittel, ab .5 groß). Wer motivierter ist, läuft tendenziell weiter.</p>
+<p style="margin: 0.5rem 0 0 0;"><b><i>p</i>-Wert:</b> .201 ≥ .05 ➜ <b>nicht signifikant</b>. Das Konfidenzintervall [−.17, .65] schließt die 0 ein.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Erklärte Varianz:</b> <i>r</i>² = .09 ➜ rund 9 % der Unterschiede in der Strecke hängen mit der Motivation zusammen.</p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; color: #1f2933;">
+✍️ <b>Musterbericht (APA):</b><br>
+Zwischen Laufmotivation und gelaufener Strecke bestand ein positiver, aber nicht signifikanter Zusammenhang, <i>r</i>(18) = .30, <i>p</i> = .201, 95 %-KI [−.17, .65].
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<details>
+<summary><b>👉 Vertiefung: Die Gruppe als Drittvariable</b></summary>
+ 
+Rechnet man die Korrelation getrennt in jeder Gruppe, ist sie fast null (ohne Musik <i>r</i> = .10, mit Musik <i>r</i> = .09). Der Zusammenhang über alle 20 Personen entsteht vor allem dadurch, dass die Gruppe mit Musik <b>sowohl</b> motivierter war <b>als auch</b> weiter lief. Die Musik wirkt hier als <b>Drittvariable</b>. Deshalb lohnt sich immer ein Blick ins Streudiagramm, z. B. mit unterschiedlichen Farben für die Gruppen.
+ 
+</details>
+ 
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Cohen (1988); Eid, Gollwitzer & Schmitt (2017); JASP Team (2024)
+</div>
+ 
+[⬅️ Zurück zum Entscheidungsbaum](#entscheidungsbaum)
+ 
+---
+ 
+### Spearman-Rangkorrelation
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Die Spearman-Rangkorrelation ρ (rho) ist die nichtparametrische Alternative zur Pearson-Korrelation. Sie berechnet die Korrelation nicht mit den Messwerten, sondern mit deren <b>Rangplätzen</b>, und erfasst damit jeden gleichgerichteten (monotonen) Zusammenhang.
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<!-- data-type="none" -->
+| Wann passt der Test? | |
+| :-- | :-- |
+| 🎯 **Fragestellung** | Hängen **zwei Variablen** monoton zusammen? |
+| 📏 **Daten** | mindestens eine Variable ordinal oder nicht normalverteilt |
+| 👥 **Stichprobe** | zwei Messwerte pro Person |
+| ✅ **Voraussetzungen** | mindestens ordinale Daten, monotoner Zusammenhang |
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Motivation und Strecke</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Wann hier sinnvoll?</b> Wenn man die Motivation als Likert-Mittelwert vorsichtig als <b>ordinal</b> behandelt, ist Spearman die passende Wahl.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>H0:</b> Motivation und Strecke hängen nicht zusammen (ρ = 0).</p>
+<p style="margin: 0.5rem 0 0 0;"><b>H1:</b> Motivation und Strecke hängen zusammen (ρ ≠ 0).</p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+> [!NOTE] **Durchführung in JASP** (Datei `ausdauer_musik.csv`)
+> 1. Regression ➜ Classical ➜ Correlation
+> 2. *Motivation* und *Strecke* in das Feld „Variables“ ziehen.
+> 3. **Spearman's rho** anhaken und **Pearson's r** abwählen.
+> 4. **Report significance** anhaken.
+ 
+<details>
+<summary><b>👉 Klicke hier, um die JASP-Ausgabe zu sehen.</b></summary>
+ 
+**Spearman's Correlations**
+ 
+<!-- data-type="none" -->
+| Variable | | Motivation | Strecke |
+| :-- | :-- | --: | --: |
+| Motivation | Spearman's rho | — | |
+| | p-value | — | |
+| Strecke | Spearman's rho | .32 | — |
+| | p-value | .166 | — |
+ 
+<div style="font-size: 0.8em; opacity: 0.7;">Nachgebaut im Stil der JASP-Ausgabe.</div>
+ 
+</details>
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Ergebnis lesen</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Richtung und Stärke:</b> ρ = .32 ➜ positiver Zusammenhang mittlerer Stärke (Einordnung wie bei <i>r</i>).</p>
+<p style="margin: 0.5rem 0 0 0;"><b><i>p</i>-Wert:</b> .166 ≥ .05 ➜ nicht signifikant.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Vergleich:</b> Pearson (<i>r</i> = .30) und Spearman (ρ = .32) kommen zum selben Ergebnis. Das ist typisch, wenn die Voraussetzungen für Pearson erfüllt sind.</p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; color: #1f2933;">
+✍️ <b>Musterbericht (APA):</b><br>
+Zwischen Laufmotivation und gelaufener Strecke bestand kein signifikanter Zusammenhang, ρ(18) = .32, <i>p</i> = .166.
+</div>
+ 
+<div style="height: 15px;"></div>
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Eid, Gollwitzer & Schmitt (2017); JASP Team (2024)
+</div>
+ 
+[⬅️ Zurück zum Entscheidungsbaum](#entscheidungsbaum)
+ 
+---
+ 
+### Lineare Regression
+ 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Die Korrelation sagt, <b>wie stark</b> zwei Variablen zusammenhängen. Die lineare Regression geht einen Schritt weiter: Sie legt eine Gerade durch die Punktewolke und sagt damit vorher, <b>welchen Wert</b> die AV bei einem bestimmten Wert der UV vermutlich hat.
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+$$
+\text{Strecke} = b_0 + b_1 \cdot \text{Motivation}
+$$
+ 
+<!-- data-type="none" -->
+| Begriff | Bedeutung |
+| :-- | :-- |
+| *b*<sub>0</sub> (Intercept) | vorhergesagte Strecke bei Motivation = 0 (oft nicht sinnvoll interpretierbar) |
+| *b*<sub>1</sub> (Steigung) | um so viele Meter steigt die vorhergesagte Strecke pro Skalenpunkt Motivation |
+| β (standardisiert) | Steigung in Standardabweichungen, bei einer UV gleich <i>r</i> |
+| *R*² | Anteil der Streuung der AV, der durch die UV erklärt wird |
+ 
+<div style="height: 10px;"></div>
+ 
+<!-- data-type="none" -->
+| Wann passt der Test? | |
+| :-- | :-- |
+| 🎯 **Fragestellung** | Lässt sich eine **AV durch eine (oder mehrere) UV vorhersagen**? |
+| 📏 **Daten** | AV metrisch, UV metrisch (oder zweistufig) |
+| 👥 **Stichprobe** | Messwerte aller Variablen pro Person |
+| ✅ **Voraussetzungen** | linearer Zusammenhang, normalverteilte Residuen, gleichmäßige Streuung der Residuen |
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Sagt die Motivation die Strecke vorher?</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>H0:</b> Die Motivation sagt die Strecke nicht vorher (<i>b</i><sub>1</sub> = 0).</p>
+<p style="margin: 0.5rem 0 0 0;"><b>H1:</b> Die Motivation sagt die Strecke vorher (<i>b</i><sub>1</sub> ≠ 0).</p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+> [!NOTE] **Durchführung in JASP** (Datei `ausdauer_musik.csv`)
+> 1. Regression ➜ Classical ➜ Linear Regression
+> 2. *Strecke* in „Dependent Variable“, *Motivation* in „Covariates“ ziehen.
+> 3. Unter „Statistics“ **Estimates**, **Confidence intervals** und **Model fit** anhaken.
+> 4. Unter „Plots“ **Residuals vs. predicted** und **Q-Q plot standardized residuals** anhaken, um die Voraussetzungen zu prüfen.
+ 
+<details>
+<summary><b>👉 Klicke hier, um die JASP-Ausgabe zu sehen.</b></summary>
+ 
+**Model Summary – Strecke**
+ 
+<!-- data-type="none" -->
+| Model | R | R² | Adjusted R² | RMSE |
+| :-- | --: | --: | --: | --: |
+| M₁ | .30 | .09 | .04 | 115.84 |
+ 
+**ANOVA**
+ 
+<!-- data-type="none" -->
+| Model | | Sum of Squares | df | Mean Square | F | p |
+| :-- | :-- | --: | --: | --: | --: | --: |
+| M₁ | Regression | 23683.01 | 1 | 23683.01 | 1.77 | .201 |
+| | Residual | 241536.99 | 18 | 13418.72 | | |
+ 
+**Coefficients**
+ 
+<!-- data-type="none" -->
+| Model | | Unstandardized | Standard Error | Standardized | t | p |
+| :-- | :-- | --: | --: | --: | --: | --: |
+| M₁ | (Intercept) | 2373.35 | 111.19 | | 21.35 | ≤ .001 |
+| | Motivation | 43.04 | 32.40 | .30 | 1.33 | .201 |
+ 
+<div style="font-size: 0.8em; opacity: 0.7;">Nachgebaut im Stil der JASP-Ausgabe.</div>
+ 
+</details>
+ 
+<div style="height: 10px;"></div>
+ 
+<div style="border: 2px solid #ebe82b; border-radius: 12px; padding: 0.8rem 1.3rem;">
+🏃🏾‍♀️ <b>Ergebnis lesen</b> 🏃🏾‍♀️<br>
+<p style="margin: 0.5rem 0 0 0;"><b>Voraussetzungen:</b> Die Residuen sind normalverteilt (Shapiro-Wilk <i>p</i> = .823), im Residuenplot ist kein Muster zu sehen.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Gleichung:</b> Strecke = 2373 + 43 · Motivation ➜ pro Skalenpunkt mehr Motivation werden 43 m mehr vorhergesagt.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Modell:</b> <i>R</i>² = .09, <i>F</i>(1, 18) = 1.77, <i>p</i> = .201 ➜ die Motivation sagt die Strecke <b>nicht signifikant</b> vorher.</p>
+<p style="margin: 0.5rem 0 0 0;"><b>Vergleich:</b> Bei nur einer UV entspricht β = .30 genau der Pearson-Korrelation, und der <i>p</i>-Wert ist derselbe.</p>
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<div style="border-left: 6px solid #a74ebd; background: #f6f1fa; border-radius: 0 12px 12px 0; padding: 0.8rem 1.3rem; color: #1f2933;">
+✍️ <b>Musterbericht (APA):</b><br>
+Die Laufmotivation sagte die gelaufene Strecke nicht signifikant vorher, <i>b</i> = 43.04, <i>SE</i> = 32.40, β = .30, <i>t</i>(18) = 1.33, <i>p</i> = .201. Das Modell erklärte 9 % der Varianz der Strecke, <i>R</i>² = .09, <i>F</i>(1, 18) = 1.77, <i>p</i> = .201.
+</div>
+ 
+<div style="height: 15px;"></div>
+ 
+<details>
+<summary><b>👉 Ausblick: multiple Regression</b></summary>
+ 
+Die Regression kann auch <b>mehrere</b> UV gleichzeitig aufnehmen, z. B. Motivation und Gruppe (ohne / mit Musik). Dann zeigt jedes <i>b</i>, welchen Beitrag eine UV leistet, wenn die anderen konstant gehalten werden. In JASP ziehst du dafür weitere Variablen in „Covariates“ (metrisch) oder „Factors“ (nominal).
+ 
+</details>
+ 
+<div style="text-align: right; font-size: 0.85em; opacity: 0.8;">
+📚 Eid, Gollwitzer & Schmitt (2017); JASP Team (2024)
+</div>
+ 
+[⬅️ Zurück zum Entscheidungsbaum](#entscheidungsbaum)
+ 
+---
+ 
+## Check-Up
+ 
+Beantworte die Fragen. Bei einigen Fragen hilft dir ein Hinweis, und nach dem Beantworten bekommst du eine kurze Erklärung.
+ 
+<div style="height: 15px;"></div>
+ 
+**Frage 1:** 40 verschiedene Personen laufen 12 Minuten, 20 mit und 20 ohne Musik. Die Strecken sind in beiden Gruppen normalverteilt. Welcher Test passt?
+ 
 - [(X)] t-Test für unabhängige Stichproben
 - [( )] t-Test für verbundene Stichproben
-- [( )] Chi-Quadrat-Test
-- [( )] Friedman-Test
-
-[[?]] Verschiedene Personen bedeutet unabhängige Stichproben.
-
-<details>
-<summary><b>👉 Erklärung</b></summary>
-
-Zwei Gruppen aus verschiedenen Personen mit metrischer Messung ➜ t-Test für unabhängige Stichproben.
-
-</details>
-
-**Frage 2:** Dieselben 20 Personen laufen einmal mit und einmal ohne Musik. Du vergleichst die Borg-Werte (ordinal). Welcher Test passt?
-
-- [( )] Mann-Whitney-U-Test
-- [(X)] Wilcoxon-Test
-- [( )] ANOVA
-- [( )] Pearson-Korrelation
-
-[[?]] Dieselben Personen und ordinale Daten.
-
-<details>
-<summary><b>👉 Erklärung</b></summary>
-
-Zwei abhängige Messungen mit ordinalen Daten ➜ Wilcoxon-Test.
-
-</details>
-
-**Frage 3:** Du vergleichst die Strecke bei drei Bedingungen mit drei verschiedenen Gruppen. Die Voraussetzungen sind erfüllt. Welcher Test passt?
-
-- [( )] t-Test für unabhängige Stichproben
-- [(X)] ANOVA
-- [( )] Friedman-Test
 - [( )] Wilcoxon-Test
-
+- [( )] Pearson-Korrelation
+[[?]] Dieselben oder verschiedene Personen?
+ 
 <details>
 <summary><b>👉 Erklärung</b></summary>
-
-Mehr als zwei unabhängige Gruppen mit metrischen Daten ➜ ANOVA.
-
+ 
+Zwei Gruppen aus verschiedenen Personen, metrische und normalverteilte AV ➜ t-Test für unabhängige Stichproben.
+ 
 </details>
-
-**Frage 4:** Dieselben Personen geben ihren Borg-Wert unter drei Bedingungen an. Welcher Test passt?
-
-- [( )] Kruskal-Wallis-Test
-- [(X)] Friedman-Test
+ 
+**Frage 2:** Dieselben 20 Personen geben ohne und mit Musik ihre Motivation an. Der Shapiro-Wilk-Test für die Differenzen ergibt <i>p</i> &lt; .001. Welcher Test passt?
+ 
+- [( )] t-Test für verbundene Stichproben
+- [(X)] Wilcoxon-Test
 - [( )] Mann-Whitney-U-Test
-- [( )] t-Test für unabhängige Stichproben
-
+- [( )] Kruskal-Wallis-Test
+[[?]] Abhängige Messungen, Normalverteilung verletzt.
+ 
 <details>
 <summary><b>👉 Erklärung</b></summary>
-
-Mehr als zwei abhängige Messungen mit ordinalen Daten ➜ Friedman-Test.
-
+ 
+Zwei abhängige Messungen, die Differenzen sind nicht normalverteilt ➜ Wilcoxon-Test.
+ 
 </details>
-
-**Frage 5:** Ein signifikanter ANOVA-Test sagt dir, dass …
-
-- [( )] alle Gruppen sich unterscheiden
-- [(X)] sich mindestens zwei Gruppen unterscheiden
-- [( )] die Daten normalverteilt sind
-- [( )] die Effektstärke groß ist
-
+ 
+**Frage 3:** Eine ANOVA ergibt <i>F</i>(2, 27) = 15.75, <i>p</i> &lt; .001. Was weißt du jetzt?
+ 
+- [( )] Alle drei Gruppen unterscheiden sich.
+- [(X)] Mindestens zwei Gruppen unterscheiden sich.
+- [( )] Die Daten sind normalverteilt.
+ 
 <details>
 <summary><b>👉 Erklärung</b></summary>
-
-Welche Gruppen sich unterscheiden, zeigen erst die Post-hoc-Tests.
-
+ 
+Der Omnibustest zeigt nur, dass es irgendwo einen Unterschied gibt. Welche Gruppen sich unterscheiden, zeigen erst die Post-hoc-Tests. Im Beispiel unterschieden sich Musik und schnelle Musik nicht.
+ 
 </details>
-
-**Frage 6:** Welche Angabe gehört <b>nicht</b> in den Bericht eines t-Tests?
-
-- [( )] Mittelwerte und Standardabweichungen
-- [( )] Teststatistik mit Freiheitsgraden
-- [( )] Effektstärke
-- [(X)] Der Dateiname des JASP-Projekts
-
+ 
+**Frage 4:** Bei einer ANOVA mit Messwiederholung ist der Mauchly-Test signifikant (<i>p</i> = .035). Welche Zeile liest du?
+ 
+- [( )] die Zeile „None“
+- [(X)] die Zeile „Greenhouse-Geisser“
+- [( )] gar keine, der Test ist ungültig
+ 
 <details>
 <summary><b>👉 Erklärung</b></summary>
-
-Berichtet werden Kennwerte, Teststatistik mit df, p-Wert und Effektstärke.
-
+ 
+Ein signifikanter Mauchly-Test zeigt, dass die Sphärizität verletzt ist. Die Greenhouse-Geisser-Korrektur passt die Freiheitsgrade an.
+ 
 </details>
-
+ 
+**Frage 5:** Zwischen Motivation und Strecke ergibt sich <i>r</i> = .30, <i>p</i> = .201. Welche Aussage stimmt?
+ 
+- [( )] Motivation verursacht eine längere Strecke.
+- [( )] Es gibt sicher keinen Zusammenhang.
+- [(X)] Der Zusammenhang ist mittelstark, aber nicht signifikant.
+[[?]] Effektstärke und p-Wert beantworten unterschiedliche Fragen.
+ 
+<details>
+<summary><b>👉 Erklärung</b></summary>
+ 
+<i>r</i> = .30 ist ein mittlerer Effekt, aber mit 20 Personen nicht signifikant. Ein nicht signifikantes Ergebnis beweist nicht, dass es keinen Zusammenhang gibt, und eine Korrelation sagt nichts über Ursache und Wirkung.
+ 
+</details>
+ 
+**Frage 6:** In einer Gruppe stoßen fast alle Motivationswerte an das obere Skalenende. Was folgt daraus?
+ 
+- [( )] Die Daten sind besonders gut normalverteilt.
+- [(X)] Die Normalverteilung ist vermutlich verletzt, ein nichtparametrischer Test ist sinnvoll.
+- [( )] Die Gruppe muss aus der Auswertung entfernt werden.
+ 
+<details>
+<summary><b>👉 Erklärung</b></summary>
+ 
+Ein Deckeneffekt erzeugt eine schiefe Verteilung. Im Beispiel C war deshalb der Kruskal-Wallis-Test die passende Wahl.
+ 
+</details>
+ 
 ---
-
-## Literatur
-
-* Cohen, J. (1988). <i>Statistical power analysis for the behavioral sciences</i> (2nd ed.). Lawrence Erlbaum.
-* Döring, N. & Bortz, J. (2016). <i>Forschungsmethoden und Evaluation in den Sozial- und Humanwissenschaften</i> (5. Aufl.). Springer.
-* Eid, M., Gollwitzer, M. & Schmitt, M. (2017). <i>Statistik und Forschungsmethoden</i> (5. Aufl.). Beltz.
-* JASP Team (2024). <i>JASP</i> (Version 0.19) [Computer software]. https://jasp-stats.org/
-* Tomczak, M. & Tomczak, E. (2014). The need to report effect size estimates revisited. <i>Trends in Sport Sciences, 21</i>(1), 19–25.
-
-
-
-
-
-
-##### Trainingsinnovation
-
-**Ausgangslage**
-
-Eine Sportwissenschaftlerin hat eine neue Krafttrainingsmethode "Wonder-Power" erfunden. Sie vermutet, dass *Wonder-Power* die Sprungkraft von Sportler*innen stärker fördert, als ein Standardtraining. Ihre Annahmen lassen sich wie folgt in Hypothesen überführen:  
-
-**Operationalisierte Hypothesen** 
-
-- H0: Sportler\*innen, die nach "Wonder-Power" trainiert haben und Sportler\*innen, die nach einem Standardtraining trainiert haben, unterscheiden sich nicht hinsichtlich der Verbesserung ihrer Sprunghöhe beim Jump and Reach. 
-- H1: Sportler\*innen, die nach "Wonder-Power" trainiert haben und Sportler\*innen, die nach einem Standardtraining  trainiert haben, unterscheiden sich hinsichtlich der Verbesserung ihrer Sprunghöhe beim Jump and Reach. 
-
-**Statistische Hypothesen**
-
-- H0: M("Wonder-Power") = M("Standardtraining") 
-- H1: M("Wonder-Power") ≠ M("Standardtraining") 
-
-**Statistischer Hintergrund**
-
-Wenn wir Personen in zwei Gruppen aufteilen und bei diesen Merkmale messen (z. B. Verbesserung der Sprunghöhe beim Jum and Reach), dann ist davon auszugehen, dass sich die Gruppen im Mittelwert unterscheiden, hier also nicht exakt die gleichen Ergebnisse vorliegen. In unserem Fall könnte es sein, dass M("Wonder-Power") = 10 cm und M("Standardtraining") = 7 cm. Aber ist der Unterschied von 3 cm ein bedeutsamer Unterschied oder eher zufällig? Um dies bewerten zu können, reichen die Informationen allein über den Mittelwert nicht aus, was an folgenden Beispielen aufgezeigt werden soll (s. Abbildungen).
-
-![Streudiagramm 1](img/Stat_Streudiagramm1.jpg "Streudiagramm 1")
-![Streudiagramm 2](img/Stat_Streudiagramm2.jpg "Streudiagramm 2")
-![Streudiagramm 3](img/Stat_Streudiagramm3.jpg "Streudiagramm 3")
-
-Text Text Text
-
-![t_Berechnung](img/t_Berechnung.jpg)
-Text
-
-Wir brauchen also weitere Informationen 
-
-- Wie viele Personen haben an der Studie teilgenommen?
-- Wie groß ist die Streuung der Ergebnisse um den Mittelwert innerhalb der Gruppen?
-
-Mit diesen Informationen können wir einen "standardisierten Mittelwertunterschied" berechnen wie folgt: 
-
-
-**Empirisches Vorgehen**
-@
-## Entscheidung über den T-Wert
-
-
-<div style="width:100%; max-width:960px; margin: 0 100px 0 0;">
-  <iframe
-    scrolling="no"
-    title="T-Verteilung"
-    src="https://www.geogebra.org/material/iframe/id/nvgjbxj7/width/950/height=558/border/888888/sfsb=true/smb=false/stb=false/stbh=false/ai=false/asb=false/sri=false/rc=false/ld=false/sdz=true/ctl=false"
-    width="950"
-    height="558"
-    style="border:0px;"
-    allowfullscreen
-    allow="fullscreen">
-  </iframe>
+ 
+## Zusammenfassung
+ 
+<div style="border: 2px solid #2b6cb0; border-radius: 8px; padding: 1rem 1.5rem; margin-bottom: 1rem;">
+<b>Test auswählen</b><br>
+Der Entscheidungsbaum fragt nach der Hypothese (Unterschied oder Zusammenhang), dem Studiendesign (Anzahl, unabhängig oder abhängig) und zuletzt nach der Normalverteilung (parametrisch oder nichtparametrisch).
 </div>
-
-<p><a href="https://www.geogebra.org/m/nvgjbxj7" target="_blank" style="font-weight:bold;"> GeoGebra im Vollbild öffnen</a></p>
+<div style="border: 2px solid #c05621; border-radius: 8px; padding: 1rem 1.5rem; margin-bottom: 1rem;">
+<b>Unterschiede</b><br>
+Bei zwei Gruppen bzw. Messungen: t-Tests, Mann-Whitney-U-Test oder Wilcoxon-Test (in JASP unter <i>T-Tests</i>). Bei mehr als zwei: erst der Omnibustest (ANOVA, Kruskal-Wallis, Friedman), dann Post-hoc-Tests (in JASP unter <i>ANOVA</i>).
+</div>
+<div style="border: 2px solid #805ad5; border-radius: 8px; padding: 1rem 1.5rem; margin-bottom: 1rem;">
+<b>Zusammenhänge</b><br>
+Pearson (<i>r</i>) oder Spearman (ρ) beschreiben die Stärke eines Zusammenhangs, die lineare Regression sagt eine Variable aus einer anderen vorher (in JASP unter <i>Regression</i>). Korrelation ist keine Kausalität.
+</div>
+<div style="border: 2px solid #2f855a; border-radius: 8px; padding: 1rem 1.5rem; margin-bottom: 1rem;">
+<b>Berichten</b><br>
+Zu jedem Ergebnis gehören Kennwerte (<i>M</i> und <i>SD</i> oder <i>Mdn</i>), Prüfgröße mit Freiheitsgraden, <i>p</i>-Wert und Effektstärke, auch wenn das Ergebnis nicht signifikant ist.
+</div>
+ 
+---
+ 
+## Ausblick
+ 
+<div style="border-left: 6px solid #4e66bd; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0; font-size: 1.05em;">
+Unsere Ergebnisse zeigen: Mit Musik laufen Sportstudierende weiter, und schnelle Musik steigert die Motivation. Ob motiviertere Personen auch weiter laufen, bleibt mit 20 Personen offen. Im Forschungskreislauf folgt jetzt der letzte Schritt: die Ergebnisse <b>interpretieren</b> und mit der Theorie und dem Forschungsstand in Beziehung setzen.
+</div>
+<div style="text-align: center; font-size: 1.2em; font-weight: bold; color: #4e66bd; margin-top: 1.2rem;">
+🎵 Hat Musik einen Einfluss auf die Ausdauerleistung? 🏃
+</div>
+ 
+---
+ 
+## Literatur
+ 
+Cohen, J. (1988). <i>Statistical power analysis for the behavioral sciences</i> (2nd ed.). Lawrence Erlbaum.
+ 
+Döring, N. & Bortz, J. (2016). <i>Forschungsmethoden und Evaluation in den Sozial- und Humanwissenschaften</i> (5. Aufl.). Springer.
+ 
+Eid, M., Gollwitzer, M. & Schmitt, M. (2017). <i>Statistik und Forschungsmethoden</i> (5. Aufl.). Beltz.
+ 
+JASP Team (2024). <i>JASP</i> (Version 0.19) [Computer software]. https://jasp-stats.org/
+ 
+Tomczak, M. & Tomczak, E. (2014). The need to report effect size estimates revisited. An overview of some recommended measures of effect size. <i>Trends in Sport Sciences, 21</i>(1), 19–25.
+ 
