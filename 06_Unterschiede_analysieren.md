@@ -1,20 +1,6 @@
 <!--
 author: Swantje Brandt
 email: swantje.brandt@uni-flensburg.de
-version: 0.0.1
-language: de
-narrator: Deutsch Female
-
-import:  https://raw.githubusercontent.com/EUF-SpoWis/M1_Einfuehrung_Sportwissenschaft/refs/heads/main/config.md
-
-link:   https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
-        https://cdn.jsdelivr.net/gh/EUF-SpoWis/Wissenschaftliches-Arbeiten@main/Lia-Anpassungen/Ausblendungen.css
-
--->
-
-<!--
-author: Swantje Brandt
-email: swantje.brandt@uni-flensburg.de
 version: 0.0.2
 language: de
 narrator: Deutsch Female
