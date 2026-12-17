@@ -1656,7 +1656,7 @@ Zwei Gruppen aus verschiedenen Personen, metrische und normalverteilte AV ➜ t-
  
 </details>
  
-**Frage 2:** Dieselben 20 Personen geben ohne und mit Musik ihre Motivation an. Der Shapiro-Wilk-Test für die Differenzen ergibt <i>p</i> &lt; .001. Welcher Test passt?
+**Frage 2:** Dieselben 20 Personen geben ohne und mit Musik ihre Motivation an. Der Shapiro-Wilk-Test für die Differenzen ergibt <i>p</i> ≤ .001. Welcher Test passt?
  
 - [( )] t-Test für verbundene Stichproben
 - [(X)] Wilcoxon-Test
@@ -1671,7 +1671,7 @@ Zwei abhängige Messungen, die Differenzen sind nicht normalverteilt ➜ Wilcoxo
  
 </details>
  
-**Frage 3:** Eine ANOVA ergibt <i>F</i>(2, 27) = 15.75, <i>p</i> &lt; .001. Was weißt du jetzt?
+**Frage 3:** Eine ANOVA ergibt <i>F</i>(2, 27) = 15.75, <i>p</i> ≤ .001. Was weißt du jetzt?
  
 - [( )] Alle drei Gruppen unterscheiden sich.
 - [(X)] Mindestens zwei Gruppen unterscheiden sich.
