@@ -58,7 +58,7 @@ link: https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 ## Lesehinweise für den Kurs
  
 <div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 In diesen Boxen stehen Hinweise, um den Ablauf des Kurses besser zu verstehen. Sie tauchen auf, wenn du den Kurs in den Lehrbuchmodus stellst. Klicke dafür oben rechts auf das Sprechblasensymbol.
+💡 In diesen Boxen stehen Hinweise, um den Ablauf des Kurses besser zu verstehen. Sie tauchen auf, wenn du den Kurs in den Lehrbuchmodus stellst. Klicke dafür auf der erste Symbol oben rechts in der Navigationsleiste.
 </div>
 <div style="height: 15px;"></div>
 
@@ -69,14 +69,14 @@ link: https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 </details>
 
 <details>
-<summary><b> Ausklappbare Bereiche: ⚙️ **MAXQDA** (Klicken)</b></summary>
+<summary><b> Ausklappbare Bereiche: ⚙️ **MAXQDA** (klicken)</b></summary>
 
 Hinter diesen ausklappbaren Bereichen findest du Illustrationen, wie die jeweiligen Schritte der qualitativen Inhaltsanalyse mit der Software MAXQDA unterstützt werden können und wie das Arbeiten darin aussieht.
 </details>
 
  
 <div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-**Beispielinterview:**
+**Anwendungsbeispiel:**
 Im Kurs "01 Grundlagen qualitatives Forschen" wurden im Rahmen eines hypothetischen qualitativen Forschungsprojekts, leitfadengestütze Interviews mit Kindern aus einem Volleyballverein geführt um die folgende Forschungsfrage zu beantworten:
 <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;">
 <span style="background:#4e66bd;color:#fff;border-radius:10px;padding:4px 12px;">Welche Bedingungen und Handlungen erleben Kinder im Training als motivationsfördernd?</span>
@@ -85,7 +85,7 @@ Im Kurs "01 Grundlagen qualitatives Forschen" wurden im Rahmen eines hypothetisc
 </div>
 
 <details>
-<summary><b>👉 Beispielinterview (Klicken)</b></summary>
+<summary><b>👉 Anwendungsbeispiel (Klicken)</b></summary>
 
 <div id="tv-widget"></div>
 
@@ -420,11 +420,11 @@ init(40);
 <div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
 <p><b>💡 Vom Grundkurs zur Inhaltsanalyse</b></p>
 Im Grundkurs "01 Grundlagen qualitatives Forschen" hast du kennengelernt, was qualitatives Forschen ausmacht, wann man es einsetzen kann und welche Methoden der <b>Datenerhebung</b> es gibt, z.B. qualitative Beobachtungen und Interviews.
-<p>Erhibene qualitative daten sind aber noch keine empirischen Befunde. Der nächste Schritt im Forschungsprozess ist die <b>Datenaufbereitung</b> mit einer anschließenden <b>Analyse und Interpretation</b>. Diese Schritte führen uns nun auch durch diesen Kurs, der eine Auswertungsmethode fokussiert, nämlich die <b>qualitative Inhaltsanalyse</b>.</p>
+<p>Erhobene qualitative Daten sind aber noch keine empirischen Befunde. Der nächste Schritt im Forschungsprozess ist die <b>Datenaufbereitung</b> mit einer anschließenden <b>Analyse und Interpretation</b>. Diese Schritte führen uns nun auch durch diesen Kurs, der eine Auswertungsmethode fokussiert, nämlich die <b>qualitative Inhaltsanalyse</b>.</p>
 </div>
 <div style="height: 15px;"></div>
 
-<!-- class="animate__animated animate__slideInLeft" --> 
+
 > <section>
 
 <div style="position: relative; margin: 30px 0 60px 0;">
@@ -471,15 +471,6 @@ Im Grundkurs "01 Grundlagen qualitatives Forschen" hast du kennengelernt, was qu
 }
 </style>
 
-<!-- class="animate__animated animate__fadeIn" -->
-<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;">
-<span style="border:1px solid #888;border-radius:10px;padding:4px 12px;opacity:0.7;">Datenerhebung <small>(Grundkurs)</small></span>
-<span style="color:#4e66bd;font-size:1.4em;">➜</span>
-<span style="background:#4e66bd;color:#fff;border-radius:10px;padding:4px 12px;">Datenaufbereitung <small>(dieser Kurs)</small></span>
-<span style="color:#4e66bd;font-size:1.4em;">➜</span>
-<span style="background:#4e66bd;color:#fff;border-radius:10px;padding:4px 12px;">Analyse & Interpretation <small>(dieser Kurs)</small></span>
-</div>
-
 ----
 
 ## Transkription
@@ -495,37 +486,39 @@ Im Grundkurs "01 Grundlagen qualitatives Forschen" hast du kennengelernt, was qu
 </div>
 <div style="height: 15px;"></div>
 
-<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #4e66bd; border-radius: 12px; padding: 0.4rem 1rem;"> **Transkription als Aufbereitung von qualitativen Daten aus Interviews für:**
-</span>
-<div style="height: 15px;"></div>
-
->[!TIP]  🔐 **Sicherung der Daten** 
+>[!TIP] **Sicherung der Daten** 
 >Die Transkription macht flüchtige Gespräche dauerhaft zugänglich und überprüfbar.
 
->[!NOTE] 🌫️ **Transparenz**
+>[!NOTE] **Transparenz**
 >Die Transkription ermöglicht es Außenstehenden, den Nachvollziehbarkeitsprozess der Interpretation Schritt für Schritt zu überprüfen.
 
->[!IMPORTANT] 🪡 **Prazise Vorbereitung**
+>[!IMPORTANT] **Prazise Vorbereitung**
 >Nur verschriftlichtes Material lässt sich effizient codieren, strukturieren und in Software wie z.B. MAXQDA importieren.
 
 
 ### Transkriptionsregeln
 
-<!-- class="animate__animated animate__fadeIn" -->
-<div style="border-left: 6px solid #4e66bd; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-Da beim Verschriftlichen immer Informationsverluste entstehen (z. B. Tonfall, Pausen, Betonung), braucht es **verbindliche Regeln** (Dresing & Pehl, 2024; Kuckartz & Rädiker, 2022), die zu der jewielig zu beantwortenden Forschungsfrage und dementsprechend gewählter Auswertungsmethode passen. Für eine inhaltlich-semantische Auswertung (Kuckartz, 2018) haben sich einfach lesbare Regeln bewährt:
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Da beim Verschriftlichen immer Informationsverluste entstehen (z. B. Tonfall, Pausen, Betonung), braucht es **verbindliche Regeln** (Dresing & Pehl, 2024; Kuckartz & Rädiker, 2022), die zu der jewielig zu beantwortenden Forschungsfrage und dementsprechend gewählter Auswertungsmethode passen. Für eine inhaltlich-semantische Auswertung (Kuckartz, 2018) haben sich einfach lesbare Regeln bewährt:
 </div>
+<div style="height: 15px;"></div>
 
-- **Wörtlich statt lautsprachlich:** Es wird wörtlich transkribiert, Sprache und Zeichensetzung werden behutsam an das Schriftdeutsch geglättet, ohne den Sinn zu verfälschen (Kuckartz & Rädiker, 2022).
-- **Sprecherkennzeichnung & Absätze:** Jeder Sprechbeitrag erhält einen eigenen Absatz mit klaren Kürzeln (z. B. **I:** für Interviewende, **B:** für Befragte) und ggf. Anonymisierung.
-- **Pausen, Betonungen & Auffälligkeiten:** Deutliche Pausen werden markiert (z. B. `(.)` oder `(…)` / Zeitangabe in Sekunden), besondere Betonungen hervorgehoben und relevante nonverbale Ereignisse oder unverständliche Stellen (`(unv.)`) vermerkt (Dresing & Pehl, 2018; Kuckartz & Rädiker, 2022).
-- **Quellenverweis im Methodenteil:** Lege vorab fest, nach welchem Regelwerk du transkribierst und verweise im Methodenteil darauf.
+> [!TIP] **Wörtlich statt lautsprachlich**
+> Es wird wörtlich transkribiert, Sprache und Zeichensetzung werden behutsam an das Schriftdeutsch geglättet, ohne den Sinn zu verfälschen (Kuckartz & Rädiker, 2022).
+
+> [!NOTE] **Sprecherkennzeichnung & Absätze** 
+> Jeder Sprechbeitrag erhält einen eigenen Absatz mit klaren Kürzeln (z. B. **I:** für Interviewende, **B:** für Befragte) und ggf. Anonymisierung.
+
+> [!IMPORTANT] **Pausen, Betonungen & Auffälligkeiten** 
+>Deutliche Pausen werden markiert (z. B. `(.)` oder `(…)` / Zeitangabe in Sekunden), besondere Betonungen hervorgehoben und relevante nonverbale Ereignisse oder unverständliche Stellen (`(unv.)`) vermerkt (Dresing & Pehl, 2018; Kuckartz & Rädiker, 2022).
+
+> [!WARNING] **Quellenverweis im Methodenteil** 
+>Lege vorab fest, nach welchem Regelwerk du transkribierst und verweise im Methodenteil darauf.
 
 ---
 
 ### KI-gestützte Transkription
 
-<!-- class="animate__animated animate__fadeInUp" -->
 <div style="border: 2px solid #1a9f8d; border-radius: 12px; padding: 1rem 1.4rem; margin: 1rem 0; background: #f0fdf4;">
 <h4 style="color: #1a9f8d; margin-top: 0;">🤖 Automatisierte Unterstützung mit noScribe</h4>
 
@@ -535,17 +528,19 @@ Manuelles Abtippen kostet enorm viel Zeit. Mit <a href="https://noscribe.de/de/"
 - <strong>Wichtig:</strong> Auch bei datenschutzkonformer lokaler Verarbeitung bleiben Einwilligungen/Datenschutzhinweise der Teilnehmenden Pflicht, und das Roh-Transkript muss zwingend anhand der Audioaufnahme <strong>gegengehört und korrigiert</strong> werden (inkl. Anwendung deiner Transkriptionsregeln).
 </div>
 
-<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-Beachte, dass eine KI-gestützte Transkription fast immer noch mehrere Fehler enthält. Ein finales Überprüfen des Transkripts durch menschliche Forschende kann also niemals ersetzt werden.
+<div style="height: 10px;"></div>
+<div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
+📌 <b>Merke:</b> Beachte, dass eine KI-gestützte Transkription fast immer noch mehrere Fehler enthält. Ein finales Überprüfen des Transkripts durch menschliche Forschende kann also niemals ersetzt werden.
 </div>
 
 
 ## Grundlagen der Qualitativen Inhaltsanalyse
 
-<!-- class="animate__animated animate__fadeIn" -->
-Die **Qualitative Inhaltsanalyse** gehört zu den am häufigsten eingesetzten Auswertungsverfahren in der Sportwissenschaft. Ihr Hauptziel ist die **Komplexitätsreduktion** bei gleichzeitiger Erhaltung des inhaltlichen Sinns.
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Die **Qualitative Inhaltsanalyse** gehört zu den am häufigsten eingesetzten Auswertungsverfahren in der Sportwissenschaft. Ihr Hauptziel ist die **Komplexitätsreduktion** bei gleichzeitiger Erhaltung des inhaltlichen Sinns.
+</div>
+<div style="height: 15px;"></div>
 
-<!-- class="animate__animated animate__slideInLeft" -->
 <div style="border: 2px solid rgb(26, 126, 159); border-radius: 12px; padding: 1rem 1.4rem; margin: 1rem 0; background: #f0fdf4;">
 <h3 style="color:rgb(56, 103, 159); margin-top: 0;">Definition nach Kuckartz & Rädiker (2022, S. 39)</h3>
 
@@ -557,43 +552,42 @@ Die **Qualitative Inhaltsanalyse** gehört zu den am häufigsten eingesetzten Au
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 15px; margin: 20px 0;">
 
-  <div class="animate__animated animate__fadeIn" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
+  <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
     <strong style="display: block; margin-bottom: 5px; color: #4e66bd;">📦 Komplexitätsreduktion</strong>
     <span style="font-size: 0.9em; color: #4a5568;">Große Textmengen werden kriteriengeleitet beschrieben und systematisch geordnet.</span>
   </div>
 
-  <div class="animate__animated animate__fadeInUp animate__delay-1s" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
+  <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
     <strong style="display: block; margin-bottom: 5px; color: #4e66bd;">🔍 Manifeste & Latente Inhalte</strong>
     <span style="font-size: 0.9em; color: #4a5568;">Erfasst direkt Gesagtes (manifest) sowie zwischentönige Bedeutungen und Sinnzusammenhänge (latent).</span>
   </div>
 
-  <div class="animate__animated animate__fadeInUp animate__delay-2s" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
+  <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
     <strong style="display: block; margin-bottom: 5px; color: #4e66bd;">🏷️ Kategorienbasierung</strong>
     <span style="font-size: 0.9em; color: #4a5568;">Kategorien bilden den zentralen Dreh- und Angelpunkt der gesamten Auswertung.</span>
   </div>
 
 </div>
 
-<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 <strong>Manifest</strong> meint das direkt und offen Ausgesprochene; <strong>latent</strong> bezeichnet dahinterliegende, nicht sofort offensichtliche Bedeutungen oder Sinnzusammenhänge (Kuckartz & Rädiker, 2022).
+
+<div style="height: 10px;"></div>
+<div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
+📌 <b>Merke:</b> **Manifest** meint das direkt und offen Ausgesprochene; **latent** bezeichnet dahinterliegende, nicht sofort offensichtliche Bedeutungen oder Sinnzusammenhänge (Kuckartz & Rädiker, 2022).
 </div>
 
 
 ### Kategorien
 
-<!-- class="animate__animated animate__fadeIn" -->
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 
 Eine **Kategorie** ist das Ergebnis der Zuordnung bzw. Klassifizierung von Textstellen nach bestimmten Merkmalen (z. B. Themen oder Aussagen). Sie bildet das zentrale Auswertungswerkzeug (Kuckartz & Rädiker, 2022).
-
-<!-- class="animate__animated animate__fadeInUp" -->
-<div style="background: #f8fafc; border-left: 4px solid #64748b; border-radius: 0 10px 10px 0; padding: 0.9rem 1.2rem; margin: 1rem 0;">
-  <div style="font-size: 0.85em; font-weight: 700; color: #475569; margin-bottom: 0.35rem;">🌫️ Begriffsunschärfe in der Methodenliteratur</div>
-  <blockquote style="margin: 0; font-size: 0.92em; color: #334155;">
-    „Der Frage, was nun genau eine Kategorie in der empirischen Forschung ist, wird in der Methodenliteratur – auch in der Spezialliteratur zur Inhaltsanalyse – nur geringe Aufmerksamkeit geschenkt. Es wird mehr oder weniger vorausgesetzt, dass man wohl schon wisse, was eine Kategorie sei.“
-    <footer style="margin-top: 0.35rem; font-size: 0.85em; color: #64748b;">Kuckartz (2018, S. 32)</footer>
-  </blockquote>
 </div>
+<div style="height: 15px;"></div>
 
-<!-- class="animate__animated animate__slideInLeft" -->
+
+>**Begriffsunschärfe in der Methodenliteratur**
+><p> „Der Frage, was nun genau eine Kategorie in der empirischen Forschung ist, wird in der Methodenliteratur – auch in der Spezialliteratur zur Inhaltsanalyse – nur geringe Aufmerksamkeit geschenkt. Es wird mehr oder weniger vorausgesetzt, dass man wohl schon wisse, was eine Kategorie sei.“ Kuckartz (2018, S. 32)</p>
+
 <div style="background: #f0f7ff; border: 2px solid #3182ce; border-radius: 12px; padding: 1rem 1.3rem; margin: 1.1rem 0;">
   <div style="font-size: 0.95em; font-weight: 700; color: #1e3a5f; margin-bottom: 0.45rem;">🏷️ Thematische Kategorie nach Kuckartz (2018)</div>
   <p style="margin: 0 0 0.5rem 0; font-size: 0.92em; color: #2d3748;">
@@ -608,8 +602,12 @@ Eine **Kategorie** ist das Ergebnis der Zuordnung bzw. Klassifizierung von Texts
 
 ### Deduktive vs. induktive Kategorienbildung
 
-<!-- class="animate__animated animate__fadeIn" -->
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 
 Kategorien entstehen nicht einfach „aus dem Nichts“. In der qualitativen Inhaltsanalyse unterscheiden wir grundsätzlich, woher die Kategorien stammen – oft werden beide Wege im Verlauf einer Analyse kombiniert (deduktiv-induktiv):
+</div>
+<div style="height: 15px;"></div>
+
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 15px; margin: 20px 0;">
 
@@ -627,46 +625,51 @@ Kategorien entstehen nicht einfach „aus dem Nichts“. In der qualitativen Inh
 
 </div>
 
-<!-- class="animate__animated animate__fadeInUp" -->
-> **Kurz gesagt:** 
-> **Deduktiv** = theorie-/fragestellungsgeleitet *an das Material herantragen*. 
-> **Induktiv** = materialgeleitet *aus den Daten heraus entwickeln*. 
-> In der Praxis greifen beide Strategien oft ineinander, sodass eine ***deduktiv-induktive Kategorienbildung*** stattfindet.
+<div style="height: 10px;"></div>
+<div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
+📌 <b>Kurz gesagt:</b> **Deduktiv** = theorie-/fragestellungsgeleitet *an das Material herantragen*. **Induktiv** = materialgeleitet *aus den Daten heraus entwickeln*.
+<p>In der Praxis greifen beide Strategien oft ineinander, sodass eine ***deduktiv-induktive Kategorienbildung*** stattfindet.</p>
+</div>
 
 ### Der Kodierleitfaden
 
-<!-- class="animate__animated animate__fadeIn" -->
-Während das **Kategoriensystem** die Gesamtstruktur der Kategorien abbildet, legt der **Kodierleitfaden** fest, wie jede einzelne Kategorie im Material anzuwenden ist. Er macht die Auswertung für andere nachvollziehbar und maximiert die Trennschärfe von Kategorien beim Codieren (Kuckartz, 2018; Kuckartz & Rädiker, 2022).
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Während das **Kategoriensystem** die Gesamtstruktur der Kategorien abbildet, legt der **Kodierleitfaden** fest, wie jede einzelne Kategorie im Material anzuwenden ist. Er macht die Auswertung für andere nachvollziehbar und maximiert die Trennschärfe von Kategorien beim Codieren (Kuckartz, 2018; Kuckartz & Rädiker, 2022).
+</div>
+<div style="height: 15px;"></div>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 15px; margin: 20px 0;">
 
-  <div class="animate__animated animate__fadeInLeft" style="background: #f8fafc; border: 1px solid #cbd5e1; padding: 15px; border-radius: 10px;">
+  <div style="background: #f8fafc; border: 1px solid #cbd5e1; padding: 15px; border-radius: 10px;">
     <strong style="display: block; margin-bottom: 6px; color: #2b6cb0;">📝 Inhaltliche Kategorienbeschreibung</strong>
     <span style="font-size: 0.9em; color: #334155;">Umschreibt inhaltlich, was unter der Kategorie verstanden wird und welche Textstellen bzw. Sinneinheiten dazugehören (bei deduktiven Kategorien mit theoretischer Anbindung).</span>
   </div>
 
-  <div class="animate__animated animate__fadeInLeft" style="animation-delay: 0.3s; background: #f8fafc; border: 1px solid #cbd5e1; padding: 15px; border-radius: 10px;">
+  <div style="animation-delay: 0.3s; background: #f8fafc; border: 1px solid #cbd5e1; padding: 15px; border-radius: 10px;">
     <strong style="display: block; margin-bottom: 6px; color: #2b6cb0;">⚖️ Kodierregel</strong>
     <span style="font-size: 0.9em; color: #334155;">"*Kategorie xy* wird codiert, wenn..."</span>
   </div>
 
-  <div class="animate__animated animate__fadeInLeft" style="animation-delay: 0.6s; background: #f8fafc; border: 1px solid #cbd5e1; padding: 15px; border-radius: 10px;">
+  <div style="animation-delay: 0.6s; background: #f8fafc; border: 1px solid #cbd5e1; padding: 15px; border-radius: 10px;">
     <strong style="display: block; margin-bottom: 6px; color: #2b6cb0;">📌 Ankerbeispiele</strong>
     <span style="font-size: 0.9em; color: #334155;">Typische, besonders treffende Originalstellen aus dem Material, die veranschaulichen, wie eine Kategorie konkret aussieht.</span>
   </div>
 
-  <div class="animate__animated animate__fadeInLeft" style="animation-delay: 0.9s; background: #f8fafc; border: 1px solid #cbd5e1; padding: 15px; border-radius: 10px;">
+  <div style="animation-delay: 0.9s; background: #f8fafc; border: 1px solid #cbd5e1; padding: 15px; border-radius: 10px;">
     <strong style="display: block; margin-bottom: 6px; color: #2b6cb0;">❌ Abgrenzung zu anderen Kategorien (optional)</strong>
     <span style="font-size: 0.9em; color: #334155;">"Die *Kategorie xy* wird nicht codiert, wenn ... sondern in dem Fall wird *Kategorie yz* verwendet."</span>
   </div>
 
 </div>
 
-<!-- class="animate__animated animate__fadeInUp" -->
-> **Praxistipp für Studium & Forschung:** Gerade bei induktiv entwickelten Subkategorien und im zweiten Codierdurchlauf hilft ein gepflegter Kodierleitfaden dabei, Entscheidungen konsistent zu halten und dient später im Methodenteil oder Anhang als transparenter Beleg für das Vorgehen.
+<div style="height: 10px;"></div>
+<div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
+📌 <b>Praxistipp für Studium & Forschung:</b> Gerade bei induktiv entwickelten Subkategorien und im zweiten Codierdurchlauf hilft ein gepflegter Kodierleitfaden dabei, Entscheidungen konsistent zu halten und dient später im Methodenteil oder Anhang als transparenter Beleg für das Vorgehen.
+</div>
+<div style="height: 15px;"></div>
 
 --{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 Zusätzlich zu den Definitionen und Regeln der Kategorien brauchen auch die eher technischen Aspekte gewisse Regeln.
+💡 Zusätzlich zu den Definitionen und Regeln der Kategorien, muss ebenfalls geklärt werden **wie (viel)** codiert wird.
 </div>
 
 <div style="border:2px solid #4e66bd;border-radius:12px;padding:12px 18px;margin:16px 0;"> <p><b>Umfang der Codierung: Die Kodiereinheit</b></p> In der Regel gilt: <i>„Lieber zu viel als zu wenig Text codieren"</i> <span style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Kuckartz & Rädiker, 2026, S. 55)</span> <p>Das heißt: Zusammenhängende Aussagen, sogenannte <b>Sinneinheiten</b>, sollten gemeinsam codiert werden, sodass sie auch später, außerhalb ihres Kontexts, noch verständlich sind.</p> <div style="border:1px dashed #4e66bd;border-radius:8px;padding:8px 14px;margin:8px 0;"> <p><b>Beispiel</b></p> <p style="margin:2px 0;"><small>Z. 59</small> <i>I: Achso, verstehe. Was findest du denn besser? Wenn er das so danach sagt oder schon während ihr die Übung macht?</i></p> <p style="margin:2px 0;"><small>Z. 60</small> K: Dabei.</p> <p style="margin:2px 0;"><small>Z. 61</small> <i>I: Wieso?</i></p> <p style="margin:2px 0;"><small>Z. 62</small> K: Mh (--), weil ich das dann direkt besser machen kann, glaube ich.</p> </div> <p>➔ Die Aussagen „Dabei" (Z. 60) und „[…] weil ich das dann direkt besser machen kann, glaube ich" (Z. 62) sind alleinstehend wenig aufschlussreich. Erst mit den Fragen der Interviewerin wird ihnen Kontext verliehen, weshalb hier die <b>Frage unbedingt mitcodiert</b> werden muss.</p> </div>
@@ -795,20 +798,23 @@ Während das **Kategoriensystem** die Gesamtstruktur der Kategorien abbildet, le
 
 ### Schritt 1: Initiierende Textarbeit
 
-> [!TIP]   📖   **Aktivität:** 
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Nach der Aufbereitung deiner Daten, kannst du nun mit dem ersten Schritt der qualitativen Inhaltsanalyse beginnen: der initiierenden Textarbeit.
+</div>
+<div style="height: 15px;"></div>
+
+> [!TIP] **Aktivität** 
 >Ein intensives, sequenzielles Lesen des Transkripts unter gelegentlichem Reinhören in die Original-Audioaufnahme.
 
-> [!NOTE]  ✍🏻  **Handeln im Text:** 
+> [!NOTE] **Im Datensatz** 
 >  - Wichtige Textpassagen markieren.
 > - Erste Auffälligkeiten als **Memos** festhalten.
 > - Fallzusammenfassungen (Postscripts) schreiben.
 
-#### Das Beispielinterview
+#### Anwendungsbeispiel
 
-<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-**Aufgabe:** Führe nun die initiierende Textarbeit hypothetisch aus und gehe mittels sequenziellen lesens durch das Transkript.
-<p>Lies dir ebenfalls die Beispielmemo unten durch!</p>
-</div>
+>[!NOTE] **Aufgabe:** 
+>Führe nun die initiierende Textarbeit hypothetisch aus und gehe mittels sequenziellen lesens durch das Transkript. Lies dir ebenfalls die Beispielmemo unten durch!
 
 <div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem;">
 <p style="font-size: 1.0em;">So kannst du das Transkript erkunden:</p>
@@ -1144,9 +1150,7 @@ function init(tries){
 init(40);
 </script>
 
-<details>
-<summary>⚙️ **Beispielmemo**</summary> 
-
+<details> <summary>⚙️ **Beispielmemo**</summary> 
 <div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**Beim Lesen des Folgenden Textausschnitts**</div>
 <div style="border:1px dashed #4e66bd;border-radius:8px;padding:8px 14px;margin:8px 0;"><p style="margin:2px 0;"><small>Z. 17</small> <i>I: Und wie findest du das, dass der Trainer meistens bestimmt, was gemacht wird?</i></p> <p style="margin:2px 0;"><small>Z. 18</small> K: Eigentlich okay. Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen, schon doof.</p></div>
 <div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">➔ **sind dir erste Interpretationsideen in den Kopf gekommen. Um diese nicht zu vergessen, hast du folgende Memo erstellt:**</div>
@@ -1155,7 +1159,6 @@ init(40);
 <p>**Vorläufige Idee:** Entscheidungsfreiheit wird im Material von zwei Seiten sichtbar, über vorhandene Wahl und über fehlenden Einfluss. Später prüfen, ob beides zusammengehört.</p></div> 
 <div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**⚙️ MAXQDA**</div>
 <div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><img src="https://raw.githubusercontent.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/main/img/ErsteMemo.gif"></div>
-
 </details>
 
 ---
@@ -1183,22 +1186,45 @@ init(40);
 </div>
 <div style="height: 15px;"></div>
 
-<details><summary><b>👉 Die Beispielforschung (klicken) </b></summary>
+> [!TIP] **Aktivität** 
+> ...
 
-<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+> [!NOTE] **Handeln im Text** 
+> ...
+
+(hier noch Inhalte der Pilotierung einfügen)
+
+- **Probelauf (Pilotierung):** Dieses **deduktive** Kategoriensystems wird zunächst an ca. 10–25 % des Datenmaterials getestet. Hierbei wird auf folgende **Güte und Qualitätkriterien für Hauptkategorien** geachtet:
+> * **Forschungsfragenbezug:** Enge Anbindung an das wissenschaftliche Erkenntnisinteresse.
+> * **Erschöpfung:** Für jeden bedeutsamen Aspekt im Text existiert eine Kategorie.
+> * **Trennschärfe:** Eindeutige Abgrenzbarkeit zwischen den einzelnen Kategorien.
+> * **Innere Kohärenz (Gestalt):** Kategorien bilden ein schlüssiges Gesamtbild.
+> * **Verständlichkeit:** Klare Benennungen für Forschende und Leser:innen.
+
+Erfüllt das Codieren im Probelauf die Gütekriterien, so können die Hauptkategorien als gesetzt gewertet werden.
+Erfüllt das Codieren im Probelauf die Gütekriterien *nicht*, so kann dies beispielsweise bei unzureichender Erschöpfung ein Zeichen für eine induktive Hauptkategorie sein, die in den Daten steckt. 
+
+<!-- class="animate__animated animate__fadeInUp" -->
+> **Kurz gesagt:** 
+> In Schritt 2 werden die **deduktiven Hauptkategorien** an einem **Teil der Daten** geprüft. In diesem Schritt kann sich bereits zeigen, dass *deduktive* Hauptkategorien vielleicht *nicht* in den Daten stecken oder *weitere* *induktive* Hauptkategorien in den Daten stecken.
+
+#### Anwendungsbeispiel
+
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
 💡 Um nun deduktive Hauptkategorien für unsere Forschungsfrage abzuleiten, greifen wir auf die Selbstbestimmungstheorie nach Deci und Ryan (1993) zurück. Unter den verschiedenen Motivationstheorien im Sport passt sie besonders gut zu unserem Erkenntnisinteresse, weil sie Motivation direkt über die Erfüllung grundlegender Bedürfnisse sowie die konkreten Handlungen und Rahmenbedingungen im Trainingsumfeld erklärt.
 </div>
 <div style="height: 15px;"></div>
-<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #1f78b4; border-radius: 12px; padding: 0.4rem 1rem;">**Unser theoretischer Hintergrund: die Selbstbestimmungstheorie von Deci und Ryan (1993)** 
+
+<div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
+**⚠️ Hinweis zum theoretischen Rahmen:** Unsere Beispielforschung dient der Veranschaulichung. Wir beziehen uns im Folgenden auf die Grundbedürfnisse der Selbstbestimmung (Deci & Ryan, 1993). Diese ist wiederum nur eine von vielen Theorien zu Motivation im Sport. In einer realen Forschung wäre der theoretische Rahmen deutlich ausführlicher dargelegt und würde verschiedene Theorien und Studien einbeziehen sowie eine entlang der Forschungsfrage geleitete Begründung für die Auswahl dieser Theorie beinhalten.
+</div>
+<div style="height: 15px;"></div>
+
+<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #4e66bd; border-radius: 12px; padding: 0.4rem 1rem;">**Unser theoretischer Hintergrund: die Selbstbestimmungstheorie von Deci und Ryan (1993)** 
 <p style="opacity:0.7;font-size:0.85em;">Forschungsfrage: Welche Bedingungen und Handlungen erleben Kinder im Training als motivationsfördernd?</p>
 </span>
 
-<div style="border-left:6px solid #e0a030;background:rgba(224,160,48,0.12);border-radius:0 12px 12px 0;padding:0.8rem 1.3rem;margin:1rem 0;">
-<p style="margin:0 0 6px 0;"><b>⚠️ Hinweis zum theoretischen Rahmen</b></p>
-<p style="margin:0;">Unsere Beispielforschung dient der Veranschaulichung. Wir beziehen uns im Folgenden auf die Grundbedürfnisse der Selbstbestimmung (Deci & Ryan, 1993). Diese ist wiederum nur eine von vielen Theorien zu Motivation im Sport. In einer realen Forschung wäre der theoretische Rahmen deutlich ausführlicher dargelegt und würde verschiedene Theorien und Studien einbeziehen sowie eine entlang der Forschungsfrage geleitete Begründung für die Auswahl dieser Theorie beinhalten.</p>
-</div>
-
-<div style="border-left:6px solid #4e66bd;background:rgba(78,102,189,0.10);border-radius:0 12px 12px 0;padding:0.8rem 1.3rem;margin:1rem 0;">
+<div style="border-left: 6px solid #11b11fff; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
 <p style="margin:0 0 4px 0;">**Kerngedanke der Selbstbestimmungstheorie**</p>
 <p style="margin:0;"><i>Die Befriedigung der Grundbedürfnisse **Autonomieerleben**, **Kompetenzerleben** und **Erleben sozialer Eingebundenheit** fördert die intrinsische Motivation.</i> <span style="opacity:0.7;font-size:0.85em;">(Deci & Ryan, 1993)</span></p>
 Die drei Grundbedürnisse sind (Deci & Ryan, 1993, S. 229): 
@@ -1219,21 +1245,17 @@ Die drei Grundbedürnisse sind (Deci & Ryan, 1993, S. 229):
 </div>
 </div>
 
-<div style="border-left:6px solid #4e66bd;background:rgba(78,102,189,0.10);border-radius:0 12px 12px 0;padding:0.8rem 1.3rem;margin:1rem 0;">
-**Diese drei Grundbedürfnisse dienen uns nun als deduktive Hauptkategorien, anhand derer wir unsere Codierung starten.**
-</div>
+➜ **Diese drei Grundbedürfnisse dienen uns nun als deduktive Hauptkategorien, anhand derer wir unsere Codierung starten.**
+<div style="height: 15px;"></div>
 
-#### Der Codierleitfaden
+<span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #4e66bd; border-radius: 12px; padding: 0.4rem 1rem;">**Der Codierleitfaden**</span>
 
-<div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 0.8rem 0;">
-💡 Aus der Theorie und dem Interviewleitfaden konnten **drei deduktive Hauptkategorien** herausgestellt werden.<p>Bevor wir damit codieren können, brauchen wir allerdings noch:</p>
+<div style="border-left: 6px solid #11b11fff; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
+>Aus der Theorie und dem Interviewleitfaden konnten **drei deduktive Hauptkategorien** herausgestellt werden.<p>Bevor wir damit codieren können, brauchen wir allerdings noch:</p>
 
 - Klare **Kategoriendefinitionen**, welche die inhaltlichen Zuordnungen einer Kategorie zu den Textstellen regeln.
 - Klare **Codierregeln**, durch die eine genaue Abgrenzung zu anderen Kategorien gezogen wird.
 <p> **➔ Dafür gibt es den Codierleitfaden!**</p>
-</div>
-
-<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">**Der Codierleitfaden der Hauptkategorien für unserer Forschung:**
 </div>
 
 <table style="width:100%;border-collapse:collapse;margin:12px 0;"> <tr> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:18%;">Kategorie</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Definition</th> <th style="border:1px solid #4e66bd;padding:8px;text-align:left;width:41%;">Codierregel</th> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#a6cee3;color:#222;"><b>K1 Autonomieerleben</b></td> <td style="border:1px solid #4e66bd;padding:8px;">„sich persönlich autonom und initiativ zu erfahren“<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Deci & Ryan, 1993, S. 229)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wer im Training über Inhalte und Abläufe entscheidet: ob es auswählen oder mitbestimmen darf und ob etwas frei gewählt oder vorgegeben wird.</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#fdbf6f;color:#222;"><b>K2 Kompetenzerleben</b></td> <td style="border:1px solid #4e66bd;padding:8px;">„in [einem] Milieu effektiv zu wirken (zu funktionieren)“<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Deci & Ryan, 1993, S. 229)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wie gut es etwas kann oder schafft und was dabei hilft oder hindert: ob Anforderungen zu leicht, zu schwer oder passend sind, wie Rückmeldungen ausfallen (positiv wie negativ) und ob Erfolge und Fortschritte spürbar werden.</td> </tr> <tr> <td style="border:1px solid #4e66bd;padding:8px;background:#b2df8a;color:#222;"><b>K3 Erleben sozialer Eingebundenheit</b></td> <td style="border:1px solid #4e66bd;padding:8px;">„sich mit anderen Personen in einem sozialen Milieu verbunden zu fühlen“<br><i><div style="font-style: normal; font-size: 0.85em; opacity: 0.7; margin-left: 0.35rem;">(Deci & Ryan, 1993, S. 229)</div></i></td> <td style="border:1px solid #4e66bd;padding:8px;">Codiere alle Aussagen, in denen das Kind beschreibt, wie es zu anderen im Training steht (Team, Trainer): ob es dazugehört, wie die Stimmung ist, ob es Unterstützung und Anerkennung bekommt oder ausgegrenzt wird.</td> </tr> </table> 
@@ -1246,27 +1268,7 @@ Die drei Grundbedürnisse sind (Deci & Ryan, 1993, S. 229):
 </div>
 <div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><img src="img\Codesystem-Memo.png"></div>
 </details> 
-
 <div style="height: 15px;"></div>
-</details>
-
-
-#### Pilotierung
-
-- **Probelauf (Pilotierung):** Dieses **deduktive** Kategoriensystems wird zunächst an ca. 10–25 % des Datenmaterials getestet. Hierbei wird auf folgende **Güte und Qualitätkriterien für Hauptkategorien** geachtet:
-> * **Forschungsfragenbezug:** Enge Anbindung an das wissenschaftliche Erkenntnisinteresse.
-> * **Erschöpfung:** Für jeden bedeutsamen Aspekt im Text existiert eine Kategorie.
-> * **Trennschärfe:** Eindeutige Abgrenzbarkeit zwischen den einzelnen Kategorien.
-> * **Innere Kohärenz (Gestalt):** Kategorien bilden ein schlüssiges Gesamtbild.
-> * **Verständlichkeit:** Klare Benennungen für Forschende und Leser:innen.
-
-Erfüllt das Codieren im Probelauf die Gütekriterien, so können die Hauptkategorien als gesetzt gewertet werden.
-Erfüllt das Codieren im Probelauf die Gütekriterien *nicht*, so kann dies beispielsweise bei unzureichender Erschöpfung ein Zeichen für eine induktive Hauptkategorie sein, die in den Daten steckt. 
-
-<!-- class="animate__animated animate__fadeInUp" -->
-> **Kurz gesagt:** 
-> In Schritt 2 werden die **deduktiven Hauptkategorien** an einem **Teil der Daten** geprüft. In diesem Schritt kann sich bereits zeigen, dass *deduktive* Hauptkategorien vielleicht *nicht* in den Daten stecken oder *weitere* *induktive* Hauptkategorien in den Daten stecken.
-
 
 ### Schritt 3: Codieren des gesamten Materials mit Hauptkategorien
 
@@ -1275,11 +1277,11 @@ Erfüllt das Codieren im Probelauf die Gütekriterien *nicht*, so kann dies beis
 </div>
 <div style="height: 15px;"></div>
 
-> [!TIP] 🔍  **Das gesamte Datenmaterial durchgehen**
-> **Das gesamte Datenmaterial Kodiereinheit für Kodiereinheit durchgearbeitet.**
+> [!TIP] **Aktivität**
+> Das gesamte Datenmaterial Kodiereinheit für Kodiereinheit durchgearbeitet.**
 
-> [!NOTE] 🏷️ **Zuordnung**
-> **Relevante Stellen (Kodiereinheiten) den passenden Hauptkategorien zuweisen.**<br>
+> [!NOTE] **Im Datensatz**
+> Relevante Stellen (Kodiereinheiten) den passenden Hauptkategorien zuordnen.<br>
 > <span style="background:#a6cee3;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Autonomieerleben</span><span style="background:#fdbf6f;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Kompetenzerleben</span><span style="background:#b2df8a;color:#222;border-radius:10px;padding:2px 10px;font-size:0.85em;">Erleben sozialer Eingebundenheit</span>
 
 <details><summary>⚙️ MAXQDA</summary> <div style="background: #ebf4ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**In MAXQDA kann eine Kodierung beispielsweise so aussehen:**
@@ -1290,12 +1292,10 @@ Erfüllt das Codieren im Probelauf die Gütekriterien *nicht*, so kann dies beis
 </div>
 <div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><img src="https://raw.githubusercontent.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/main/img/DragAndDrop.gif"></div> </details> 
 
-#### Das Beispielinterview
+#### Anwendungsbeispiel
 
-<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">Du bekommst nun vier kurze Ausschnitte aus dem Interview vorgelegt. Die Ausschnitte sind bereits in **Codiereinheiten** gegliedert.
-<p>**Aufgabe:** Markiere diese Sinneinheiten farbig und ordne sie damit einer deduktiven Hauptkategorie zu.</p>
-</div>
-
+>[!NOTE] **Aufgabe**
+>Unten siehst du vier kurze Ausschnitte aus unserem Anwendungsbeispiel, die bereits in Sinneinheiten gegliedert sind. Markiere diese Sinneinheiten farbig und ordne sie damit einer deduktiven Hauptkategorie zu.
 
 <div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem;">
 <p style="font-size: 1.0em;">So geht's:</p>
@@ -1532,10 +1532,8 @@ init(40);
 
 ### Schritt 4: Bündelung der codierten Textstellen
 
-> [!TIP] ♻️ **Systematisierung** 
->Alle Textstellen verschiedener Interviews, die mit derselben Hauptkategorie versehen wurden, werden zusammengestellt.
-
->[!NOTE] 🎯 **Ziel**
+> [!NOTE] **Im Datensatz**
+>Systematisierung: Alle Textstellen verschiedener Interviews, die mit derselben Hauptkategorie versehen wurden, werden zusammengestellt.
 >Man erhält eine sortierte Übersicht aller Aussagen zu einem spezifischen Themenkomplex.
 
 <details><summary>⚙️ MAXQDA</summary> <div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**In MAXQDA kannst du dir die Kategorien / Codierungen einfach per Doppelklick gebündelt anzeigen lassen:**
@@ -1544,17 +1542,16 @@ init(40);
 
 #### Das Beispielinterview
 
-<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-Hier siehst du das gesamte Interview mit den Codierungen entlang der drei **Hauptkategorien**.
-</div>
+> [!NOTE] **Aufgabe**
+> Hier siehst du das gesamte Interview mit den Codierungen entlang der drei **Hauptkategorien**. Klicke dich jeweils durch die verschiedenen Hauptkategorien, um dir die Bündlung der Textstellen anzeigen zu lassen.
 <div style="height: 15px;"></div>
+
 <div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem;">
 So kannst du das Material erkunden:
 
 - Die **Farben** zeigen die Hauptkategorie: Blau = Autonomie, Orange = Kompetenz, Grün = Soziale Eingebundenheit.
 - **Kein Häkchen** bei den Kategorien zeigt das ganze Interview. Setzt du ein Häkchen, siehst du **nur** die Aussagen dieser Kategorie.
 - **Grenzfälle** sind in mehreren Farben dargestellt.
-- Die **Zeilennummern** helfen dir beim Zitieren und Vergleichen (z. B. „Z. 17").
 </div>
 
 <div id="tv-widget"></div>
@@ -1948,11 +1945,11 @@ init(40);
 
 <div style="height: 15px;"></div>
 
-> [!TIP] 🔍  **Blick ins Material**
-> Aus den gebündelten Textstellen einer Hauptkategorie werden nun **induktiv** (materialnah) Subkategorien herausgearbeitet.
+> [!TIP] **Aktivität**
+> Blick ins Material: Aus den gebündelten Textstellen einer Hauptkategorie werden nun **induktiv** (materialnah) Subkategorien herausgearbeitet.
 
-> [!NOTE] 🏷️ **Ausdifferenzierung**
-> Relevante Stellen (Kodiereinheiten) werden den passenden Hauptkategorien zugewiesen.<br>
+> [!NOTE] **Im Datensatz**
+> Relevante Stellen (Codiereinheiten) werden den passenden Hauptkategorien zugewiesen.
 >   1. Ähnliche Aussagen zusammenfassen. 
 >   2. Subkategorien benennen und definieren.
 >   3. Ankerbeispiele (prägnante Zitate) zur Illustration für jede Subkategorie festlegen.
@@ -1962,15 +1959,16 @@ init(40);
 </div>
 <div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><img src="https://raw.githubusercontent.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/main/img/InduktiveKategorie.gif"></div> </details> 
 
-#### Das Beispielinterview 
+#### Anwendungsbeispiel
 
-<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f3fbf2; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-<span style="font-size: 1.0em;">Unsere ersten beiden Hauptkategorien, **Autonomieerleben** und **Kompetenzerleben** haben den Prozess der induktiven Subkategorienfindung bereits schon durchlaufen. Aus dem Material konnten jeweils **zwei Subkategorien** für sie gebildet werden. Auch diese müssen mit einer **Definition, Codierregel und einem Ankerzitat** versehen und dem Codierleitfaden hinzugefügt werden.
-</span>
 
-- Mache dich mit den gefundenen Subkategorien vertraut.
-- Schaue dir weiter unten an, wie sie im Codierleitfaden eingefügt wurden.
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Unsere ersten beiden Hauptkategorien, **Autonomieerleben** und **Kompetenzerleben** haben den Prozess der induktiven Subkategorienfindung bereits schon durchlaufen. Aus dem Material konnten jeweils **zwei Subkategorien** für sie gebildet werden. Auch diese müssen mit einer **Definition, Codierregel und einem Ankerzitat** versehen und dem Codierleitfaden hinzugefügt werden.
 </div>
+<div style="height: 15px;"></div>
+
+> [!NOTE] **Aufgabe**
+> Mache dich mit den gefundenen Subkategorien vertraut.
 
 <section>
 
@@ -2046,31 +2044,14 @@ Das Thema **„Sinn und Begründung"** kommt nur in dieser einen Stelle vor. Fü
 - Z. 95: " Und der Trainer würde zwischendurch immer mal kurz zu einem hinkommen und was sagen, so wie: 'Das war schon gut' oder so und dann zeigen, was man noch besser machen kann."
 </details>
 
-<hr style="border: none; height: 2px; background: linear-gradient(to right, transparent, #d9730d, transparent); margin: 1.5rem 0;">
-<div style="height: 15px;"></div>
-
-<details><summary>✍🏻 **Im Codierleitfaden**</summary>
-
-| Subkategorie | Definition | Codierregel | Ankerbeispiel |
-|---|---|---|---|
-| **K1.1 Wahl- und Mitbestimmungsmöglichkeiten** | Wahl- und Mitbestimmungsmöglichkeiten sind Momente sowie Strukturen im Training sowie in dessen Kontext, in denen und durch die die teilnehmenden Kinder selbst mitgestalten können. Ihnen werden sowohl individuelle als auch strukturelle Entscheidungen übertragen. | Codiere alle Aussagen, in denen das Kind beschreibt, dass es etwas auswählen, abstimmen oder selbst entscheiden darf. | Wenn wir da so die Wahl haben, so zwischen Pritschen und Baggern zum Beispiel auch, ähm (.) dann ist das alles ein bisschen entspannter. Ich kann dann halt das machen, was mir am meisten Spaß macht, also Pritsche ich dann oft. (Z. 24) | 
-| **K1.2 Fremdbestimmung und fehlender Einfluss** | Fremdbestimmung und fehlender Einfluss sind Momente sowie Strukturen im Training sowie in dessen Kontext, in denen und bei denen die teilnehmenden Kinder nicht selbst mitgestalten können. Für sie werden sowohl individuelle oder strukturelle Entscheidungen von anderen (z.B. den Trainierenden) getroffen. | Codiere alle Aussagen, in denen das Kind beschreibt, dass andere über Inhalte und Abläufe bestimmen, ohne dass es mitentscheiden kann, oder in denen es sich mehr Mitsprache wünscht. | "Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘. Da kann man dann nichts machen, schon doof. (Z. 18) |
-| **K2.1 Passung der Anforderungen** | Passung der Anforderungen beschreibt, dass die Anforderungen, die z.B. eine Aufgabenstellung oder Übung im Training beinhalten, ein für das individuelle Kind angemessenes Anforderungsniveau haben. Dies umfasst also die inhaltliche Ebene sowie die organisationale Ebene der Übungen, Aufgaben und Anforderungen im Training. | Codiere alle Aussagen, in denen das Kind beschreibt, dass Schwierigkeit, Tempo oder Umfang einer Übung zu schwer, zu leicht oder genau passend sind. | "Wenn das so schnell geht alles und ich nicht mitkomme, dann nervt das schon. Also ich fühle mich dann einfach schlecht, weil ich es nicht hinkriege, obwohl ich mich anstrenge. Und es stresst halt auch, wenn man so hektisch hin- und her rennen muss (--), also find’ ich." (Z. 46) |
-| **K2.2 Rückmeldung** | Rückmeldungen umfassen jegliches Feedback (verbal und nonverbal; von den Trainierenden, den Peers oder den Eltern/Significant Others), die das Kind im Training selbst sowie im Kontext des Trainings (inkl. Wettkämpfe, Gespräche über die Sportart) erhält. | Codiere alle Aussagen, in denen das Kind beschreibt, wie der Trainer Leistung, Fehler oder Technik lobt, korrigiert, kommentiert oder erklärt. | "Ja, letztens, da hat er erklärt, warum wir beim Aufschlag die Füße so hinstellen müssen, wegen dem Gleichgewicht und so. Das hab’ ich dann gerne gemacht, weil ich verstanden habe, warum und es dann auch echt besser gemacht habe." (Z. 30) |
-
-</details>
-
 </section>
 
-#### Übung: Erleben sozialer Eingebundenheit (K3)
+##### Übung
 
-<div style="border-left: 6px solid rgb(36, 163, 45); background: #f3fbf2; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-<span style="font-size: 1.0em;">Jetzt bist du dran! Die kodierten Einheiten der Hauptkategorie **Erleben sozialer Eingebundenheit** wurden unten bereits nach Gemeinsamkeiten in induktive Subkategorien vorsortiert. Deine Aufgabe:
-</span>
-
-1. Formuliere eine **Definition** und eine **Codierregel** für die Subkategorie.
-2. Wähle ein **Ankerbeispiel** (mit Zeilennummer) aus.
-</div>
+> [!NOTE] **Aufgabe**
+>Jetzt bist du dran! Die kodierten Einheiten der Hauptkategorie **Erleben sozialer Eingebundenheit** wurden unten bereits nach Gemeinsamkeiten in induktive Subkategorien vorsortiert.
+>1. Formuliere eine **Definition** und eine **Codierregel** für die Subkategorie.
+>2. Wähle ein **Ankerbeispiel** (mit Zeilennummer) aus.
 
 <span style="display: inline-block; font-size: 1.1em; font-weight: bold; border: 2px solid #33a02c; border-radius: 12px; padding: 0.4rem 1rem;">**K3.1** </span>
 <div style="height: 15px;"></div>
@@ -2128,11 +2109,11 @@ Solche Fälle sind normal. Wichtig ist, dass du begründen kannst, welchen Schwe
 
 ### Schritt 6: Zweites Codieren des kompletten Materials
 
-> [!TIP] 🪡 **Feincodierung** 
->**Das gesamte Datenmaterial wird nun nochmals mit dem vollständig ausdifferenzierten Kategoriensystem (Haupt- + Subkategorien) codiert.**
+> [!TIP] **Im Datensatz**
+>Feincodierung: Das gesamte Datenmaterial wird nun nochmals mit dem vollständig ausdifferenzierten Kategoriensystem (Haupt- + Subkategorien) codiert.
 
 
-> [!NOTE] 🔜 **Ergebnis =** 
+> [!NOTE] **Ergebnis**
 > **Eine präzise Zuordnung aller relevanten Abschnitte im Datenmaterial.**
 
 ---
