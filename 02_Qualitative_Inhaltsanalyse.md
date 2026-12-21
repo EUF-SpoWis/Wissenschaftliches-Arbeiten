@@ -530,8 +530,87 @@ Manuelles Abtippen kostet enorm viel Zeit. Mit <a href="https://noscribe.de/de/"
 
 <div style="height: 10px;"></div>
 <div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
-📌 <b>Merke:</b> Beachte, dass eine KI-gestützte Transkription fast immer noch mehrere Fehler enthält. Ein finales Überprüfen des Transkripts durch menschliche Forschende kann also niemals ersetzt werden.
+📌 <b>Merke:</b> Beachte, dass eine KI-gestützte Transkription fast immer noch mehrere Fehler enthält. Ein finales Überprüfen des Transkripts per Hand kann also niemals ersetzt werden.
 </div>
+
+<details> <summary>Übung: Fehler im KI-Transkript finden</summary>
+
+> [!NOTE] **Aufgabe:** 
+>Eine KI hat die Einstiegssequenz unseres Interviews transkribiert. Das Ergebnis siehst du unten. Hör dir die Audiodatei an, vergleiche sie mit dem Transkript und **notiere die Unstimmigkeiten in der Tabelle**. Vergleiche anschließend mit der Musterlösung. Es sind sechs Fehler enthalten - kannst du sie alle finden? 
+
+<audio controls src="https://raw.githubusercontent.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/main/Audios/Einstiegssequenz-Interview.mp3" style="width:100%;margin:8px 0;"></audio>
+
+<details> <summary>Transkriptionsregeln</summary>
+
+<table style="width:100%;border-collapse:collapse;margin:8px 0;">
+<tr><th style="border:1px solid #4e66bd;padding:6px 10px;text-align:left;width:30%;">Zeichen</th><th style="border:1px solid #4e66bd;padding:6px 10px;text-align:left;">Bedeutung</th></tr>
+<tr><td style="border:1px solid #4e66bd;padding:6px 10px;">(.)</td><td style="border:1px solid #4e66bd;padding:6px 10px;">Ganz kurze Pause, Absetzen</td></tr>
+<tr><td style="border:1px solid #4e66bd;padding:6px 10px;">(--)</td><td style="border:1px solid #4e66bd;padding:6px 10px;">Mittlere Pause (bis ca. 0,5 Sek.)</td></tr>
+<tr><td style="border:1px solid #4e66bd;padding:6px 10px;">(---)</td><td style="border:1px solid #4e66bd;padding:6px 10px;">Lange Pause (bis ca. 1 Sek.)</td></tr>
+<tr><td style="border:1px solid #4e66bd;padding:6px 10px;">(30s)</td><td style="border:1px solid #4e66bd;padding:6px 10px;">Besonders lange Pause (ab 1 Sek.) mit Angabe der Dauer in Sekunden</td></tr>
+<tr><td style="border:1px solid #4e66bd;padding:6px 10px;">Mhm, Mhmh</td><td style="border:1px solid #4e66bd;padding:6px 10px;">Bejahung, Zustimmung</td></tr>
+<tr><td style="border:1px solid #4e66bd;padding:6px 10px;">Hm</td><td style="border:1px solid #4e66bd;padding:6px 10px;">Ablehnung</td></tr>
+<tr><td style="border:1px solid #4e66bd;padding:6px 10px;">Ähm, äh etc.</td><td style="border:1px solid #4e66bd;padding:6px 10px;">Verzögerungssignal (Füllwort)</td></tr>
+<tr><td style="border:1px solid #4e66bd;padding:6px 10px;"><Name></td><td style="border:1px solid #4e66bd;padding:6px 10px;">Anonymisierung</td></tr>
+</table>
+
+</details>
+
+**KI-Transkript (Rohfassung)**
+
+<div style="border:2px solid #888;border-radius:12px;padding:0.8rem 1.3rem;margin:0.8rem 0;">
+<p style="margin:4px 0;"><b>I:</b> Dann heiße ich dich hiermit nochmal ganz offiziell herzlich Willkommen. Vielen Dank, dass du dir die Zeit genommen hast, heute mit mir zu sprechen! Ich würde ja heute gerne etwas mehr über dein Volleyball-Training hier im TSV Musterstadt erfahren. Magst du mir zuerst aber mal erzählen, wie du überhaupt zum Volleyball gekommen bist?</p>
+<p style="margin:4px 0;"><b>K:</b> Hm. Also, meine Schwester hat das schon gespielt (.) und dann bin ich einfach mal mitgegangen zum Training, und dann hat’s mir gefallen und ich bin geblieben.</p>
+<p style="margin:4px 0;"><b>I:</b> Ah, so ist das. Und wie lange spielst du schon Volleyball?</p>
+<p style="margin:4px 0;"><b>K:</b> Seit drei Jahren ungefähr.</p>
+<p style="margin:4px 0;"><b>I:</b> Das ist ja schon eine lange Zeit. Was gefällt dir denn so daran?</p>
+<p style="margin:4px 0;"><b>K:</b> Am meisten mag ich’s, wenn wir richtige Spiele gegeneinander machen. Das ist immer cool.</p>
+<p style="margin:4px 0;"><b>I:</b> Ja, das ist echt cool. Spielst du denn auch manchmal mit deiner Schwester zusammen?</p>
+<p style="margin:4px 0;"><b>K:</b> Ähm (.) nee, nicht wirklich. Also ich meine, hier im Training nicht, weil sie ist ja in einer anderen Gruppe. Aber sonst spielen wir oft im Garten bei uns oder auch ähm (.) so im Urlaub am Stand auch. Hier beim richtigen Training macht es mir aber mehr Spaß, weil wir dann ja auch richtige Spiele machen können und nicht nur so hin und her wie zu zweit.</p>
+<p style="margin:4px 0;"><b>I:</b> Mhm, verstehe. Dann lass uns doch gerne mal genauer über dein Training im Verein sprechen, ja?</p>
+<p style="margin:4px 0;"><b>K:</b> Okay.</p>
+<p style="margin:4px 0;"><b>I:</b> Mich würde erstmal interessieren, wie so ein ganz normales Training bei euch abläuft. So von Anfang bis Ende.</p>
+</div>
+
+| Fehler der KI | Verbesserung |
+|---|---|
+| <textarea rows="1" style="width:100%;"></textarea> | <textarea rows="2" style="width:100%;"></textarea> |
+| <textarea rows="1" style="width:100%;"></textarea> | <textarea rows="2" style="width:100%;"></textarea> | 
+| <textarea rows="1" style="width:100%;"></textarea> | <textarea rows="2" style="width:100%;"></textarea> |
+| <textarea rows="1" style="width:100%;"></textarea> | <textarea rows="2" style="width:100%;"></textarea> |
+| <textarea rows="1" style="width:100%;"></textarea> | <textarea rows="2" style="width:100%;"></textarea> | 
+| <textarea rows="1" style="width:100%;"></textarea> | <textarea rows="2" style="width:100%;"></textarea> |
+
+
+<details> <summary>✅ Musterlösung anzeigen</summary>
+
+<p><span style="background:#ffd0d0;color:#222;text-decoration:line-through;border-radius:4px;padding:0 3px;">rot durchgestrichen</span> = Fehler der KI, <span style="background:#c9efc9;color:#222;border-radius:4px;padding:0 3px;">grün</span> = richtige Fassung</p>
+<div style="border:2px solid #888;border-radius:12px;padding:0.8rem 1.3rem;margin:0.8rem 0;">
+<p style="margin:4px 0;"><b>I:</b> Dann heiße ich dich hiermit nochmal ganz offiziell herzlich Willkommen. Vielen Dank, dass du dir die Zeit genommen hast, heute mit mir zu sprechen! Ich würde ja heute gerne etwas mehr über dein Volleyball-Training hier im <span style="background:#ffd0d0;color:#222;text-decoration:line-through;border-radius:4px;padding:0 3px;">TSV Musterstadt</span> <span style="background:#c9efc9;color:#222;border-radius:4px;padding:0 3px;">Vereinsname</span> erfahren. Magst du mir zuerst aber mal erzählen, wie du überhaupt zum Volleyball gekommen bist?</p>
+<p style="margin:4px 0;"><b>K:</b> <span style="background:#ffd0d0;color:#222;text-decoration:line-through;border-radius:4px;padding:0 3px;">Hm</span> <span style="background:#c9efc9;color:#222;border-radius:4px;padding:0 3px;">Mhm</span>. Also, meine Schwester hat das schon gespielt <span style="background:#c9efc9;color:#222;border-radius:4px;padding:0 3px;">ähm</span> (.) und dann bin ich einfach mal mitgegangen zum Training, und dann hat’s mir gefallen und ich bin geblieben.</p>
+<p style="margin:4px 0;"><b>I:</b> Ah, so ist das. Und wie lange spielst du schon Volleyball?</p>
+<p style="margin:4px 0;"><b>K:</b> Seit <span style="background:#ffd0d0;color:#222;text-decoration:line-through;border-radius:4px;padding:0 3px;">drei</span> <span style="background:#c9efc9;color:#222;border-radius:4px;padding:0 3px;">zwei</span> Jahren ungefähr.</p>
+<p style="margin:4px 0;"><b>I:</b> Das ist ja schon eine lange Zeit. Was gefällt dir denn so daran?</p>
+<p style="margin:4px 0;"><b>K:</b> Am meisten mag ich’s, wenn wir richtige Spiele gegeneinander machen. Das <span style="background:#c9efc9;color:#222;border-radius:4px;padding:0 3px;">äh</span> ist immer cool.</p>
+<p style="margin:4px 0;"><b>I:</b> Ja, das ist echt cool. Spielst du denn auch manchmal mit deiner Schwester zusammen?</p>
+<p style="margin:4px 0;"><b>K:</b> Ähm (.) nee, nicht wirklich. Also ich meine, hier im Training nicht, weil sie ist ja in einer anderen Gruppe. Aber sonst spielen wir oft im Garten bei uns oder auch ähm (.) so im Urlaub am <span style="background:#ffd0d0;color:#222;text-decoration:line-through;border-radius:4px;padding:0 3px;">Stand</span> <span style="background:#c9efc9;color:#222;border-radius:4px;padding:0 3px;">Strand</span> auch. Hier beim richtigen Training macht es mir aber mehr Spaß, weil wir dann ja auch richtige Spiele machen können und nicht nur so hin und her wie zu zweit.</p>
+<p style="margin:4px 0;"><small>Z. 9</small> <b>I:</b> Mhm, verstehe. Dann lass uns doch gerne mal genauer über dein Training im Verein sprechen, ja?</p>
+<p style="margin:4px 0;"><small>Z. 10</small> <b>K:</b> Okay.</p>
+<p style="margin:4px 0;"><small>Z. 11</small> <b>I:</b> Mich würde erstmal interessieren, wie so ein ganz normales Training bei euch abläuft. So von Anfang bis Ende.</p>
+</div>
+
+| Fehler der KI | Verbesserung |
+|---|---|
+| Fehlende Anonymisierung | '<Vereinsname>' statt 'TSV Musterstadt' |
+| Falsches Füllwort (Hm = Ablehnung, Mhm = Bejahung) | 'Mhm' statt Hm' | 
+| Füllwort nicht mittranskribiert | 'ähm' einfügen |
+| Falsch verstandenes Wort | 'zwei' statt 'drei' Jahre |
+| Füllwort nicht mittranskribiert | 'äh' einfügen | 
+| Falsch verstandenes Wort | 'Strand' statt 'Stand' |
+
+</details>
+
+</details>
 
 
 ## Grundlagen der Qualitativen Inhaltsanalyse
@@ -1151,6 +1230,7 @@ init(40);
 </script>
 
 <details> <summary>⚙️ **Beispielmemo**</summary> 
+
 <div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**Beim Lesen des Folgenden Textausschnitts**</div>
 <div style="border:1px dashed #4e66bd;border-radius:8px;padding:8px 14px;margin:8px 0;"><p style="margin:2px 0;"><small>Z. 17</small> <i>I: Und wie findest du das, dass der Trainer meistens bestimmt, was gemacht wird?</i></p> <p style="margin:2px 0;"><small>Z. 18</small> K: Eigentlich okay. Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag.‘ Da kann man dann nichts machen, schon doof.</p></div>
 <div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">➔ **sind dir erste Interpretationsideen in den Kopf gekommen. Um diese nicht zu vergessen, hast du folgende Memo erstellt:**</div>
@@ -1159,6 +1239,7 @@ init(40);
 <p>**Vorläufige Idee:** Entscheidungsfreiheit wird im Material von zwei Seiten sichtbar, über vorhandene Wahl und über fehlenden Einfluss. Später prüfen, ob beides zusammengehört.</p></div> 
 <div style="background: #e6f1ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**⚙️ MAXQDA**</div>
 <div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><img src="https://raw.githubusercontent.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/main/img/ErsteMemo.gif"></div>
+
 </details>
 
 ---
@@ -1263,10 +1344,12 @@ Die drei Grundbedürnisse sind (Deci & Ryan, 1993, S. 229):
 <div style="border:2px solid #4e66bd;border-radius:12px;padding:0.6rem 1.3rem;margin:0.8rem 0;">**❗️ Allgemeine Regel:** Codiert werden positive wie negative Aussagen, also die Erfüllung und die Einschränkung des Bedürfnisses. </div>
 <div style="height: 15px;"></div>
 
-<details><summary>⚙️ MAXQDA: Code-System-Memo</summary> 
+<details> <summary>⚙️ MAXQDA: Code-System-Memo</summary> 
+
 <div style="background: #ebf4ff; border-left: 4px solid #0b9ff5; padding: 12px; border-radius: 4px; margin: 15px 0;">**Auch in MAXQDA kann man die Codierregeln abspeichern. Vor allem für die Zusammenarbeit im Team kann das sehr hilfreich sein. Mit Alt + Umschalten + M annst du die Codesystem-Memo öffnen und dort deinen Codierleitfaden hinterlegen!**
 </div>
 <div style="border:2px dashed #4e66bd;border-radius:12px;padding:24px;text-align:center;margin:8px 0;"><img src="img\Codesystem-Memo.png"></div>
+
 </details> 
 <div style="height: 15px;"></div>
 
@@ -2331,24 +2414,3 @@ Dresing, T., & Pehl, T. (2024) Praxisbuch Interview, Transkription & Analyse. An
 
 Kuckartz, U., & Rädiker, S. (2022). Qualitative Inhaltsanalyse: Methoden, Praxis, Computerunterstützung (5. Aufl.). Beltz Juventa.
 
-## Gelöschtes
-
-<div style="border-left: 6px solid rgba(17, 46, 177, 0.62); background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">**✏️Trage hier deine Ankerzitate ein. Vergiss nicht die Zeilenangabe!**
-</div>
-
-| Kategorie | Ankerzitat |
-| :--- |:--- |
-| **K1 Autonomie** | <textarea rows="2" style="width:100%;"></textarea> |
-| **K2 Kompetenzerleben** | <textarea rows="3" style="width:100%;"></textarea> |
-| **K3 Soziale Eingebundenheit** | <textarea rows="4" style="width:100%;"></textarea> |
-
-<details>
-<summary><b>👉 Muster-Vorschlag</b></summary>
-
-| Kategorie | Ankerzitat |
-| :--- |:--- |
-| **K1 Autonomie** | "Aber manchmal würde ich schon gern mehr mitentscheiden. Letztens wollte ich lieber erstmal Baggern üben, aber dann hieß es einfach: ‚Wir machen jetzt Aufschlag'. Da kann man dann nichts machen, schon doof." (Z. 18) |
-| **K2 Kompetenzerleben** | "Wenn das so schnell geht alles und ich nicht mitkomme, dann nervt das schon. Also ich fühle mich dann einfach schlecht, weil ich es nicht hinkriege, obwohl ich mich anstrenge. Und es stresst halt auch, wenn man so hektisch hin- und her rennen muss (--), also find’ ich." (Z. 46)|
-| **K3 Soziale Eingebundenheit** | "Wir sind halt eine coole Gruppe. Also ich mag die meisten richtig gerne und wir machen auch manchmal sogar so auch was zusammen in der Freizeit. Das Training macht mit denen gleich zehn Mal mehr Spaß!" (Z. 69) |
-
-</details>
