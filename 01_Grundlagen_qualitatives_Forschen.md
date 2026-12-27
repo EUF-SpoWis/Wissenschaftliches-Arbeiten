@@ -29,21 +29,33 @@ link: https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css
 
 ---
 
+## Inhalte des Kurses
+
+<section>
+- ...
+</section>
+
 ## Lesehinweise für den Kurs
  
 <div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
-💡 In diesen Boxen stehen Hinweise, um den Ablauf des Kurses besser zu verstehen. Sie tauchen auf, wenn du den Kurs in den Lehrbuchmodus stellst. Klicke dafür oben rechts auf das Sprechblasensymbol.
+💡 In diesen Boxen stehen Hinweise, um den Ablauf des Kurses besser zu verstehen. Sie tauchen auf, wenn du den Kurs in den Lehrbuchmodus stellst. Klicke dafür auf der erste Symbol oben rechts in der Navigationsleiste.
 </div>
+<div style="height: 15px;"></div>
+
+<details>
+<summary><b>👉 Ausklappbare Bereiche (klicken) </b></summary>
+
+ Hinter den ausklappbaren Bereichen findest du Vertiefungen, Rechenwege und Musterlösungen zum selbstständigen Erarbeiten.
+</details>
 
 ---
 
 ## Einstiegsbeispiel
 
-<!-- class="animate__animated animate__fadeInUp" -->
->[!Note] Arbeitsauftrag
+
+>[!Note] **Aufgabe**
 >*Think*: Was macht für dich ein gutes Gedicht aus?
 
-<!-- class="animate__animated animate__fadeInUp" -->
 <details><summary><b>👉 Klicke hier, wenn du Gedanken gesammelt hast</b></summary>
 
 <p style="margin-bottom: 20px;">
@@ -58,7 +70,6 @@ Schaue nun einen Ausschnitt aus der folgenden Szene des Films <i>Dead Poets Soci
 
 </details>
 
-<!-- class="animate__animated animate__fadeInUp" -->
 <details><summary><b>👉 Klicke hier, wenn du den Ausschnitt geschaut hast</b></summary>
 
 John Keating (die Lehrkraft) widerspricht dem Lehrbuch, das sagt, dass die Qualität eines Gedichts numerisch messbar sei. Manche Gegenstände benötigen anders gelagerte Verfahren der Auseinandersetzung, um sie zu durchdringen. 
@@ -76,46 +87,44 @@ John Keating (die Lehrkraft) widerspricht dem Lehrbuch, das sagt, dass die Quali
 }
 </style>
 
-<!-- class="animate__animated animate__fadeIn" -->
-In den empirischen Sozialwissenschaften unterscheiden wir im Wesentlichen zwischen drei **Forschungsparadigmen**:
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 In den empirischen Sozialwissenschaften unterscheiden wir im Wesentlichen zwischen drei **Forschungsparadigmen**:
+</div>
+<div style="height: 15px;"></div>
 
-<!-- class="animate__animated animate__slideInLeft" -->
 <div style="border: 2px solid #278f25; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 0.8rem 0;">
   <b style="color: #278f25;">Quantitatives Paradigma:</b> Standardisiert, messend, prüft vorab formulierte Hypothesen (theorieprüfend).
   <div style="font-size: 0.9em; margin-top: 0.4rem; color: #4a5568;"><i>Beispiel:</i> „Inwieweit ist ein High-Intensity-Training (HIT) effektiver für die VO2max-Steigerung als ein Grundlagentraining nach der norwegischen Methode?“</div>
 </div>
 
-<!-- class="animate__animated animate__slideInRight" -->
+
 <div style="border: 2px solid #1a9f8d; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 0.8rem 0;">
   <b style="color: #1a9f8d;">Qualitatives Paradigma:</b> Sinnverstehend, rekonstruktiv, offen für das Generieren neuer Hypothesen und Theorien (theoriegenerierend).
   <div style="font-size: 0.9em; margin-top: 0.4rem; color: #4a5568;"><i>Beispiel:</i> „Wie erleben und verarbeiten Nachwuchsleistungssportler:innen den Übergang vom Breitensport in das Internat eines Nachwuchsleistungszentrums?“</div>
 </div>
 
-<!-- class="animate__animated animate__slideInLeft" -->
+
 <div style="border: 2px solid #643d8d; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 0.8rem 0;">
   <b style="color: #643d8d;">Mixed-Methods:</b> Die systematische Kombination qualitativer und quantitativer Ansätze.
   <div style="font-size: 0.9em; margin-top: 0.4rem; color: #4a5568;"><i>Beispiel:</i> „In welchem Zusammenhang stehen physiologische Stressmarker, Trainingspensum und das subjektive Beanspruchungserleben bei Athlet:innen in intensiven Trainingsphasen?“</div>
 </div>
 
-<!-- class="animate__animated animate__fadeInUp" -->
-> **Wichtige Abgrenzung:**
-> Qualitatives und quantitatives Forschen sind Paradigmen der **empirischen Forschung** (d. h. sie basieren auf der systematischen Erhebung und Analyse empirischer Daten). 
-> 
-> *Nicht-empirische Paradigmen* (wie die reine Hermeneutik oder geisteswissenschaftliche Textanalyse) arbeiten hingegen interpretatorisch oder begriffsanalytisch, ohne eigene empirische Daten im Feld zu erheben.
+<div style="height: 10px;"></div>
+<div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
+📌 **Wichtige Abgrenzung:** Qualitatives und quantitatives Forschen sind Paradigmen der **empirischen Forschung** (d. h. sie basieren auf der systematischen Erhebung und Analyse empirischer Daten).
+<p>**Nicht-empirische Paradigmen** (wie die reine Hermeneutik oder geisteswissenschaftliche Textanalyse) arbeiten hingegen interpretatorisch oder begriffsanalytisch, ohne eigene empirische Daten im Feld zu erheben.</p>
+</div>
 
 ---
 
 ### Gegenstandsbereich
 
-<!-- class="animate__animated animate__slideInLeft" -->
 <div style="border-left: 6px solid #4e66bd; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
 Der zentrale Forschungsauftrag der qualitativen Forschung ist die <b>Rekonstruktion von Sinn, subjektiven Sichtweisen, Alltagstheorien und Bedeutungskonstruktionen</b> <small>(Helfferich, 2011)</small>.
 </div>
 
-<!-- class="animate__animated animate__fadeInUp" -->
 <b>Leitende Forschungsfragen betreffen:</b>
 
-<!-- class="animate__animated animate__fadeInUp" -->
 <div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 0.8rem 0;">
 - **Warum** tun Menschen das, was sie tun?
 - Welche **subjektive Bedeutung** schreiben Personen ihren Handlungen und Erfahrungen zu?
@@ -127,36 +136,38 @@ Der zentrale Forschungsauftrag der qualitativen Forschung ist die <b>Rekonstrukt
 ### Grundsätze qualitativen Denkens
 <section>
 
-<!-- class="animate__animated animate__fadeIn" -->
-#### Nach Mayring (2002) zeichnet sich qualitatives Denken durch fünf Kernprinzipien aus:
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡  Nach Mayring (2002) zeichnet sich qualitatives Denken durch fünf Kernprinzipien aus:
+</div>
+<div style="height: 15px;"></div>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin: 20px 0; text-align: center;">
 
-  <div class="animate__animated animate__fadeInUp" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
+  <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
     <div style="font-size: 1.5em; margin-bottom: 5px;">🧑</div>
-    <strong style="display: block; margin-bottom: 5px;">1. Orientirung am Subjekt</strong>
+    <strong style="display: block; margin-bottom: 5px;">1. Orientierung am Subjekt</strong>
     <span style="font-size: 0.85em; color: #4a5568;">Das konkrete Handeln, Denken und Erleben der Beforschten steht im Mittelpunkt.</span>
   </div>
 
-  <div class="animate__animated animate__fadeInUp animate__delay-1s" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
+  <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
     <div style="font-size: 1.5em; margin-bottom: 5px;">📝</div>
     <strong style="display: block; margin-bottom: 5px;">2. Deskription</strong>
     <span style="font-size: 0.85em; color: #4a5568;">Detaillierte, kontextualisierte Beschreibung des Phänomens vor jeder Bewertung oder Reduktion.</span>
   </div>
 
-  <div class="animate__animated animate__fadeInUp animate__delay-2s" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
+  <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
     <div style="font-size: 1.5em; margin-bottom: 5px;">🔍</div>
     <strong style="display: block; margin-bottom: 5px;">3. Interpretation</strong>
     <span style="font-size: 0.85em; color: #4a5568;">Die Daten werden durch Verstehen, Sinnrekonstruktion und Interpretation erschlossen.</span>
   </div>
 
-  <div class="animate__animated animate__fadeInUp animate__delay-3s" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
+  <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
     <div style="font-size: 1.5em; margin-bottom: 5px;">🏡</div>
     <strong style="display: block; margin-bottom: 5px;">4. Untersuchung im natürlichen Umfeld</strong>
     <span style="font-size: 0.85em; color: #4a5568;">Die Erhebung findet möglichst in der gewohnten Umgebung der Beteiligten statt (Feldorientierung).</span>
   </div>
 
-  <div class="animate__animated animate__fadeInUp animate__delay-4s" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
+  <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
     <div style="font-size: 1.5em; margin-bottom: 5px;">🧩</div>
     <strong style="display: block; margin-bottom: 5px;">5. Verallgemeinerungsprozess</strong>
     <span style="font-size: 0.85em; color: #4a5568;">Generalisierung erfolgt schrittweise, begründet und typisierend, anstelle einer statistischen Repräsentativität.</span>
@@ -168,63 +179,73 @@ Der zentrale Forschungsauftrag der qualitativen Forschung ist die <b>Rekonstrukt
 
 ### Forschungsfragen
 
-<!-- class="animate__animated animate__slideInLeft" -->
-* **Ausgangspunkt:** Qualitative Forschung startet bei einem Phänomen oder sozialen Problem, **nicht** bei einer Hypothese.
-* **Offenheit:** Die Fragestellung ist so formuliert, dass die Komplexität des Gegenstands erhalten bleibt. 
-* **Reduktion:** Die Verringerung von Komplexität erfolgt erst Schritt für Schritt im Prozess der Datenanalyse, nicht vorab bei der Erhebung.
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Jedes Forschungsprojekt beginnt mit einer Frage. Qualitative Forschungsfragen beziehen sich aber nicht auf Hypothese, die geprüft werden soll, sondern sind offen vormuliert, sodass der Gegenstand erstmal in seiner ganzen Komplexität erfasst werden kann, bevor er im Laufe der Analyse verdichtet wird. **Drei Prinzipien** kennzeichnen dieses Vorgehen:
+</div>
+<div style="height: 15px;"></div>
 
-<!-- class="animate__animated animate__fadeInUp" --> 
-> **Merke:** 
-> Eine *Forschungsfrage* bestimmt das wissenschaftliche Erkenntnisziel und ist klar zu unterscheiden von etwa konkreten *Interviewfragen* (Konkretisierung im Erhebungsinstrument) sowie dem *globalen Forschungsthema*.
+> [!NOTE] **Ausgangspunkt** 
+> Qualitative Forschung startet bei einem Phänomen oder sozialen Problem, **nicht** bei einer Hypothese.
+
+> [!TIP] **Offenheit** 
+> Die Fragestellung ist so formuliert, dass die Komplexität des Gegenstands erhalten bleibt. 
+
+> [!IMPORTANT] **Reduktion** 
+>Die Verringerung von Komplexität erfolgt erst Schritt für Schritt im Prozess der Datenanalyse, nicht vorab bei der Erhebung.
+
+<div style="height: 10px;"></div>
+<div style="border-left: 6px solid #e0a526; background: rgba(224,165,38,0.14); border-radius: 8px; padding: 0.7rem 1.2rem;">
+📌 <b>Merke:</b> Eine *Forschungsfrage* bestimmt das wissenschaftliche Erkenntnisziel und ist klar zu unterscheiden von etwa konkreten *Interviewfragen* (Konkretisierung im Erhebungsinstrument) sowie dem *globalen Forschungsthema*.
+</div>
 
 ---
 
 ## Qualitative Forschungsmethoden
 
-![Schaubild](img/Schaubild-Qualitative-Forschungsmethoden.jpg)
-
-### Methoden als *Tools*
 <section>
 
-<!-- class="animate__animated animate__fadeIn" -->
-#### Methoden sind **wissenschaftliche Werkzeuge** 🛠️ (Reichertz, 2019). Welches Werkzeug gewählt wird, hängt primär von der Forschungsfrage und dem Gegenstand ab:
+### Methoden als *Tools*
 
-<!-- class="animate__animated animate__fadeInUp" -->
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡  Methoden sind **wissenschaftliche Werkzeuge** 🛠️ (Reichertz, 2019). Welches Werkzeug gewählt wird, hängt primär von der Forschungsfrage und dem Gegenstand ab:
+</div>
+<div style="height: 15px;"></div>
+
 > [!Note] 1️⃣ **Primäres Auswahlkriterium**
 > Gegenstand der Untersuchung, Forschungsfrage und theoretischer Rahmen.
 
-<!-- class="animate__animated animate__fadeInUp animate__delay-1s" -->
 > [!TIP] 2️⃣ **Sekundäres Auswahlkriterium**
 > Verfügbare zeitliche, personelle und finanzielle Ressourcen.
 </section>
 
 ---
 
-### Übersicht des methodischen Spektrums
-<section>
+### Methodisches Spektrum
 
-<!-- class="animate__animated animate__fadeIn" -->
-#### Der qualitative Forschungsprozess gliedert sich in drei aufeinander aufbauende Phasen:
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡  Der qualitative Forschungsprozess gliedert sich in drei aufeinander aufbauende Phasen:
+</div>
+<div style="height: 15px;"></div>
 
 <div style="position: relative; margin: 30px 0 60px 0;">
 
   <div style="display: flex; gap: 15px; justify-content: space-between; align-items: center; flex-wrap: wrap;">
 
-    <div class="animate__animated animate__fadeInUp" style="flex: 1; min-width: 200px; background: #f0f4f8; border-left: 5px solid #2b6cb0; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+    <div style="flex: 1; min-width: 200px; background: #f0f4f8; border-left: 5px solid #2b6cb0; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
       <strong style="color: #2b6cb0; font-size: 1.1em; display: block; margin-bottom: 5px;">1. Datenerhebung</strong>
       <span style="font-size: 0.9em; color: #4a5568;">z. B. Leitfadeninterviews, teilnehmende/nicht-teilnehmende Beobachtungen</span>
     </div>
 
-    <div class="animate__animated animate__fadeInUp animate__delay-1s" style="font-size: 1.5em; color: #a0aec0; font-weight: bold;">➔</div>
+    <div style="font-size: 1.5em; color: #a0aec0; font-weight: bold;">➔</div>
 
-    <div class="animate__animated animate__fadeInUp animate__delay-1s" style="flex: 1; min-width: 200px; background: #f0f4f8; border-left: 5px solid #2b6cb0; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+    <div style="flex: 1; min-width: 200px; background: #f0f4f8; border-left: 5px solid #2b6cb0; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
       <strong style="color: #2b6cb0; font-size: 1.1em; display: block; margin-bottom: 5px;">2. Datenaufbereitung</strong>
       <span style="font-size: 0.9em; color: #4a5568;">z. B. Transkription, Anonymisierung, Erstellung des Feldporträts</span>
     </div>
 
-    <div class="animate__animated animate__fadeInUp animate__delay-2s" style="font-size: 1.5em; color: #a0aec0; font-weight: bold;">➔</div>
+    <div style="font-size: 1.5em; color: #a0aec0; font-weight: bold;">➔</div>
 
-    <div class="animate__animated animate__fadeInUp animate__delay-2s" style="flex: 1; min-width: 200px; background: #f0f4f8; border-left: 5px solid #2b6cb0; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
+    <div style="flex: 1; min-width: 200px; background: #f0f4f8; border-left: 5px solid #2b6cb0; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05);">
       <strong style="color: #2b6cb0; font-size: 1.1em; display: block; margin-bottom: 5px;">3. Analyse & Interpretation</strong>
       <span style="font-size: 0.9em; color: #4a5568;">z. B. Kodierung, Typenbildung</span>
     </div>
@@ -242,15 +263,14 @@ Der zentrale Forschungsauftrag der qualitativen Forschung ist die <b>Rekonstrukt
   </div>
 
 </div>
-</section>
 
 ### Typische Verfahren zur Datenerhebung
-<section>
 
-<!-- class="animate__animated animate__fadeIn" -->
-#### Die qualitative Forschung hält ein breites Spektrum an Erhebungsmethoden bereit, die je nach Fragestellung und Forschungsgegenstand eingesetzt werden:
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡  Die qualitative Forschung hält ein breites Spektrum an Erhebungsmethoden bereit, die je nach Fragestellung und Forschungsgegenstand eingesetzt werden:
+</div>
+<div style="height: 15px;"></div>
 
-<!-- class="animate__animated animate__fadeInUp" -->
 | Verfahrenskategorie | Ausprägungen & Methoden |
 | :--- | :--- |
 | **🗣️ Befragungsverfahren** | • Qualitative Interviews *(fokussiert, leitfadengestützt, narrativ, episodisch)*<br>• Gruppendiskussionen & Fokusgruppen<br>• Lautes Denken & Introspektion |
@@ -260,31 +280,24 @@ Der zentrale Forschungsauftrag der qualitativen Forschung ist die <b>Rekonstrukt
 <div style="text-align: right; font-size: 0.8em; color: #718096;">
 <i>(nach Mey & Mruck, 2020; Flick et al., 1995)</i>
 </div>
-</section>
 
 ---
 
 ### Wann setzt man qualitative Methoden ein?
-<section>
 
-<!-- class="animate__animated animate__fadeIn" -->
-#### Nach Oswald (1997) ist der Einsatz qualitativer Zugänge besonders in folgenden Situationen indiziert:
-
-<!-- class="animate__animated animate__slideInLeft" -->
-<div style="border: 2px solid #278f25; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 0.8rem 0;">
-  <b style="color: #278f25;">Erschließen neuer Felder:</b> Erkundung und Beschreibung bislang wenig erforschter oder fremder Lebenswelten.
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡  Nach Oswald (1997) ist der Einsatz qualitativer Zugänge besonders in folgenden Situationen indiziert:
 </div>
+<div style="height: 15px;"></div>
 
-<!-- class="animate__animated animate__slideInRight" -->
-<div style="border: 2px solid #1a9f8d; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 0.8rem 0;">
-  <b style="color: #1a9f8d;">Theoriegenerierung:</b> Entdeckung neuer Phänomene und Entwicklung theoretischer Konzepte <i>(Grounded Theory)</i>.
-</div>
+>[!NOTE] **Erschließung neuer Felder**
+>Erkundung und Beschreibung bislang wenig erforschter oder fremder Lebenswelten.
 
-<!-- class="animate__animated animate__slideInLeft" -->
-<div style="border: 2px solid #643d8d; border-radius: 12px; padding: 0.8rem 1.3rem; margin: 0.8rem 0;">
-  <b style="color: #643d8d;">Tiefe Exploration:</b> Verstehen von hochkomplexen Handlungszusammenhängen, subjektiven Wahrnehmungen und Alltagsinterpretationen.
-</div>
-</section> 
+>[!TIP] **Theoriegenerieung**
+>Entdeckung neuer Phänomene und Entwicklung theoretischer Konzepte <i>(Grounded Theory)</i>.
+
+>[!IMPORTANT] **Tiefe Exploration**
+>Verstehen von hochkomplexen Handlungszusammenhängen, subjektiven Wahrnehmungen und Alltagsinterpretationen.
 
 ---
 

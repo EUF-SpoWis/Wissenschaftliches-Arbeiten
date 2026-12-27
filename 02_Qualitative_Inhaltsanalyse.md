@@ -492,7 +492,7 @@ Im Grundkurs "01 Grundlagen qualitatives Forschen" hast du kennengelernt, was qu
 >[!NOTE] **Transparenz**
 >Die Transkription ermöglicht es Außenstehenden, den Nachvollziehbarkeitsprozess der Interpretation Schritt für Schritt zu überprüfen.
 
->[!IMPORTANT] **Prazise Vorbereitung**
+>[!IMPORTANT] **Präzise Vorbereitung**
 >Nur verschriftlichtes Material lässt sich effizient codieren, strukturieren und in Software wie z.B. MAXQDA importieren.
 
 
