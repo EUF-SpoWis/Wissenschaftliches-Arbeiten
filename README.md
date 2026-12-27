@@ -16,16 +16,16 @@ Dieser Kurs vermittelt einführende Grundlagen zum wissenschaftlichen Arbeiten i
 
 ### 📖 Struktur (7 Teilbereiche@)
 
-| Veranstaltungstitel                                                                       | Was lernen Sie hier?                                   |
-| ----------------------------------------------------------------------------------------- | ------------------------------------------------------ |
-| [00 Einführung](00_Einfuehrung.md)                                                        | tba                                                    |
-| [01 Grundlagen qualitatives Forschen](01_Grundlagen_qualitatives_Forschen.md)             | tba                                                    |
-| [02 Qualitative Inhaltsanalyse](02_Qualitative_Inhaltsanalyse.md)                         | tba                                                    |
-| [03 Groundes Theory](03_Grounded_Theory.md)                                               | tba                                                    |
-| [04 Grundlagen quantitatives Forschen](04_Grundlagen_quantitatives_Forschen.md)           | tba                                                    |
-| [05 Hypothesen testen](05_Hypothesen_testen.md)                                           | tba                                                    |
-| [06 Wissenschaftliches Zitieren](06_Wissenschaftliches_Zitieren.md)                       | tba                                                    |
-| [07 Wissenschaftliches Schreiben](07_Wissenschaftliches_Schreiben.md)                     | tba                                                    |
+| Veranstaltungstitel                                                                               | Was lernen Sie hier?                                   |
+| ------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
+| [00 Einführung](00_Einfuehrung.md)                                                                | tba                                                    |
+| [01 Grundlagen qualitatives Forschen](01_Grundlagen_qualitatives_Forschen.md)                     | tba                                                    |
+| [02 Qualitative Inhaltsanalyse](02_Qualitative_Inhaltsanalyse.md)                                 | tba                                                    |
+| [03 Grundlagen quantitatives Forschen](03_Grundlagen_quantitatives_Forschen.md)                   | tba                                                    |
+| [04 Grundlagen Statistische Tests](04_Grundlagen_Statistischer_Tests.md)                          | tba                                                    |
+| [05 Unterschiede und Zusammenhänge analysieren](05_Unterschiede_und_Zusammenhänge_analysieren.md) | tba                                                    |
+| [06 Wissenschaftliches Zitieren](06_Wissenschaftliches_Zitieren.md)                               | tba                                                    |
+
 
 ## 🚀 Kurs starten
 
@@ -46,7 +46,7 @@ git clone https://github.com/EUF-SpoWis/Wissenschaftliches-Arbeiten
 ├── 00_Einfuehrung.md                                 # Kurseinführung
 ├── 01_Grundlagen_qualitatives_Forschen.md            # Orientierungen und zentrale Grundlagen der Sportwissenschaft
 ├── ...                                               # Weitere Materialien
-├── 07_Wissenschaftliches_Schreiben.md                # Wissenschaftliches Schreiben mit Grundsätzen, Beisielen u. a. 
+├── 06_Wissenschaftliches_Zitieren.md                 # Wissenschaftliches Zitieren mit Grundsätzen, Beispielen u. a. 
 ├── img/                                              # Grafiken und Diagramme
 ├── material/                                         # Zusätzliche Materialien
 ├── config.md                                         # Kurs-Konfiguration

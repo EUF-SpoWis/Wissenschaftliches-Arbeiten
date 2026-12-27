@@ -19,7 +19,7 @@ window.bibliographyLoad("https://raw.githubusercontent.com/Just-Jannis/Barrieref
 
 # Richtig wissenschaftlich zitieren
 
-[![LiaScript](https://raw.githubusercontent.com/LiaScript/LiaScript/master/badges/course.svg)](https://liascript.github.io/course/?https://raw.githubusercontent.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/refs/heads/main/00_Einfuehrung.md#1)
+[![LiaScript](https://raw.githubusercontent.com/LiaScript/LiaScript/master/badges/course.svg)](https://liascript.github.io/course/?https://raw.githubusercontent.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/refs/heads/main/06_Wissenschaftliches_Zitieren.md)
 
 | Parameter                | Kursinformationen                                                                               |
 | ------------------------ | ----------------------------------------------------------------------------------------------- |
@@ -27,7 +27,7 @@ window.bibliographyLoad("https://raw.githubusercontent.com/Just-Jannis/Barrieref
 | **Semester:**            | @config.semester                                                                                |
 | **Hochschule:**          | `Europa-Universität Flensburg`                                                                  |
 | **Inhalte:**             | `Motivation der Materialien Organisation der Veranstaltung`                  |
-| **Link auf GitHub:**     | https://github.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/blob/main/00_Einfuehrung.md           |
+| **Link auf GitHub:**     | https://github.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/blob/main/06_Wissenschaftliches_Zitieren.md           |
 | **Autoren:**             | @author                                                                                         |
 
 Wissenschaftliches Arbeiten bedeutet nicht nur, eigene Gedanken verständlich darzustellen. Ebenso wichtig ist es, die Ideen, Erkenntnisse und Formulierungen anderer Personen eindeutig zu kennzeichnen. Wer Quellen korrekt angibt, macht nachvollziehbar, worauf die eigenen Aussagen beruhen, und ermöglicht es den Leser:innen, die verwendete Literatur selbst zu überprüfen.
