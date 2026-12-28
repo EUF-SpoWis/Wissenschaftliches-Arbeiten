@@ -211,11 +211,20 @@ Der zentrale Forschungsauftrag der qualitativen Forschung ist die <b>Rekonstrukt
 </div>
 <div style="height: 15px;"></div>
 
-> [!Note] 1️⃣ **Primäres Auswahlkriterium**
-> Gegenstand der Untersuchung, Forschungsfrage und theoretischer Rahmen.
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 15px; margin: 20px 0;">
 
-> [!TIP] 2️⃣ **Sekundäres Auswahlkriterium**
-> Verfügbare zeitliche, personelle und finanzielle Ressourcen.
+  <div style="background: #f2f6fb; border: 2px solid #4e66bd; padding: 16px; border-radius: 10px;">
+    <strong style="display: block; margin-bottom: 8px; color: #4e66bd; font-size: 1.05em;">1️⃣ **Primäres Auswahlkriterium**</strong>
+    <p style="margin: 0 0 8px 0; font-size: 0.92em; color: #2d3748;">Gegenstand der Untersuchung, Forschungsfrage und theoretischer Rahmen.</p>
+  </div>
+
+  <div style="background: #f0fdf4; border: 2px solid #1a9f8d; padding: 16px; border-radius: 10px;">
+    <strong style="display: block; margin-bottom: 8px; color: #1a9f8d; font-size: 1.05em;">2️⃣ **Sekundäres Auswahlkriterium**</strong>
+    <p style="margin: 0 0 8px 0; font-size: 0.92em; color: #2d3748;">Verfügbare zeitliche, personelle und finanzielle Ressourcen.</p>
+  </div>
+
+</div>
+
 </section>
 
 ---
@@ -302,7 +311,7 @@ Der zentrale Forschungsauftrag der qualitativen Forschung ist die <b>Rekonstrukt
 ---
 
 ## Check-Up
-{{1}} <section>
+<section>
 
 ### Welche der folgenden Aussagen zur Abgrenzung von Forschungsparadigmen sind korrekt?
 
@@ -313,7 +322,7 @@ Der zentrale Forschungsauftrag der qualitativen Forschung ist die <b>Rekonstrukt
 </section>
 
 ---
-{{2}} <section>
+<section>
 
 ### Wähle die passenden Grundsätze nach Mayring (2002) aus:
 
@@ -324,7 +333,7 @@ Der zentrale Forschungsauftrag der qualitativen Forschung ist die <b>Rekonstrukt
 </section>
 
 ---
-{{3}} <section>
+<section>
 
 ### Welche Aussage unterscheidet eine qualitative Forschungsfrage von einer Interviewfrage?
 
@@ -334,7 +343,7 @@ Der zentrale Forschungsauftrag der qualitativen Forschung ist die <b>Rekonstrukt
 </section>
 
 ---
-{{4}} <section>
+<section>
 
 ### Was ist das **primäre** Auswahlkriterium für den Einsatz einer bestimmten qualitativen Methode?
 
@@ -345,7 +354,7 @@ Der zentrale Forschungsauftrag der qualitativen Forschung ist die <b>Rekonstrukt
 </section>
 
 ---
-{{5}} <section>
+<section>
 
 ### Ordnung der Erhebungsmethoden und Einsatzszenarien:
 
@@ -355,18 +364,63 @@ Der zentrale Forschungsauftrag der qualitativen Forschung ist die <b>Rekonstrukt
 
 ---
 
-## Beobachtungen
+## Qualitative Erhebungsmethoden 
 
-<!-- class="animate__animated animate__fadeIn" -->
-<div style="border-left: 6px solid #4e66bd; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-**Überblick:** Die wissenschaftliche Beobachtung unterscheidet sich von der alltäglichen Wahrnehmung durch ihre gezielte Systematik und Reflexion. Sie erlaubt den direkten, forschenden Blick auf reales Handeln im Feld.
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡  Nachdem wir nun die Grundlagen des qualitativen Forschens kennengelernt haben, widmen wir uns nun zwei konkreten und geläufigen **Erhebungsmethoden**: Der Beobachtung und dem Interview.</div>
+<div style="height: 15px;"></div>
+
+<div style="position: relative; margin: 30px 0 60px 0;">
+
+  <div style="display: flex; gap: 15px; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+
+    <!-- AKTIV: Schritt 1 -->
+    <div style="position: relative; flex: 1; min-width: 200px; background: #2b6cb0; border-left: 5px solid #1a4480; padding: 15px; border-radius: 8px; box-shadow: 0 4px 14px rgba(43,108,176,0.45); transform: scale(1.04);">
+      <span style="position: absolute; top: -13px; left: 12px; background: #e8a34c; color: #ffffff; font-size: 0.72em; font-weight: bold; padding: 3px 10px; border-radius: 12px; letter-spacing: 0.5px;">📍 DU BIST HIER</span>
+      <strong style="color: #ffffff; font-size: 1.1em; display: block; margin-bottom: 5px;">1. Datenerhebung</strong>
+      <span style="font-size: 0.9em; color: #e6eef7;">z. B. Leitfadeninterviews, teilnehmende/nicht-teilnehmende Beobachtungen</span>
+    </div>
+
+    <div style="font-size: 1.5em; color: #a0aec0; font-weight: bold;">➔</div>
+
+    <!-- INAKTIV: Schritt 2 -->
+    <div style="flex: 1; min-width: 200px; background: #f0f4f8; border-left: 5px solid #2b6cb0; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); opacity: 0.4; filter: grayscale(60%);">
+      <strong style="color: #2b6cb0; font-size: 1.1em; display: block; margin-bottom: 5px;">2. Datenaufbereitung</strong>
+      <span style="font-size: 0.9em; color: #4a5568;">z. B. Transkription, Anonymisierung, Erstellung des Feldporträts</span>
+    </div>
+
+    <div style="font-size: 1.5em; color: #a0aec0; font-weight: bold; opacity: 0.4;">➔</div>
+
+    <!-- INAKTIV: Schritt 3 -->
+    <div style="flex: 1; min-width: 200px; background: #f0f4f8; border-left: 5px solid #2b6cb0; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); opacity: 0.4; filter: grayscale(60%);">
+      <strong style="color: #2b6cb0; font-size: 1.1em; display: block; margin-bottom: 5px;">3. Analyse & Interpretation</strong>
+      <span style="font-size: 0.9em; color: #4a5568;">z. B. Kodierung, Typenbildung</span>
+    </div>
+
+  </div>
+
+  <div style="position: absolute; right: 5%; left: 5%; bottom: -35px; height: 30px; opacity: 0.4;">
+    <svg width="100%" height="100%" viewBox="0 0 500 40" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M 480 5 C 480 35, 20 35, 20 12" stroke="#2b6cb0" stroke-width="2" stroke-dasharray="4 3" fill="none" />
+      <polygon points="15,14 20,4 25,14" fill="#2b6cb0" />
+    </svg>
+    <span style="position: absolute; bottom: -14px; left: 50%; transform: translateX(-50%); background: #ffffff; padding: 0 8px; font-size: 0.75em; color: #2b6cb0; font-weight: bold; border-radius: 4px;">
+      evtl. zirkulärer Re-Analyseprozess
+    </span>
+  </div>
+
 </div>
 
-<!-- class="animate__animated animate__fadeIn" -->
-<div style="border-left: 6px solid #4e66bd; background: #f2f6fb; border-radius: 0 12px 12px 0; padding: 1rem 1.4rem; margin: 1rem 0;">
-**Einstiegs-Experiment: Worauf richtet sich dein Blick?**  
-Bevor wir uns der systematischen Theorie widmen, machen wir ein kurzes Wahrnehmungsexperiment. Schau dir das Video an und **zähle ganz genau mit, wie oft sich die Personen in den weißen T-Trikots den Ball zupassen**.
+### Beobachtungen
+
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡  Die **wissenschaftliche Beobachtung** unterscheidet sich von der alltäglichen Wahrnehmung durch ihre gezielte Systematik und Reflexion. Sie erlaubt den direkten, forschenden Blick auf reales Handeln im Feld.
 </div>
+<div style="height: 15px;"></div>
+
+> [!NOTE] **Einstiegsexperiment**: Worauf richtet sich dein Blick?
+>Bevor wir uns der systematischen Theorie widmen, machen wir ein kurzes Wahrnehmungsexperiment. Schau dir das Video an und **zähle ganz genau mit, wie oft sich die Personen in den weißen T-Trikots den Ball zupassen**.
+
 
 <div class="lh-grid" style="display: flex; gap: 20px; align-items: flex-start; margin: 20px 0;">
 
@@ -379,10 +433,12 @@ Bevor wir uns der systematischen Theorie widmen, machen wir ein kurzes Wahrnehmu
 <h4 style="margin-top: 0; color: #1e293b;">Reflexion nach dem Zählen:</h4>
 <p style="font-size: 0.95em; color: #475569;">Hast du während des Zählens etwas Ungewöhnliches bemerkt?</p>
 
-<details><summary><b>👉 Klicke hier zur Auflösung</b></summary>
+<details> <summary><b>👉 Klicke hier zur Auflösung</b> </summary>
+
 <p style="margin-top: 10px; font-size: 0.9em; color: #334155;">
 Mitten im Video läuft eine Person im <b>Gorillakostüm</b> durch die Gruppe, schlägt sich an die Brust und geht wieder weiter. Wer sich starr auf die Zählaufgabe konzentriert, übersieht dieses unerwartete Ereignis oft völlig (sogenannte <i>Inattentional Blindness</i>).
 </p>
+
 </details>
 
 </div>
@@ -390,87 +446,91 @@ Mitten im Video läuft eine Person im <b>Gorillakostüm</b> durch die Gruppe, sc
 
 </div>
 
-{{1}}
-> **Pädagogische Brücke zur Forschung:**  
-> Dieses Experiment verdeutlicht, wie stark unser Fokus (und damit auch standardisierte Beobachtungskategorien) unsere Wahrnehmung steuert. Während quantitative Zugänge exakt zählen und messen, was vorab definiert wurde, hilft die qualitative Beobachtung dabei, den Blick für den unvorhergesehenen Kontext, Dynamiken und das unerwartete Geschehen im Feld offen zu halten.
+
+--{{0}}--
+<details> <summary>**👉 Pädagogische Brücke zur Forschung** </summary>
+Dieses Experiment verdeutlicht, wie stark unser Fokus (und damit auch standardisierte Beobachtungskategorien) unsere Wahrnehmung steuert. Während quantitative Zugänge exakt zählen und messen, was vorab definiert wurde, hilft die qualitative Beobachtung dabei, den Blick für den unvorhergesehenen Kontext, Dynamiken und das unerwartete Geschehen im Feld offen zu halten.
+
+</details>
 
 ---
 
-### Wann ist der Einsatz von Beobachtungen sinnvoll?
-<section>
+#### Einsatz von Beobachtungen
 
-<!-- class="animate__animated animate__fadeIn" -->
-#### Beobachtungsverfahren kommen insbesondere dann zum Einsatz, wenn sprachliche Auskünfte (z. B. in Interviews) an ihre Grenzen stoßen oder das reale Handeln im Zentrum steht:
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡  Beobachtungsverfahren kommen insbesondere dann zum Einsatz, wenn sprachliche Auskünfte (z. B. in Interviews) an ihre Grenzen stoßen oder das reale Handeln im Zentrum steht:
+</div>
+<div style="height: 15px;"></div>
+
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin: 20px 0; text-align: center;">
 
-  <div class="animate__animated animate__fadeIn" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
+  <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
     <div style="font-size: 1.5em; margin-bottom: 5px;">👁️</div>
     <strong style="display: block; margin-bottom: 5px;">Verfälschte Beschreibungen von Verhalten</strong>
     <span style="font-size: 0.85em; color: #4a5568;">Unbewusst verzerrt oder sozial erwünscht dargestellt</span>
   </div>
 
-  <div class="animate__animated animate__fadeInUp animate__delay-1s" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
+  <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
     <div style="font-size: 1.5em; margin-bottom: 5px;">🙋</div>
     <strong style="display: block; margin-bottom: 5px;">Nonverbale Signale</strong>
     <span style="font-size: 0.85em; color: #4a5568;">Mimik, Gestik, Körpersprache und Bewegungen</span>
   </div>
 
-  <div class="animate__animated animate__fadeInUp animate__delay-2s" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
+  <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
     <div style="font-size: 1.5em; margin-bottom: 5px;">🔄</div>
     <strong style="display: block; margin-bottom: 5px;">Schwer Beschreibbares</strong>
     <span style="font-size: 0.85em; color: #4a5568;">Handlungsabläufe lassen sich kaum in Worte fassen</span>
   </div>
 
-  <div class="animate__animated animate__fadeInUp animate__delay-3s" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
+  <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
     <div style="font-size: 1.5em; margin-bottom: 5px;">👥</div>
     <strong style="display: block; margin-bottom: 5px;">Interaktionsmuster</strong>
     <span style="font-size: 0.85em; color: #4a5568;">Gruppenstrukturen, Rollen und soziale Gefüge</span>
   </div>
 
-  <div class="animate__animated animate__fadeInUp animate__delay-4s" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
+  <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
     <div style="font-size: 1.5em; margin-bottom: 5px;">⏱️</div>
     <strong style="display: block; margin-bottom: 5px;">Dynamische Ereignisse</strong>
     <span style="font-size: 0.85em; color: #4a5568;">Schnelle, komplexe Abläufe im Zusammenhang erfassen</span>
   </div>
 
-  <div class="animate__animated animate__fadeInUp animate__delay-5s" style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
+  <div style="background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px;">
     <div style="font-size: 1.5em; margin-bottom: 5px;">🧭</div>
     <strong style="display: block; margin-bottom: 5px;">Exploration</strong>
     <span style="font-size: 0.85em; color: #4a5568;">Ein unbekanntes Feld zunächst kennenlernen</span>
   </div>
 
 </div>
-</section>
+
 
 ---
 
-### Dimensionen von Beobachtungsverfahren
-<section>
+#### Dimensionen von Beobachtungsverfahren
 
-<!-- class="animate__animated animate__fadeIn" --> 
-#### Beobachtungen lassen sich anhand von zwei unabhängigen Fragen einordnen:
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡  Beobachtungen lassen sich anhand von zwei unabhängigen Fragen einordnen:
+</div>
+<div style="height: 15px;"></div>
 
-<!-- class="animate__animated animate__slideInLeft" -->
 | Dimension | Leitfrage | Ausprägungen |
 |:--|:--|:--|
 | **Distanz zur Situation** | Ist die forschende Person Teil des Geschehens? | Teilnehmend ↔ nicht teilnehmend |
 | **Strukturierungsgrad** | Inwieweit steht das zu beobachtende bereits fest? | Offen ↔ halb- oder vollstandardisiert |
 
-<!-- class="animate__animated animate__slideInRight" -->
-> #### Methodische Herausforderungen & Dilemmata
+> ##### Methodische Herausforderungen & Dilemmata
 >
 > Qualitative Beobachtungen stehen stets vor spezifischen methodischen Feldherausforderungen:
 >
 > - **Feldzugang vs. Einflussnahme:** Forschende müssen vertrauensvollen Zugang gewinnen, dürfen aber den natürlichen Ablauf der Ereignisse nicht verfälschen.
 > - **Reaktivität:** Die bloße Anwesenheit von Beobachtenden kann das Verhalten der Akteur:innen verändern.
-</section>
+
 
 ---
 
-### Praktische Übung I: Beobachtung im Sportunterricht
+#### Praktische Übung I: Beobachtung im Sportunterricht
 
-<!-- class="animate__animated animate__fadeInUp" -->
+
 <div style="border: 2px solid #4e66bd; border-radius: 12px; padding: 0.8rem 1.3rem;">
 **Theoretischer Hintergrund:**  
 Wissenschaftliche Beobachtung erfordert eine **theoretische Brille**. In dieser Übung nutzen wir das Konzept der **Klassenführung**:
@@ -479,7 +539,7 @@ Wissenschaftliche Beobachtung erfordert eine **theoretische Brille**. In dieser 
 - **Ein Teilbereich der Klassenführung ist *Momentum & Übergänge*:** Hierunter fällt die **Reibungslosigkeit** des Unterrichtsflusses, d. h. das Ausbleiben organisatorischer Verzögerungen und unnötiger Leerläufe *(Helmke, 2022; Kounin, 2006)*.
 </div>
 
-<!-- class="animate__animated animate__fadeInUp animate__delay-2s" -->
+
 <section>
 
 #### In dieser Übung führst du eine **nicht-teilnehmende, halbstandardisierte Beobachtung** durch. Du nutzt den oben genannten theoretischen Hintergrund als Orientierung und beantwortest folgende **Forschungsfrage**: 
@@ -487,7 +547,7 @@ Wissenschaftliche Beobachtung erfordert eine **theoretische Brille**. In dieser 
 > *„Wie gestaltet sich die Bewegungsintensität von Schüler:innen im Sportunterricht unter besonderer Berücksichtigung der Raumorganisation in Bewegungsphasen?“*
 </section>
 
-<!-- class="animate__animated animate__fadeInUp animate__delay-4s" -->
+
 <section>
 <div style="border: 2px solid #278f25; border-radius: 12px; padding: 0.8rem 1.3rem;">
 **Indikatoren, auf die du gezielt achten solltest:**
@@ -543,7 +603,7 @@ Wissenschaftliche Beobachtung erfordert eine **theoretische Brille**. In dieser 
 
 ---
 
-### Praktische Übung II: Barrierefreiheit von Spielplätzen
+#### Praktische Übung II: Barrierefreiheit von Spielplätzen
 
 <!-- class="animate__animated animate__fadeInUp" -->
 **Theoretischer Hintergrund** 
@@ -591,7 +651,7 @@ Arbeitsauftrag: Erkunde beobachtend den folgenden Spielplatz. Nutze dafür das S
 
 --------------------------------------------------
 
-## Interviews
+### Interviews
 > **Vom Beobachten zum Nachfragen:** Neben dem Beobachten gibt es noch eine Vielzahl weiterer qualitativer Erhebungsmethoden. Eine ebenfalls weit Verbreitete ist **das Interview**.In dieser Lerneinheit wirst du daher nun tiefer in die Welt der Gesprächsführung eintauchen. Bevor wir uns die Theorie erarbeiten, probieren wir es direkt aus: Du begibst dich zum Einstieg selbst in die Rolle der interviewenden Person!
 <div style="text-align:center;">
   <img src="img\Interviewsituation.jpg" style="width:450px; max-width:100%; border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,0.1);">
@@ -599,7 +659,7 @@ Arbeitsauftrag: Erkunde beobachtend den folgenden Spielplatz. Nutze dafür das S
 
 ---
 
-### Interview-Simulator
+#### Interview-Simulator
 <section>
 
 <!-- class="animate__animated animate__fadeInUp" -->
@@ -1090,7 +1150,7 @@ input == 1;
 
 --------------------------------------------------
 
-### Interviewführung
+#### Interviewführung
 <section>
 
 #### Wie du durch den Interview-Simulator erfahren hast, führen verschiedene Fragen und Verhaltensweisen des Interviewenden zu unterschiedlichen Antworten und Verhaltensweisen des Interviewten. Folgende 10 Lektionen zur Interviewführung sollten dir nach dem Interview-Simualtor im Gedächtnis bleiben:
@@ -1173,7 +1233,7 @@ input == 1;
 
 --------------------------------------------------
 
-### Interviewarten
+#### Interviewarten
 <section>
 
 #### Die qualitative Befragung hält je nach Gegenstand und Forschungsinteresse unterschiedliche Interviewformen bereit:
@@ -1218,7 +1278,7 @@ input == 1;
 </section>
 
 ---
-## Check-Up
+### Check-Up
 
 {{1}} <section>
 ### 1. Welche der folgenden Situationen spricht *am ehesten* für den Einsatz einer Beobachtung statt eines Interviews?
@@ -1278,9 +1338,57 @@ input == 1;
 
 ## Ausblick
 
-<section>
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+💡 Nachdem du nun zwei geläufige Verfahrung zur **Datenerhebung** kennengelernt hast, sind wir bereit den nächsten Schritt des qualitativen Forschungsprozess anzugehen: Die **Datenauswertung**. 
+</div>
+<div style="height: 15px;"></div>
 
-### Nach der Datenerhebung (in unseren Fällen: Beobachtungen & Interviews) folgt die Datenauswertung. Je nach Forschungsfrage und Datenmaterial kommen unterschiedliche Verfahren zum Einsatz. Die in studentischen Abschlussarbeiten am häufigsten verwendeten Verfahren sind:
+<div style="position: relative; margin: 30px 0 60px 0;">
+
+  <div style="display: flex; gap: 15px; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+
+    <!-- INAKTIV: Schritt 1 -->
+    <div style="flex: 1; min-width: 200px; background: #f0f4f8; border-left: 5px solid #2b6cb0; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); opacity: 0.4; filter: grayscale(60%);">
+      <strong style="color: #2b6cb0; font-size: 1.1em; display: block; margin-bottom: 5px;">1. Datenerhebung</strong>
+      <span style="font-size: 0.9em; color: #4a5568;">z. B. Kodierung, Typenbildung</span>
+    </div>
+
+    <div style="font-size: 1.5em; color: #a0aec0; font-weight: bold;">➔</div>
+
+    <!-- AKTIV: Schritt 2 -->
+    <div style="position: relative; flex: 1; min-width: 200px; background: #2b6cb0; border-left: 5px solid #1a4480; padding: 15px; border-radius: 8px; box-shadow: 0 4px 14px rgba(43,108,176,0.45); transform: scale(1.04);">
+      <span style="position: absolute; top: -13px; left: 12px; background: #e8a34c; color: #ffffff; font-size: 0.72em; font-weight: bold; padding: 3px 10px; border-radius: 12px; letter-spacing: 0.5px;">📍 Nächster Kurs</span>
+      <strong style="color: #ffffff; font-size: 1.1em; display: block; margin-bottom: 5px;">2. Datenaufbereitung</strong>
+      <span style="font-size: 0.9em; color: #e6eef7;">z. B. Transkription, Anonymisierung, Erstellung des Feldporträts</span>
+    </div>
+
+    <div style="font-size: 1.5em; color: #a0aec0; font-weight: bold; opacity: 0.4;">➔</div>
+
+    <!-- AKTIV: Schritt 3 -->
+    <div style="position: relative; flex: 1; min-width: 200px; background: #2b6cb0; border-left: 5px solid #1a4480; padding: 15px; border-radius: 8px; box-shadow: 0 4px 14px rgba(43,108,176,0.45); transform: scale(1.04);">
+      <span style="position: absolute; top: -13px; left: 12px; background: #e8a34c; color: #ffffff; font-size: 0.72em; font-weight: bold; padding: 3px 10px; border-radius: 12px; letter-spacing: 0.5px;">📍 Nächster Kurs</span>
+      <strong style="color: #ffffff; font-size: 1.1em; display: block; margin-bottom: 5px;">3. Analyse & Interpretation</strong>
+      <span style="font-size: 0.9em; color: #e6eef7;">z. B. Kodierung, Typenbildung</span>
+    </div>
+
+  </div>
+
+  <div style="position: absolute; right: 5%; left: 5%; bottom: -35px; height: 30px; opacity: 0.4;">
+    <svg width="100%" height="100%" viewBox="0 0 500 40" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M 480 5 C 480 35, 20 35, 20 12" stroke="#2b6cb0" stroke-width="2" stroke-dasharray="4 3" fill="none" />
+      <polygon points="15,14 20,4 25,14" fill="#2b6cb0" />
+    </svg>
+    <span style="position: absolute; bottom: -14px; left: 50%; transform: translateX(-50%); background: #ffffff; padding: 0 8px; font-size: 0.75em; color: #2b6cb0; font-weight: bold; border-radius: 4px;">
+      evtl. zirkulärer Re-Analyseprozess
+    </span>
+  </div>
+
+</div>
+
+--{{0}}--<div style="border-left: 6px solid #2e9e5b; background: rgba(46,158,91,0.12); border-radius: 8px; padding: 0.7rem 1.2rem;">
+Je nach Forschungsfrage und Datenmaterial kommen unterschiedliche Verfahren zum Einsatz. Eine der meist genutzten Auswertungsmethoden ist die **Qualitative Inhaltsanalyse**, welche im nächsten Kurs thematisiert wird. 
+</div>
+<div style="height: 15px;"></div>
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin: 20px 0;">
 
@@ -1293,27 +1401,10 @@ input == 1;
     </div>
   </div>
 
-  <div class="animate__animated animate__slideInRight" style="background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 20px;">
-    <div style="font-size: 28px; margin-bottom: 8px; text-align: center;">⚙️</div>
-    <div style="font-weight: bold; font-size: 15px; color: #2d3748; text-align: center; margin-bottom: 6px;">Grounded Theory Methodology</div>
-    <div style="color: #0284c7; font-size: 12px; font-style: italic; text-align: center; margin-bottom: 10px;">(Strauss & Corbin)</div>
-    <div style="font-size: 13px; color: #4a5568; line-height: 1.4;">
-      <b>Sinnvoll bei:</b> Offenen, explorativen Fragestellungen zur Generierung neuer Theorien direkt aus den Daten (stufenweises Kodieren).
-    </div>
-  </div>
-
 </div>
 
----
+➜ Weiter zu: [Qualitative Inhaltsanalyse](https://liascript.github.io/course/?https://raw.githubusercontent.com/EUF-SpoWis/Wissenschaftliches-Arbeiten/refs/heads/main/02_Qualitative_Inhaltsanalyse.md#1)
 
-<!-- class="animate__animated animate__fadeIn" -->
-> 🎯 **Ausblick auf die nächsten Kurse:**
-> 
-> In den kommenden Einheiten vertiefen wir diese Ansätze praxisnah:
-> * **Kurs 02:** *Qualitative Inhaltsanalyse* – Kategorienbildung und strukturierte Textarbeit an konkreten Interviewbeispielen.
-> * **Kurs 03:** *Grounded Theory* – Wie aus Felddaten und Codes eigenständige Theorien entstehen.
-
-</section>
 
 --------------------------------------------------
 
