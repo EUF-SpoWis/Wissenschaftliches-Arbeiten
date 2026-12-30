@@ -1770,6 +1770,7 @@ JASP Team (2024). <i>JASP</i> (Version 0.19) [Computer software]. https://jasp-s
  
 Tomczak, M. & Tomczak, E. (2014). The need to report effect size estimates revisited. An overview of some recommended measures of effect size. <i>Trends in Sport Sciences, 21</i>(1), 19–25.
  
+<<<<<<< HEAD:05_Unterschiede_und_Zusammenhänge_analysieren.md
 
 
  <!--
@@ -3620,3 +3621,5 @@ JASP Team (2024). <i>JASP</i> (Version 0.19) [Computer software]. https://jasp-s
  
 Tomczak, M. & Tomczak, E. (2014). The need to report effect size estimates revisited. An overview of some recommended measures of effect size. <i>Trends in Sport Sciences, 21</i>(1), 19–25.
  
+=======
+>>>>>>> 2b2d6118bcf1a658994653cb37122e8166051882:05_Unterschiede_und_Zusammenhaenge_analysieren.md
